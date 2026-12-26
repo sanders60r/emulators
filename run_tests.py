@@ -69,6 +69,8 @@ TESTS = [
          cmd=["tests/test_plant.py"], cwd="vag", kind="selfskip", timeout=300),
     dict(tier="bench", platform="denso", desc="Mean-value air path: consistent, monotonic pedal->load",
          cmd=["test_plant.py"], cwd="denso", kind="selfskip", timeout=300),
+    dict(tier="bench", platform="me9", desc="Air path: meter (mshfm_w) tracks the throttle model (msdk_w)",
+         cmd=["test_plant.py"], cwd="me9", kind="selfskip", timeout=300),
     dict(tier="bench", platform="me7", desc="Reference boot + WOT pull + fault scan (50GPHJ)",
          cmd=["car/porttest.py", "50GPHJ"], cwd="me7", kind="porttest", timeout=300),
 ]
