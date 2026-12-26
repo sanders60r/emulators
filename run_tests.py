@@ -33,10 +33,9 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 # Markers in a test's output that mean "could not run here" (missing firmware,
 # missing archive path, etc.) rather than a real failure -> reported as SKIP.
 SKIP_MARKERS = (
-    "SKIP", "no firmware", "No module named", "FileNotFoundError",
-    "No such file", "cannot find the path", "Errno 2", "came from",
-    " ERROR ", "ModuleNotFoundError",
-)
+    "SKIP", "no firmware", "No module named", "ModuleNotFoundError",
+    "FileNotFoundError", "No such file", "cannot find the path", "Errno 2",
+)   # specific environment-absence only -- NOT generic ' ERROR '/'came from', which hid real failures
 # Tokens that mean a genuine failure even when the process exits 0.
 FAIL_TOKENS = ("FAIL", "FAILED", "Traceback", "AssertionError", "DIFFERENT")
 
@@ -93,10 +92,13 @@ GREEN, RED, YELLOW, DIM, BOLD, OFF = "\033[32m", "\033[31m", "\033[33m", "\033[2
 def classify(entry, rc, out):
     kind = entry["kind"]
     if kind == "porttest":
-        # porttest is descriptive: it catches a missing bin and prints "<sw> ERROR",
-        # and a healthy boot reports "resets none".
-        if any(m in out for m in ("ERROR", "FileNotFoundError", "No such file", "Errno 2")):
+        # Distinguish "bin absent" (MISSING -> SKIP) from "bin present but the boot
+        # crashed (ERROR) or the air-path gate failed (FAIL)" -> FAIL. A healthy boot
+        # that passes the gate reports "resets none" and prints no ERROR/FAIL line.
+        if any(m in out for m in ("MISSING", "FileNotFoundError", "No such file", "Errno 2", "cannot find the path")):
             return "SKIP"
+        if rc != 0 or "ERROR" in out or "FAIL" in out:
+            return "FAIL"
         return "PASS" if "resets none" in out else "FAIL"
     if kind == "selfskip":
         # a test that runs per-variant: an explicit overall PASS line beats any
@@ -109,7 +111,7 @@ def classify(entry, rc, out):
             return "PASS"
         if re.search(r"(^|\n)\s*SKIP\b", out) or "no firmware image" in out:
             return "SKIP"
-        return "PASS"
+        return "FAIL"   # exited 0 with no anchored PASS/SKIP verdict: do not treat an absent verdict as a pass
     # assert: no firmware needed; a clean exit with no failure token.
     if any(m in out for m in SKIP_MARKERS):
         return "SKIP"
