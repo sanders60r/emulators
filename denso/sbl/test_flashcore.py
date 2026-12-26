@@ -10,7 +10,6 @@ DENSO = os.path.dirname(HERE)
 sys.path.insert(0, DENSO); sys.path.insert(0, HERE)
 import sblasm, sh7254
 
-BIN = r"D:\Foundation\ECU_File_Archive\Flash Bins\Denso\SI6T_13A200_030_Y283_352_US_PS\Randy Stage 3 Tune FLASH.bin"
 SBL  = 0xFFF88800          # where the PBL jumps
 SRC  = 0xFFF89000          # 256-byte source buffer in RAM
 DONE = 0xFFF89F00          # driver writes 0xC0DE here when finished
@@ -85,7 +84,11 @@ def main():
     code = sblasm.asm(DRIVER, SBL)
     print("driver assembled: %d bytes @ %08X" % (len(code), SBL))
 
-    img = open(BIN, 'rb').read()
+    # The image is only an inert flash substrate: the SBL runs from RAM and erases/programs
+    # its own block, so a deterministic 2 MB buffer gives identical coverage with no firmware
+    # dependency -- this test is genuinely firmware-free (core tier). The non-0xFF fill also
+    # keeps the pre-erase bytes different from the programmed pattern (the "erase happened" check).
+    img = bytes((i * 11 + 0x5A) & 0xFF for i in range(sh7254.FLASH_END))
     ch = sh7254.Chip(img, hw=False)
     bus = ch.bus
 

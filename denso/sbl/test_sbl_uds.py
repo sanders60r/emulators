@@ -16,7 +16,6 @@ DENSO = os.path.dirname(HERE)
 sys.path.insert(0, DENSO); sys.path.insert(0, HERE)
 import sblasm, sbl, sh7254
 
-BIN = r"D:\Foundation\ECU_File_Archive\Flash Bins\Denso\SI6T_13A200_030_Y283_352_US_PS\Randy Stage 3 Tune FLASH.bin"
 REQ  = 0xFFF8B000
 RESP = 0xFFF8B800
 DRV  = 0xFFF88700          # jsr trampoline (free RAM below the SBL entry)
@@ -37,7 +36,9 @@ def main():
     drv = sblasm.asm("drv:\n jsr @r8\n nop\ndhalt:\n sett\n bt dhalt\n", DRV)
     DHALT = DRV + 4
 
-    img = open(BIN, 'rb').read()
+    # Inert flash substrate only (the session erases/programs offset 0x10000 and checks it),
+    # so a deterministic 2 MB buffer makes this firmware-free with identical coverage.
+    img = bytes((i * 11 + 0x5A) & 0xFF for i in range(sh7254.FLASH_END))
     ch = sh7254.Chip(img, hw=False)
     bus = ch.bus
 
