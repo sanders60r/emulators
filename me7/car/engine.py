@@ -24,7 +24,7 @@ STEP_S = 20000 * 3 / 40e6     # seconds per bench step at SPI 3, 40 MHz
 def psi(pr):
     """compressible flow function for air (k = 1.4), pr = downstream / upstream"""
     k = 1.4; prc = (2 / (k + 1)) ** (k / (k - 1))
-    pr = max(pr, prc)
+    pr = min(1.0, max(pr, prc))    # clamp to [choke, 1]; pr>1 (overpressure) yields 0 flow, not a math-domain crash
     return math.sqrt(2 * k / (k - 1) * (pr ** (2 / k) - pr ** ((k + 1) / k)))
 
 def interp(x, X, Y):

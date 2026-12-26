@@ -73,6 +73,7 @@ class AirPath:
         r2 = self.cpu.r[2] & 0xFFFFFFFF
         if not r2: return None
         a = ((r2 + self.d) & 0xFFFFFFFF) & 0x1FFFFF          # flash is mirrored: image offset
+        if a + 258 > len(self.f): return None                # base in the top bytes: not a table yet, retry
         t = [struct.unpack_from('>h', self.f, a + 2 * i)[0] for i in range(129)]
         if any(t[i + 1] < t[i] for i in range(128)): return None   # not monotonic: not ready
         return t
