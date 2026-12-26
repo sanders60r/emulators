@@ -7,6 +7,11 @@ Manual (REJ09B0051) gives for that instruction. Run: python denso/sh2a_selftest.
 import struct, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sh2afast
+import corecheck
+
+_skip = corecheck.missing()          # degrade to a clean SKIP on a clone without the native core
+if _skip:
+    print('SKIP (%s)' % _skip); sys.exit(0)
 
 RAM = 0xFFF80000
 

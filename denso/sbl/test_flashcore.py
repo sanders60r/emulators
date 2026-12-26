@@ -81,6 +81,11 @@ wr_loop:
 
 
 def main():
+    import corecheck
+    reason = corecheck.missing()         # clean SKIP on a clone without the native SH-2A core
+    if reason:
+        print('SKIP (%s)' % reason)
+        return 0
     code = sblasm.asm(DRIVER, SBL)
     print("driver assembled: %d bytes @ %08X" % (len(code), SBL))
 

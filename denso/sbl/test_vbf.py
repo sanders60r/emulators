@@ -18,6 +18,11 @@ import test_sbl_can
 
 
 def main():
+    import corecheck
+    reason = corecheck.missing()         # the byte-exact flash step needs the native SH-2A core
+    if reason:
+        print('SKIP (%s)' % reason)
+        return 0
     checks = []
 
     # 1. CRC matches Antler's common::crc16 (CRC-16/CCITT-FALSE)

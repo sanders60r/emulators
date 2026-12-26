@@ -142,6 +142,11 @@ def run_flash_session(code, load=None):
 
 
 def main():
+    import corecheck
+    reason = corecheck.missing()         # clean SKIP on a clone without the native SH-2A core
+    if reason:
+        print('SKIP (%s)' % reason)
+        return 0
     code, _ = sbl.build()
     results, data_ok, tail_ok, code_writes = run_flash_session(code)
 

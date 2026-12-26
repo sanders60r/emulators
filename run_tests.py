@@ -5,7 +5,9 @@ One command that boots every platform's self-tests and reports a single
 pass/fail. Two tiers:
 
   core   - deterministic, need NO firmware image. Run anywhere (a clean clone,
-           CI). These prove each CPU core and the Denso restyling SBL are correct.
+           CI); the denso tests that drive the native SH-2A core (sh2acore.dll)
+           SKIP cleanly when it has not been built yet (denso/build_sh2acore.bat).
+           These prove each CPU core and the Denso restyling SBL are correct.
   bench  - need an ECU firmware image (kept out of this repo). They run on a
            machine that has the archive and SKIP cleanly when a bin is absent.
 

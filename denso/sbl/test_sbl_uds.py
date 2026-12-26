@@ -30,6 +30,11 @@ def be4(v):
 
 
 def main():
+    import corecheck
+    reason = corecheck.missing()         # clean SKIP on a clone without the native SH-2A core
+    if reason:
+        print('SKIP (%s)' % reason)
+        return 0
     code, L = sbl.build()
     # Non-delayed halt loop (sett; bt): a `bra dhalt` leaves a delayed branch pending when run()
     # stops right after it, which corrupts the next call once we reset pc. sett;bt never does.
