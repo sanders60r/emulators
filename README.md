@@ -35,10 +35,17 @@ not `ME7_Emulator` — it is not only ME7):
   (`vag/car/vagcar.py`) cover **11 variants** today — all seven 1.8T R4 builds, three
   2.7T V6 (`4B/8D 0907551`), and the 4.2 V8 (`4D0907558S`) — which share the same C167
   crank/cam channels; the fleet idle test is `vag/tests/test_engine_idle.py` +
-  `test_fleet_idle.py`. Adding another variant is just dropping its bin in the archive if
-  its map is already in the registry. One straggler (`4Z7907551R`) boots but does not sync
-  on the shared tester EEPROM. Closed-loop lambda, cam adaptation, and per-engine idle
-  tuning sit in the same data-gated plant-calibration tier held for every platform.
+  `test_fleet_idle.py`. A mean-value **air path** (`vag/car/plant.py`, ported from me7)
+  now closes the loop from pedal to load: for the throttle angle the ECU actually reads
+  it solves the manifold pressure where throttle flow balances cylinder flow, then servos
+  the MAF so the measured air agrees with the throttle. That gives a smooth, monotonic
+  load response (idle ~2.8 g/s up to full load, with boost building on the turbo engines)
+  instead of the limp value the ECU substitutes when the MAF is forced on its own;
+  `vag/tests/test_plant.py` checks it, and `python vag/car/plant.py` prints a pull. Adding
+  another variant is just dropping its bin in the archive if its map is already in the
+  registry. One straggler (`4Z7907551R`) boots but does not sync on the shared tester
+  EEPROM. Warm closed-loop lambda, cam adaptation, and byte-matched per-engine calibration
+  sit in the same data-gated tier held for every platform.
   Originally a snapshot of the separate Flash Suite (Audi) project.
 
 A full per-platform gap analysis lives in the project doc "Emulator completion gap
@@ -58,7 +65,8 @@ The **core** tier needs no firmware and runs anywhere (a clean clone, CI): it pr
 the me9 PowerPC core, the Denso SH-2E/SH-2A cores, and the Denso restyling SBL
 (flash-core, UDS and CAN flash sessions, VBF wrap) are byte-correct. The **bench**
 tier needs an ECU image from the archive and boots the real firmware (VAG idle +
-fleet, the me7 reference boot/pull/fault scan); each one **skips cleanly** when its
+fleet, the VAG flash write and air-path pedal->load, the me7 reference boot/pull/fault
+scan); each one **skips cleanly** when its
 bin is absent, so a machine without the archive still gets a green core run. Heavier
 archive-wide sweeps (full boot scores, Python-vs-C lockstep, end-to-end flash) need an
 sw list or an archive path and are printed as manual commands at the end of a run.
