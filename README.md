@@ -28,9 +28,13 @@ not `ME7_Emulator` — it is not only ME7):
   immobiliser/PATS line.
 - **denso** — all 6 builds boot, run a closed engine model (2 MB crank/cam included)
   and log byte-exact, up to the immobiliser fuel-cut.
-- **vag** — the 1.8T 360101 boots and is fully exercisable over K-line; no engine
-  model is wired yet (runs key-on, engine-stopped). Originally a snapshot of the
-  separate Flash Suite (Audi) project.
+- **vag** — the 1.8T 360101 boots, is fully exercisable over K-line, and now runs an
+  engine model: the 60-2 crank (CC15/P2.15) and intake cam (CC8/P2.8) are wired, the
+  air/fuel/temperature sensors are fed, and the ECU reaches a believable idle (900 rpm,
+  ~2.8 g/s, ~16 % load, lambda 1.00, injection active) — see `vag/car/carsim_360101.py`
+  and `vag/tests/test_engine_idle.py`. Closed-loop lambda and cam adaptation (fully warm,
+  exact cam pattern) sit in the same data-gated plant-calibration tier held for every
+  platform. Originally a snapshot of the separate Flash Suite (Audi) project.
 
 A full per-platform gap analysis lives in the project doc "Emulator completion gap
 analysis".
