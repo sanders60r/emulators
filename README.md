@@ -44,6 +44,25 @@ not `ME7_Emulator` — it is not only ME7):
 A full per-platform gap analysis lives in the project doc "Emulator completion gap
 analysis".
 
+## Testing
+
+One command runs every platform's self-tests and prints a single pass/fail:
+
+```
+python run_tests.py          # core + firmware benches
+python run_tests.py --core   # only the tests that need no firmware image
+python run_tests.py --list   # show the entries without running them
+```
+
+The **core** tier needs no firmware and runs anywhere (a clean clone, CI): it proves
+the me9 PowerPC core, the Denso SH-2E/SH-2A cores, and the Denso restyling SBL
+(flash-core, UDS and CAN flash sessions, VBF wrap) are byte-correct. The **bench**
+tier needs an ECU image from the archive and boots the real firmware (VAG idle +
+fleet, the me7 reference boot/pull/fault scan); each one **skips cleanly** when its
+bin is absent, so a machine without the archive still gets a green core run. Heavier
+archive-wide sweeps (full boot scores, Python-vs-C lockstep, end-to-end flash) need an
+sw list or an archive path and are printed as manual commands at the end of a run.
+
 ## What is *not* in this repo
 
 - **Stock firmware images, RAM dumps and logging libraries** are manufacturer IP and
