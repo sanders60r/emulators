@@ -16,7 +16,7 @@ not `ME7_Emulator` — it is not only ME7):
 | `me7/` | Bosch ME7.0 / ME7.0.1 | Infineon C167 | Volvo P1/P2 20/40/50/60-series + 20FWHJ |
 | `me9/` | Bosch ME9 | PowerPC MPC56x | Volvo P1 (8 programs), P2 V70, Ford Focus |
 | `denso/` | Denso | Renesas SH-2 / SH-2A | Volvo P3 (6 builds) |
-| `vag/` | Bosch ME7.5 | Infineon C167 | VAG / Audi 1.8T 360101 |
+| `vag/` | Bosch ME7.5 | Infineon C167 | VAG / Audi 1.8T R4, 2.7T V6, 4.2 V8 (multi-variant) |
 
 ### Status (as of 25 Dec 2026)
 
@@ -28,13 +28,18 @@ not `ME7_Emulator` — it is not only ME7):
   immobiliser/PATS line.
 - **denso** — all 6 builds boot, run a closed engine model (2 MB crank/cam included)
   and log byte-exact, up to the immobiliser fuel-cut.
-- **vag** — the 1.8T 360101 boots, is fully exercisable over K-line, and now runs an
-  engine model: the 60-2 crank (CC15/P2.15) and intake cam (CC8/P2.8) are wired, the
-  air/fuel/temperature sensors are fed, and the ECU reaches a believable idle (900 rpm,
-  ~2.8 g/s, ~16 % load, lambda 1.00, injection active) — see `vag/car/carsim_360101.py`
-  and `vag/tests/test_engine_idle.py`. Closed-loop lambda and cam adaptation (fully warm,
-  exact cam pattern) sit in the same data-gated plant-calibration tier held for every
-  platform. Originally a snapshot of the separate Flash Suite (Audi) project.
+- **vag** — runs an engine model across the whole ME7.5 family. The 60-2 crank
+  (CC15/P2.15) and intake cam (CC8/P2.8) are wired and the air/fuel/temperature sensors
+  are fed, so each ECU reaches a believable idle with injection active. A per-ECU
+  registry (`vag/car/registry.py`, built from the ME7Logger maps) + one generic driver
+  (`vag/car/vagcar.py`) cover **11 variants** today — all seven 1.8T R4 builds, three
+  2.7T V6 (`4B/8D 0907551`), and the 4.2 V8 (`4D0907558S`) — which share the same C167
+  crank/cam channels; the fleet idle test is `vag/tests/test_engine_idle.py` +
+  `test_fleet_idle.py`. Adding another variant is just dropping its bin in the archive if
+  its map is already in the registry. One straggler (`4Z7907551R`) boots but does not sync
+  on the shared tester EEPROM. Closed-loop lambda, cam adaptation, and per-engine idle
+  tuning sit in the same data-gated plant-calibration tier held for every platform.
+  Originally a snapshot of the separate Flash Suite (Audi) project.
 
 A full per-platform gap analysis lives in the project doc "Emulator completion gap
 analysis".
