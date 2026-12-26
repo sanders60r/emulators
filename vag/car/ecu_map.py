@@ -18,11 +18,18 @@ applies the temperature sign. Bit channels use (addr,size,mask).
 import os
 
 # bench channels we actually need (ME7Logger names). Missing ones are skipped.
+# New names append to the end so the baked per-ECU order stays stable.
 WANTED = [
     'nmot', 'nmot_w', 'nmot_um', 'nmotll', 'nsol',
     'ti_b1', 'te_w', 'rl', 'rlmax_w', 'mshfm_w',
     'lamsoni_w', 'lamsons_w', 'tmot', 'tans', 'wdkba', 'wped',
     'wnwi_w', 'wnwise_w', 'zwnws',
+    # boost: wastegate duty, desired boost, pre-throttle pressure
+    'ldtvm', 'plsol', 'pvdkds',
+    # ignition / knock retard: output angle, actual angle, mean knock retard
+    'zwout', 'zwist', 'wkrm',
+    # torque: indicated and base
+    'miist', 'mibas',
 ]
 WANTED_FLAGS = ['B_lr', 'B_lrhk', 'B_nws', 'B_phade']
 
