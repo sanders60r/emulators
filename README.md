@@ -27,7 +27,13 @@ not `ME7_Emulator` — it is not only ME7):
   cross-checked against a real C30 log). P2 and Ford boot and log but stop at the
   immobiliser/PATS line.
 - **denso** — all 6 builds boot, run a closed engine model (2 MB crank/cam included)
-  and log byte-exact, up to the immobiliser fuel-cut.
+  and log byte-exact, up to the immobiliser fuel-cut. A mean-value **air path**
+  (`denso/plant.py`) adds a pedal->load response: Denso has no MAF, so load comes from
+  a manifold-pressure sensor, and the plant solves the manifold pressure for the
+  commanded throttle and drives that sensor, so the ECU's own load (CalcLoad /
+  AirCharge) follows the pedal with boost on the turbo engines. `denso/test_plant.py`
+  checks it, `python denso/plant.py` prints a pull. Air path only; the immobiliser
+  fuel-cut line is untouched.
 - **vag** — runs an engine model across the whole ME7.5 family. The 60-2 crank
   (CC15/P2.15) and intake cam (CC8/P2.8) are wired and the air/fuel/temperature sensors
   are fed, so each ECU reaches a believable idle with injection active. A per-ECU

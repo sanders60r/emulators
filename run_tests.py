@@ -67,6 +67,8 @@ TESTS = [
          cmd=["tests/test_flash_write.py"], cwd="vag", kind="selfskip", timeout=180),
     dict(tier="bench", platform="vag", desc="Mean-value air path: consistent, monotonic pedal->load",
          cmd=["tests/test_plant.py"], cwd="vag", kind="selfskip", timeout=300),
+    dict(tier="bench", platform="denso", desc="Mean-value air path: consistent, monotonic pedal->load",
+         cmd=["test_plant.py"], cwd="denso", kind="selfskip", timeout=300),
     dict(tier="bench", platform="me7", desc="Reference boot + WOT pull + fault scan (50GPHJ)",
          cmd=["car/porttest.py", "50GPHJ"], cwd="me7", kind="porttest", timeout=300),
 ]
