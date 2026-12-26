@@ -250,7 +250,7 @@ def trace(key, outroot, log=print):
             else: n_, dr = sd & 0xFF, 'W' if sd & 0x100 else 'R'
             w.writerow(['0x%06X' % pc, '0x%08X' % a, n_, dr, v[0], '0x%X' % v[1], '0x%X' % v[2]])
     with open(os.path.join(d, 'README.txt'), 'w', newline='\n') as f:
-        f.write('%s  A/D channel map (denso/adc_trace.py, emulators\me7)  board %s\n' % (prog, t.argv or '(defaults)'))
+        f.write('%s  A/D channel map (denso/adc_trace.py, emulators\\me7)  board %s\n' % (prog, t.argv or '(defaults)'))
         f.write('EMULATED: nothing here was read from a car. Key on, engine off.\n')
         f.write('channels %s, %d-bit; const counts: %s\n' % (
             ' '.join('AN%d' % n for n in t.chans), t.bits, ' '.join('AN%d=0x%X' % (n, t.base(n)) for n in t.chans)))

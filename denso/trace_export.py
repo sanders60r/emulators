@@ -195,7 +195,7 @@ def export(path, argv, outdir, keyon=2.0, sweep=8.0, log=print, skip=()):
     scanners = [pc for pc, n in by_pc.items() if n >= 0x20000]
     with open(os.path.join(d, 'README.txt'), 'w', newline='\n') as f:
         f.write('%s  image %s\n' % (prog, path))
-        f.write('made by denso/trace_export.py (emulators\me7); bench as in denso/dcar.py, board %s\n' % (' '.join(argv) or '(defaults)'))
+        f.write('made by denso/trace_export.py (emulators\\me7); bench as in denso/dcar.py, board %s\n' % (' '.join(argv) or '(defaults)'))
         f.write('EMULATED: nothing here was read from a car. Key on, engine off (no crank / cam signal).\n')
         f.write('phases (name, seconds, instructions):\n')
         for p in r.phases: f.write('  %-6s %6.2f %d\n' % p)

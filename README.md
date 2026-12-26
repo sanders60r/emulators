@@ -54,6 +54,12 @@ not `ME7_Emulator` — it is not only ME7):
   sit in the same data-gated tier held for every platform.
   Originally a snapshot of the separate Flash Suite (Audi) project.
 
+All four platforms now close the loop from **pedal to load**: me7 and VAG servo the
+air-mass meter to a throttle-consistent model, me9 does the same through its HFM, and
+Denso — which has no MAF — drives its manifold-pressure sensor instead (speed density).
+In every case the model stops at the air path: fuelling, closed-loop lambda and the
+immobiliser/fuel-cut lines are left exactly as they were.
+
 A full per-platform gap analysis lives in the project doc "Emulator completion gap
 analysis".
 

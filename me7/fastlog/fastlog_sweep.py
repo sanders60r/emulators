@@ -1,7 +1,7 @@
 """Fast-logger scenario sweep on the emulated 50GPHJ (virtual car). Runs each scenario in its own
 process, as many at once as --jobs allows.
 
-  python fastlog_sweep.py --emu D:\\Foundation\\emulators\me7 --bin 50GPHJ.bin --pids 50GPHJ_VIDA_PID_RAM.csv --jobs 16
+  python fastlog_sweep.py --emu D:\\Foundation\\emulators\\me7 --bin 50GPHJ.bin --pids 50GPHJ_VIDA_PID_RAM.csv --jobs 16
   python fastlog_sweep.py ... --only rate_25,lease_expire
 
 --emu is the folder holding fastemu.py and car\\ (carsim.py, tester.py, canbus.py).

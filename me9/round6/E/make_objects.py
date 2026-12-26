@@ -3,8 +3,8 @@
 make_objects.py WORKDIR
   WORKDIR holds klprd_<PROG>.json (prove_klprd.py) and kfw.json (prove_kfw.py); the curve family is
   re-checked here with prove_curve.check. Writes
-    D:\\Foundation\\emulators\me7\\me9\\out\\round6\\E.csv
-    D:\\Foundation\\emulators\me7\\me9\\out\\round6\\E_objects\\<xdf>__<uniqueid>.xml
+    D:\\Foundation\\emulators\\me7\\me9\\out\\round6\\E.csv
+    D:\\Foundation\\emulators\\me7\\me9\\out\\round6\\E_objects\\<xdf>__<uniqueid>.xml
   and verifies every replacement: well-formed XML, parsed with xdfcheck.xdf_objects (on a copy in
   WORKDIR), values read from the image, axes strictly rising (the routines search rising axes),
   addresses/sizes as proven, the 4x4 values in TunerPro column-major order equal to the bench

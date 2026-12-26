@@ -156,7 +156,7 @@ def export(path, outdir, idle=6.0, rev=3.0, log=print, skip=()):
     words = len(ex)
     with open(os.path.join(d, 'README.txt'), 'w') as f:
         f.write('%s  image %s\n' % (prog, path))
-        f.write('made by me9/trace_export.py (emulators\me7); bench as in me9/vcar.py, CAN module frames %s\n'
+        f.write('made by me9/trace_export.py (emulators\\me7); bench as in me9/vcar.py, CAN module frames %s\n'
                 % ('on' if car.feeding else 'off'))
         f.write('phases (name, rpm, seconds, instructions):\n')
         for p in phases: f.write('  %-8s %5s %5.2f %d\n' % p)

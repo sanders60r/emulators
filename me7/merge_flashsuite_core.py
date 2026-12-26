@@ -1,6 +1,6 @@
 """Apply Flash Suite's 28 core edits (message 8, section 9) to c167core.c.
 
-Usage (from D:\\Foundation\\emulators\me7):
+Usage (from D:\\Foundation\\emulators\\me7):
     python merge_flashsuite_core.py c167core.c --dry-run
     python merge_flashsuite_core.py c167core.c
 (The 28 edits are built in; the message file is not needed.)

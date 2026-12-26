@@ -69,7 +69,7 @@ def trace(key, outroot, log=print):
     oc = collections.Counter((TSR.get(t, hex(t)), b) for _, t, b, _ in outs)
     with open(os.path.join(d, 'README.txt'), 'w', newline='\n') as f:
         f.write('%s  image %s\n' % (prog, path))
-        f.write('made by denso/engine_trace.py (emulators\me7); bench as in denso/dcar.py, board %s\n' % (' '.join(argv) or '(defaults)'))
+        f.write('made by denso/engine_trace.py (emulators\\me7); bench as in denso/dcar.py, board %s\n' % (' '.join(argv) or '(defaults)'))
         f.write('EMULATED: nothing here was read from a car. The engine is a wheel turning at set speeds (no\n'
                 'combustion, no load): crank 60-2 on TI10 + TI0A, cams as below.\n')
         f.write('cams: %s\n' % CAMS)
@@ -162,7 +162,7 @@ def trace2a(key, outroot, log=print, phases=PHASES, keyon=2.0):
     write_maps2a(maps, first, dumps, d)
     with open(os.path.join(d, 'README.txt'), 'w', newline='\n') as f:
         f.write('%s  image %s\n' % (prog, ecu2a.IMG[key]))
-        f.write('made by denso/engine_trace.py trace2a (emulators\me7); bench as in denso/dcar2a.py (key on: PG8)\n')
+        f.write('made by denso/engine_trace.py trace2a (emulators\\me7); bench as in denso/dcar2a.py (key on: PG8)\n')
         f.write('EMULATED: nothing here was read from a car. The engine is a wheel turning at set speeds (no\n'
                 'combustion, no load): crank 60-2 on TIA00 (timer A capture 0 and timer B, the angle clock), cams\n'
                 'on TIA01 and TIA02 (timer A captures 1 and 2), atu3.py.\n')

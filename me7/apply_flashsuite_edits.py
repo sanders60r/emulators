@@ -1,6 +1,6 @@
 """Apply Flash Suite's 28 core edits (message 8, section 9) to c167core.c.
 
-Usage (from D:\\Foundation\\emulators\me7):
+Usage (from D:\\Foundation\\emulators\\me7):
     python apply_flashsuite_edits.py "FlashSuite_to_Antler_-_message_8.md" c167core.c [--dry-run]
 
 - Checks the base file's MD5 against the one Flash Suite named (32f26c03...).
