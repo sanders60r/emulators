@@ -1,0 +1,168 @@
+{
+ "program": "P010C900",
+ "image": "S11857 - 1X25T05\\2006 V50 T5 AWD B5254T3 - S11857 P010C900 sw 30684642 A - Dave R - read_P1_20261129_212638.bin",
+ "logging_file": "ME9 P1\\P010C900\\P010C900_Params.xml",
+ "cam_table": true,
+ "immo_state_r13": -10374,
+ "profile": [
+  250.0,
+  1200.0,
+  800.0,
+  800.0,
+  800.0,
+  3000.0,
+  3000.0,
+  800.0,
+  800.0
+ ],
+ "seconds": [
+  {
+   "t": 2.0,
+   "rpm_in": 250.0,
+   "pedal": 0.1,
+   "nmot_w": 998,
+   "rl_w": 2661,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25699,
+   "wnwe_w": 3456,
+   "rpm_out": 249.5,
+   "crank_irqs": 242
+  },
+  {
+   "t": 3.0,
+   "rpm_in": 1200.0,
+   "pedal": 0.1,
+   "nmot_w": 4799,
+   "rl_w": 1549,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 15637,
+   "wnwe_w": 3456,
+   "rpm_out": 1199.75,
+   "crank_irqs": 1398
+  },
+  {
+   "t": 4.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 1894,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 19171,
+   "wnwe_w": 3456,
+   "rpm_out": 799.5,
+   "crank_irqs": 2172
+  },
+  {
+   "t": 5.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 1581,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 16492,
+   "wnwe_w": 3456,
+   "rpm_out": 799.5,
+   "crank_irqs": 2946
+  },
+  {
+   "t": 6.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 1564,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 16341,
+   "wnwe_w": 3456,
+   "rpm_out": 799.5,
+   "crank_irqs": 3718
+  },
+  {
+   "t": 7.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.1,
+   "nmot_w": 11999,
+   "rl_w": 530,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 6436,
+   "wnwe_w": 3456,
+   "rpm_out": 2999.75,
+   "crank_irqs": 6617
+  },
+  {
+   "t": 8.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.1,
+   "nmot_w": 11999,
+   "rl_w": 524,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 6384,
+   "wnwe_w": 3456,
+   "rpm_out": 2999.75,
+   "crank_irqs": 9517
+  },
+  {
+   "t": 9.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2165,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 21435,
+   "wnwe_w": 3456,
+   "rpm_out": 799.5,
+   "crank_irqs": 10291
+  },
+  {
+   "t": 10.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 1687,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 17418,
+   "wnwe_w": 3456,
+   "rpm_out": 799.5,
+   "crank_irqs": 11065
+  }
+ ],
+ "r13": "0x7FFFF0",
+ "fault_words": [
+  "0x8024AE",
+  "0x80263E"
+ ],
+ "faults_keyon": {
+  "0x802638": "0x3103"
+ },
+ "can_immo_flag_r13": -20322,
+ "faults_end": {
+  "0x802638": "0x3103"
+ },
+ "can": [
+  "A: sent 0x90411Ex x496, 0x19E00006x x199, 0x1B600002x x59; armed for 0xFFFFEx x1, 0x100082Cx x1, 0x110483Cx x1, 0x1C04026x x1, 0x2000026x x1, 0x2104136x x1, 0x2804026x x1, 0x2C00020x x1, 0x18DA10F1x x1, 0x18DB33F1x x1, 0x1B700030x x1; listening MB5 0x100082Cx, MB6 0x110483Cx, MB7 0x1C04026x, MB8 0x2000026x, MB9 0x2104136x, MB10 0x2804026x, MB11 0x2C00020x, MB12 0x18DA10F1x, MB13 0x18DB33F1x, MB14 0x1B700030x; dropped -",
+  "B: sent 0x800006x x496, 0x300410Ex x991, 0x3800006x x496; armed for 0xFFFFEx x1, 0x1800022x x1, 0x340412Ex x1, 0x19000026x x1, 0x1920002Ax x1, 0x1A200020x x1, 0x1AA0002Ax x1, 0x1AE0092Cx x1, 0x1BA0493Cx x1, 0x1BE0493Cx x1; listening MB3 0xFFFFEx, MB4 0x1800022x, MB5 0x340412Ex, MB6 0x19000026x, MB7 0x1920002Ax, MB8 0x1A200020x, MB9 0x1AA0002Ax, MB10 0x1AE0092Cx, MB11 0x1BA0493Cx, MB12 0x1BE0493Cx; dropped -",
+  "C: sent -; armed for -; listening -; dropped -"
+ ],
+ "resets": [],
+ "channels": {
+  "wnwe_w": {
+   "address": "0x7FB4D8",
+   "word": true,
+   "writes": 548,
+   "last_writer": "0x119264",
+   "distinct": 1,
+   "values": [
+    3456
+   ],
+   "keyon": 3456
+  }
+ }
+}

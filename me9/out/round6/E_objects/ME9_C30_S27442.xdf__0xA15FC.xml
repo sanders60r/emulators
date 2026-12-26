@@ -1,0 +1,36 @@
+<XDFTABLE uniqueid="0xA15FC" flags="0x0">
+    <title>KLPRDKVSOL - Curve for Physical ranking value for offset mixture adaptation, </title><CATEGORYMEM index="0" category="19" />
+    <description>[17 Dec 2026] New: KLPRDKVSOL curve (missing in this XDF), placed by the Focus RS curve code match; x 0x1D251C s16 X*0.0468750000 (oraim_w), values 0x1D2524 u16 X (dez). Function BGDKVSPR.</description>
+    
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedtypeflags="0x1" mmedaddress="0x1D251C" mmedelementsizebits="16" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>4</indexcount>
+      <units>%</units>
+      <outputtype>1</outputtype>
+      <decimalpl>4</decimalpl>
+      <datatype>0</datatype>
+      <DALINK index="0" />
+      <embedinfo type="1" />
+      <MATH equation="X*0.0468750000">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedcolcount="1" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <units>-</units>
+      <outputtype>4</outputtype>
+      <decimalpl>0</decimalpl>
+      <datatype>0</datatype>
+      <DALINK index="0" />
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedtypeflags="0x0" mmedaddress="0x1D2524" mmedelementsizebits="16" mmedrowcount="1" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <units></units>
+      <decimalpl>2</decimalpl>
+      <outputtype>2</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>

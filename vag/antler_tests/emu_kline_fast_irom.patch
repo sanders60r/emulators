@@ -1,0 +1,22 @@
+--- fastcore/emu_kline_fast.py	2026-11-30 23:13:10.214787139 -0500
++++ fastcore/emu_kline_fast.py	2026-11-30 23:02:17.690222280 -0500
+@@ -72,7 +72,7 @@
+ 
+ 
+ class FastECU(ME75):
+-    def __init__(self, flash, eeprom=None, boot_ms=400, kl15=True, chip=True, **kw):
++    def __init__(self, flash, eeprom=None, boot_ms=400, kl15=True, chip=True, irom=None, rp0h=None, **kw):
+         if eeprom is None:                                            # same default image as the Python-core emulator
+             sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'tests'))
+             from fw360101 import image
+@@ -84,6 +84,10 @@
+                         ('cpu_flash_cmds', [ctypes.c_void_p, ctypes.c_int, ctypes.c_int], None)):
+             f = getattr(L, n); f.argtypes = a; f.restype = r
+         if chip: L.cpu_flash_cmds(self.h, 1, 0x2258)          # Am29F800BB command machine on the flash
++        if irom is not None:                                          # the car's internal ROM (Antler Read CPU ROM): ROMEN = 1
++            L.cpu_set_irom.argtypes = [ctypes.c_void_p, ctypes.c_char_p, ctypes.c_int]
++            L.cpu_set_irom(self.h, bytes(irom), 1)
++        if rp0h is not None: e.cpu.iram[0xF108] = rp0h                # clock / config strap (me75fast sets 0xE0)
+         self.line = Line(self); self.rx = collections.deque(); self.log = []
+         from types import SimpleNamespace
+         e.m = _Mem(self)                                              # compatibility with tests written for the Python core

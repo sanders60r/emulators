@@ -1,0 +1,99 @@
+{'t': 2.0, 'rpm_in': 250.0, 'pedal': 0.1, 'nmot_w': 998, 'rl_w': 2385, 'tmotlin': 192, 'ub': 149, 'ps_w': 23100, 'zwout': 1, 'zwist': 1, 'zwbas': 1, 'msdk_w': 494, 'te_w': 236, 'rpm_out': 249.5, 'crank_irqs': 242}
+{'t': 3.0, 'rpm_in': 1200.0, 'pedal': 0.1, 'nmot_w': 4799, 'rl_w': 1265, 'tmotlin': 192, 'ub': 149, 'ps_w': 12665, 'zwout': 9, 'zwist': 9, 'zwbas': 43, 'msdk_w': 826, 'te_w': 144, 'rpm_out': 1199.75, 'crank_irqs': 1398}
+{'t': 4.0, 'rpm_in': 800.0, 'pedal': 0.1, 'nmot_w': 3198, 'rl_w': 1750, 'tmotlin': 192, 'ub': 149, 'ps_w': 17533, 'zwout': 254, 'zwist': 254, 'zwbas': 33, 'msdk_w': 761, 'te_w': 195, 'rpm_out': 799.5, 'crank_irqs': 2172}
+{'t': 5.0, 'rpm_in': 800.0, 'pedal': 0.1, 'nmot_w': 3198, 'rl_w': 1771, 'tmotlin': 192, 'ub': 149, 'ps_w': 17707, 'zwout': 245, 'zwist': 245, 'zwbas': 32, 'msdk_w': 765, 'te_w': 195, 'rpm_out': 799.5, 'crank_irqs': 2946}
+{'t': 6.0, 'rpm_in': 800.0, 'pedal': 0.1, 'nmot_w': 3198, 'rl_w': 1772, 'tmotlin': 192, 'ub': 149, 'ps_w': 17718, 'zwout': 245, 'zwist': 245, 'zwbas': 32, 'msdk_w': 752, 'te_w': 192, 'rpm_out': 799.5, 'crank_irqs': 3718}
+{'t': 7.0, 'rpm_in': 3000.0, 'pedal': 0.1, 'nmot_w': 11999, 'rl_w': 473, 'tmotlin': 192, 'ub': 149, 'ps_w': 5446, 'zwout': 255, 'zwist': 255, 'zwbas': 58, 'msdk_w': 818, 'te_w': 43, 'rpm_out': 2999.75, 'crank_irqs': 6617}
+{'t': 8.0, 'rpm_in': 3000.0, 'pedal': 0.1, 'nmot_w': 11999, 'rl_w': 469, 'tmotlin': 192, 'ub': 149, 'ps_w': 5421, 'zwout': 255, 'zwist': 255, 'zwbas': 58, 'msdk_w': 809, 'te_w': 43, 'rpm_out': 2999.75, 'crank_irqs': 9517}
+{'t': 9.0, 'rpm_in': 800.0, 'pedal': 0.1, 'nmot_w': 3198, 'rl_w': 1723, 'tmotlin': 192, 'ub': 149, 'ps_w': 17306, 'zwout': 232, 'zwist': 232, 'zwbas': 33, 'msdk_w': 766, 'te_w': 172, 'rpm_out': 799.5, 'crank_irqs': 10291}
+{'t': 10.0, 'rpm_in': 800.0, 'pedal': 0.1, 'nmot_w': 3198, 'rl_w': 1770, 'tmotlin': 192, 'ub': 149, 'ps_w': 17698, 'zwout': 231, 'zwist': 231, 'zwbas': 32, 'msdk_w': 752, 'te_w': 175, 'rpm_out': 799.5, 'crank_irqs': 11065}
+faults key-on {'0x8024C0': '0x3403', '0x8024D0': '0x3403', '0x8024D6': '0x3403', '0x802538': '0x3203', '0x80253A': '0x2803', '0x802572': '0x3403', '0x8025B8': '0x2103', '0x8025E4': '0x3103', '0x802620': '0x3403', '0x802638': '0x3103'}
+faults end {'0x8024C0': '0x3403', '0x8024D0': '0x3403', '0x8024D6': '0x3403', '0x802538': '0x3203', '0x80253A': '0x2803', '0x802572': '0x3403', '0x8025A0': '0x2403', '0x8025B8': '0x2103', '0x8025E4': '0x3103', '0x802620': '0x3403', '0x802638': '0x3103', '0x80263A': '0x3103'}
+resets []
+{
+ "zwout": {
+  "address": "0x7FBC50",
+  "word": false,
+  "writes": 470,
+  "last_writer": "0x114C1C",
+  "distinct": 22,
+  "values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   "..."
+  ],
+  "keyon": 0
+ },
+ "zwist": {
+  "address": "0x7FBC4E",
+  "word": false,
+  "writes": 470,
+  "last_writer": "0x114BF4",
+  "distinct": 22,
+  "values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   "..."
+  ],
+  "keyon": 0
+ },
+ "zwbas": {
+  "address": "0x7FBC4C",
+  "word": false,
+  "writes": 470,
+  "last_writer": "0x114B98",
+  "distinct": 14,
+  "values": [
+   0,
+   1,
+   11,
+   32,
+   33,
+   34,
+   "..."
+  ],
+  "keyon": 0
+ },
+ "msdk_w": {
+  "address": "0x7FAE32",
+  "word": true,
+  "writes": 940,
+  "last_writer": "0x10E748",
+  "distinct": 55,
+  "values": [
+   0,
+   232,
+   278,
+   494,
+   613,
+   683,
+   "..."
+  ],
+  "keyon": 0
+ },
+ "te_w": {
+  "address": "0x7FB6B6",
+  "word": true,
+  "writes": 940,
+  "last_writer": "0x113FB4",
+  "distinct": 38,
+  "values": [
+   0,
+   43,
+   73,
+   86,
+   110,
+   126,
+   "..."
+  ],
+  "keyon": 0
+ }
+}

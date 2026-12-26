@@ -1,0 +1,39 @@
+<XDFTABLE uniqueid="0x104A6">
+    <title>KFWKSTAB - factor cold re-start for reduction of starting fuel</title><CATEGORYMEM index="1" category="20" /><CATEGORYMEM index="0" category="3" />
+    <description>[17 Dec 2026] x axis added: tabst_w (time after start, A2L t1sxs_uw_q1) u16 unsigned X s at 0x1C553A, record 0x1C5538 (u8 nx=4, u8 ny=4, x 4*u16, y 4*u8 tmst, 16*u8 values column-major); code block 117254 -&gt; 10EE84 identical to the Focus RS one (A2L tabst_w/tmst). y, z unchanged. Old: x none; y 0x1C5542 u8 x4 X*0.75-48; z 0x1C5546 u8 x16 X*0.0078125. [PORT FORD ME9.0C - exact content match, relocated -6836] [BOSCH A2L] factor cold re-start for reduction of starting fuel. Bosch function ESSTT - 30.40 Injection duration at start. MAP 4x4, layout KfAxUbAyUbSstxUwSstyUbWUb, UBYTE at 0x1C6FFA (COLUMN_DIR - stored column-major, so shown transposed with the axes swapped).</description>
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedtypeflags="0x0" mmedaddress="0x1C553A" mmedelementsizebits="16" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>4</indexcount>
+      <units>s</units>
+      <outputtype>1</outputtype>
+      <decimalpl>0</decimalpl>
+      <datatype>0</datatype>
+      <DALINK index="0" />
+      <embedinfo type="1" />
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedtypeflags="0x0" mmedaddress="0x1C5542" mmedelementsizebits="8" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>4</indexcount>
+      <units>Grad C</units>
+      <outputtype>1</outputtype>
+      <decimalpl>2</decimalpl>
+      <datatype>0</datatype>
+      <DALINK index="0" />
+      <embedinfo type="1" />
+      <MATH equation="X*0.75-48">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedtypeflags="0x4" mmedaddress="0x1C5546" mmedelementsizebits="8" mmedrowcount="4" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <units>-</units>
+      <decimalpl>4</decimalpl>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.0078125">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>

@@ -1,0 +1,29 @@
+--- /mnt/user-data/uploads/Foundation/emulators/vag/fastcore/c167core.c	2026-11-30 18:55:27.320770984 -0500
++++ /home/claude/vagemu/fastcore/c167core.c	2026-11-30 20:34:32.992303080 -0500
+@@ -54,6 +54,7 @@
+     int ext_count, ext_kind, ext_esfr, ext_loaded;
+     uint32_t ext_val;
+     uint64_t icount, states;
++    uint64_t wdt_last, wdt_maxgap, wdt_count;   /* SRVWDT bookkeeping (Antler fast-read tests) */
+     uint8_t hook_r[0x800], hook_w[0x800];
+     rd_cb_t rd_cb;
+     wr_cb_t wr_cb;
+@@ -772,6 +773,10 @@
+     case 0xA5: case 0xA7: case 0x87: case 0xB5:
+         if ((c->strict & 2) && !protected_ok(op, b1, w2)) { c->ip = pc; hw_trap(c, 0x0008, 0x0A); return 0; }   /* PRTFLT */
+         if (op == 0xB5) c->einit = 1;
++        if (op == 0xA7) {                            /* SRVWDT: longest gap between services */
++            if (c->wdt_last && c->states - c->wdt_last > c->wdt_maxgap) c->wdt_maxgap = c->states - c->wdt_last;
++            c->wdt_last = c->states; c->wdt_count++;
++        }
+         if (op == 0x87 && (c->strict & 4)) c->idle = 1;
+         break;
+     case 0xB7:
+@@ -1189,6 +1194,7 @@
+     c->ext_loaded = 0; c->ext_count = 0; c->ext_kind = 0; c->ext_esfr = 0;
+ }
+ EXPORT void cpu_soft_reset(Cpu *c) { soft_reset(c); }
++EXPORT void cpu_wdt_stats(Cpu *c, uint64_t *out, int clear) { out[0] = c->wdt_maxgap; out[1] = c->wdt_count; out[2] = c->wdt_last; if (clear) c->wdt_maxgap = 0; }
+ EXPORT int cpu_step1(Cpu *c) { g = c; return step(c); }   /* one instruction, no peripheral tick (lockstep tests) */
+ EXPORT void cpu_set_ip(Cpu *c, uint32_t ip) { c->ip = ip & 0xFFFF; }
+ EXPORT int cpu_ext_pending(Cpu *c) { return c->ext_count; }

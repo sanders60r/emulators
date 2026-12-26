@@ -1,0 +1,653 @@
+{
+ "program": "P010E500",
+ "image": "S17576 - 1X25T07\\2008 V50 T5 B5254T7 - S17576 P010E500 sw 31286244 AA - accel - read_P1_20261128_185530.bin",
+ "logging_file": "ME9 P1\\31286244\\31286244_Params.xml",
+ "cam_table": true,
+ "immo_state_r13": -10592,
+ "profile": [
+  250.0,
+  1200.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  [
+   2000.0,
+   0.3
+  ],
+  [
+   2000.0,
+   0.3
+  ],
+  [
+   2000.0,
+   0.3
+  ],
+  [
+   2000.0,
+   0.3
+  ],
+  [
+   2000.0,
+   0.3
+  ],
+  [
+   2000.0,
+   0.3
+  ],
+  [
+   2000.0,
+   0.3
+  ],
+  [
+   2000.0,
+   0.3
+  ],
+  [
+   2000.0,
+   0.3
+  ],
+  [
+   2000.0,
+   0.3
+  ],
+  [
+   3000.0,
+   0.45
+  ],
+  [
+   3000.0,
+   0.45
+  ],
+  [
+   3000.0,
+   0.45
+  ],
+  [
+   3000.0,
+   0.45
+  ],
+  [
+   3000.0,
+   0.45
+  ],
+  [
+   3000.0,
+   0.45
+  ],
+  [
+   3000.0,
+   0.45
+  ],
+  [
+   3000.0,
+   0.45
+  ],
+  [
+   3000.0,
+   0.45
+  ],
+  [
+   3000.0,
+   0.45
+  ],
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0,
+  800.0
+ ],
+ "seconds": [
+  {
+   "t": 2.0,
+   "rpm_in": 250.0,
+   "pedal": 0.1,
+   "nmot_w": 998,
+   "rl_w": 2621,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25320,
+   "rpm_out": 249.5,
+   "crank_irqs": 242
+  },
+  {
+   "t": 3.0,
+   "rpm_in": 1200.0,
+   "pedal": 0.1,
+   "nmot_w": 4799,
+   "rl_w": 2325,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 22394,
+   "rpm_out": 1199.75,
+   "crank_irqs": 1398
+  },
+  {
+   "t": 4.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2540,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24604,
+   "rpm_out": 799.5,
+   "crank_irqs": 2172
+  },
+  {
+   "t": 5.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2537,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24582,
+   "rpm_out": 799.5,
+   "crank_irqs": 2946
+  },
+  {
+   "t": 6.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2534,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24554,
+   "rpm_out": 799.5,
+   "crank_irqs": 3718
+  },
+  {
+   "t": 7.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2534,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24556,
+   "rpm_out": 799.5,
+   "crank_irqs": 4492
+  },
+  {
+   "t": 8.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2534,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24559,
+   "rpm_out": 799.5,
+   "crank_irqs": 5266
+  },
+  {
+   "t": 9.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2537,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24584,
+   "rpm_out": 799.5,
+   "crank_irqs": 6038
+  },
+  {
+   "t": 10.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2538,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24589,
+   "rpm_out": 799.5,
+   "crank_irqs": 6812
+  },
+  {
+   "t": 11.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2537,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24582,
+   "rpm_out": 799.5,
+   "crank_irqs": 7586
+  },
+  {
+   "t": 12.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2534,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24554,
+   "rpm_out": 799.5,
+   "crank_irqs": 8358
+  },
+  {
+   "t": 13.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2534,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24557,
+   "rpm_out": 799.5,
+   "crank_irqs": 9132
+  },
+  {
+   "t": 14.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2534,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24554,
+   "rpm_out": 799.5,
+   "crank_irqs": 9906
+  },
+  {
+   "t": 15.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2536,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24572,
+   "rpm_out": 799.5,
+   "crank_irqs": 10678
+  },
+  {
+   "t": 16.0,
+   "rpm_in": 2000.0,
+   "pedal": 0.3,
+   "nmot_w": 7998,
+   "rl_w": 2738,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25642,
+   "rpm_out": 1999.5,
+   "crank_irqs": 12611
+  },
+  {
+   "t": 17.0,
+   "rpm_in": 2000.0,
+   "pedal": 0.3,
+   "nmot_w": 7998,
+   "rl_w": 2742,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25742,
+   "rpm_out": 1999.5,
+   "crank_irqs": 14545
+  },
+  {
+   "t": 18.0,
+   "rpm_in": 2000.0,
+   "pedal": 0.3,
+   "nmot_w": 7998,
+   "rl_w": 2738,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25699,
+   "rpm_out": 1999.5,
+   "crank_irqs": 16477
+  },
+  {
+   "t": 19.0,
+   "rpm_in": 2000.0,
+   "pedal": 0.3,
+   "nmot_w": 7998,
+   "rl_w": 2730,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25633,
+   "rpm_out": 1999.5,
+   "crank_irqs": 18411
+  },
+  {
+   "t": 20.0,
+   "rpm_in": 2000.0,
+   "pedal": 0.3,
+   "nmot_w": 7998,
+   "rl_w": 2732,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25648,
+   "rpm_out": 1999.5,
+   "crank_irqs": 20345
+  },
+  {
+   "t": 21.0,
+   "rpm_in": 2000.0,
+   "pedal": 0.3,
+   "nmot_w": 7998,
+   "rl_w": 2732,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25589,
+   "rpm_out": 1999.5,
+   "crank_irqs": 22277
+  },
+  {
+   "t": 22.0,
+   "rpm_in": 2000.0,
+   "pedal": 0.3,
+   "nmot_w": 7998,
+   "rl_w": 2734,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25607,
+   "rpm_out": 1999.5,
+   "crank_irqs": 24211
+  },
+  {
+   "t": 23.0,
+   "rpm_in": 2000.0,
+   "pedal": 0.3,
+   "nmot_w": 7998,
+   "rl_w": 2732,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25587,
+   "rpm_out": 1999.5,
+   "crank_irqs": 26145
+  },
+  {
+   "t": 24.0,
+   "rpm_in": 2000.0,
+   "pedal": 0.3,
+   "nmot_w": 7998,
+   "rl_w": 2735,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25614,
+   "rpm_out": 1999.5,
+   "crank_irqs": 28077
+  },
+  {
+   "t": 25.0,
+   "rpm_in": 2000.0,
+   "pedal": 0.3,
+   "nmot_w": 7998,
+   "rl_w": 2728,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25555,
+   "rpm_out": 1999.5,
+   "crank_irqs": 30011
+  },
+  {
+   "t": 26.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.45,
+   "nmot_w": 11999,
+   "rl_w": 3499,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 31350,
+   "rpm_out": 2999.75,
+   "crank_irqs": 32911
+  },
+  {
+   "t": 27.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.45,
+   "nmot_w": 11999,
+   "rl_w": 3652,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 32636,
+   "rpm_out": 2999.75,
+   "crank_irqs": 35811
+  },
+  {
+   "t": 28.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.45,
+   "nmot_w": 11999,
+   "rl_w": 3679,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 32858,
+   "rpm_out": 2999.75,
+   "crank_irqs": 38711
+  },
+  {
+   "t": 29.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.45,
+   "nmot_w": 11999,
+   "rl_w": 3682,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 32886,
+   "rpm_out": 2999.75,
+   "crank_irqs": 41611
+  },
+  {
+   "t": 30.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.45,
+   "nmot_w": 11999,
+   "rl_w": 3704,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 33067,
+   "rpm_out": 2999.75,
+   "crank_irqs": 44512
+  },
+  {
+   "t": 31.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.45,
+   "nmot_w": 11999,
+   "rl_w": 3698,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 33015,
+   "rpm_out": 2999.75,
+   "crank_irqs": 47412
+  },
+  {
+   "t": 32.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.45,
+   "nmot_w": 11999,
+   "rl_w": 3702,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 33043,
+   "rpm_out": 2999.75,
+   "crank_irqs": 50312
+  },
+  {
+   "t": 33.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.45,
+   "nmot_w": 11999,
+   "rl_w": 3702,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 33072,
+   "rpm_out": 2999.75,
+   "crank_irqs": 53212
+  },
+  {
+   "t": 34.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.45,
+   "nmot_w": 11999,
+   "rl_w": 3704,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 33110,
+   "rpm_out": 2999.75,
+   "crank_irqs": 56112
+  },
+  {
+   "t": 35.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.45,
+   "nmot_w": 11999,
+   "rl_w": 3702,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 33099,
+   "rpm_out": 2999.75,
+   "crank_irqs": 59012
+  },
+  {
+   "t": 36.0,
+   "rpm_in": 800.0,
+   "pedal": 0.45,
+   "nmot_w": 3198,
+   "rl_w": 2609,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 25134,
+   "rpm_out": 799.5,
+   "crank_irqs": 59786
+  },
+  {
+   "t": 37.0,
+   "rpm_in": 800.0,
+   "pedal": 0.45,
+   "nmot_w": 3198,
+   "rl_w": 2526,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24545,
+   "rpm_out": 799.5,
+   "crank_irqs": 60558
+  },
+  {
+   "t": 38.0,
+   "rpm_in": 800.0,
+   "pedal": 0.45,
+   "nmot_w": 3198,
+   "rl_w": 2529,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24567,
+   "rpm_out": 799.5,
+   "crank_irqs": 61332
+  },
+  {
+   "t": 39.0,
+   "rpm_in": 800.0,
+   "pedal": 0.45,
+   "nmot_w": 3198,
+   "rl_w": 2530,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24583,
+   "rpm_out": 799.5,
+   "crank_irqs": 62106
+  },
+  {
+   "t": 40.0,
+   "rpm_in": 800.0,
+   "pedal": 0.45,
+   "nmot_w": 3198,
+   "rl_w": 2530,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24585,
+   "rpm_out": 799.5,
+   "crank_irqs": 62878
+  },
+  {
+   "t": 41.0,
+   "rpm_in": 800.0,
+   "pedal": 0.45,
+   "nmot_w": 3198,
+   "rl_w": 2521,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24559,
+   "rpm_out": 799.5,
+   "crank_irqs": 63652
+  },
+  {
+   "t": 42.0,
+   "rpm_in": 800.0,
+   "pedal": 0.45,
+   "nmot_w": 3198,
+   "rl_w": 2520,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24549,
+   "rpm_out": 799.5,
+   "crank_irqs": 64426
+  },
+  {
+   "t": 43.0,
+   "rpm_in": 800.0,
+   "pedal": 0.45,
+   "nmot_w": 3198,
+   "rl_w": 2523,
+   "tmotlin": 192,
+   "ub": 149,
+   "ps_w": 24572,
+   "rpm_out": 799.5,
+   "crank_irqs": 65198
+  }
+ ],
+ "r13": "0x7FFFF0",
+ "fault_words": [
+  "0x8025FA",
+  "0x80278E"
+ ],
+ "faults_keyon": {
+  "0x802788": "0x3103"
+ },
+ "can_immo_flag_r13": -20276,
+ "faults_end": {
+  "0x8026A2": "0x3103",
+  "0x8026D2": "0x0101",
+  "0x802730": "0x2803",
+  "0x802756": "0x0101",
+  "0x802758": "0x2403",
+  "0x802788": "0x3103"
+ },
+ "can": [
+  "A: sent 0x90411Ex x2142, 0x19E00006x x857, 0x1B600002x x252; armed for 0xFFFFEx x1, 0x100082Cx x1, 0x110483Cx x1, 0x1C04026x x1, 0x2000026x x1, 0x2104136x x1, 0x2804026x x1, 0x2C00020x x1, 0x18DA10F1x x1, 0x18DB33F1x x1, 0x1B700030x x1; listening MB5 0x100082Cx, MB6 0x110483Cx, MB7 0x1C04026x, MB8 0x2000026x, MB9 0x2104136x, MB10 0x2804026x, MB11 0x2C00020x, MB12 0x18DA10F1x, MB13 0x18DB33F1x, MB14 0x1B700030x; dropped -",
+  "B: sent 0x800006x x1000, 0x300410Ex x2000, 0x3800006x x1000; armed for 0xFFFFEx x1, 0x1800022x x1, 0x340412Ex x1, 0x19000026x x1, 0x1920002Ax x1, 0x1A200020x x1, 0x1AA0002Ax x1, 0x1AE0092Cx x1, 0x1BA0493Cx x1, 0x1BE0493Cx x1; listening MB3 0xFFFFEx, MB4 0x1800022x, MB5 0x340412Ex, MB6 0x19000026x, MB7 0x1920002Ax, MB8 0x1A200020x, MB9 0x1AA0002Ax, MB10 0x1AE0092Cx, MB11 0x1BA0493Cx, MB12 0x1BE0493Cx; dropped -",
+  "C: sent -; armed for -; listening -; dropped -"
+ ],
+ "resets": [],
+ "channels": {
+  "tmotlin": {
+   "address": "0x8043B0",
+   "word": false,
+   "writes": 419,
+   "last_writer": "0x176C7C",
+   "distinct": 1,
+   "values": [
+    192
+   ],
+   "keyon": 192
+  }
+ }
+}

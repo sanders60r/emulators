@@ -1,0 +1,35 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+
+# --- Native build artifacts (rebuild per platform; see each platform's build_*.bat) ---
+*.dll
+*.so
+*.dylib
+*.exe
+*.o
+*.obj
+*.lib
+*.exp
+*.pdb
+
+# --- ECU firmware images & live ECU state: manufacturer IP, never committed. ---
+# Stock firmware, RAM dumps and logging libraries are read from the external
+# archive (default D:\Foundation\ECU_File_Archive; override with ME7_FOUNDATION).
+*.bin
+**/dumps/
+**/state/
+
+# --- Regenerable analysis data / research scratch ---
+*.csv
+*.zip
+*.log
+*.before_flashsuite
+**/mapport_out/
+**/test outputs/
+**/addrcache/
+**/logs/
+
+# --- Vendor hardware manuals (Renesas/Infineon copyright; kept locally, not redistributed) ---
+denso/docs/

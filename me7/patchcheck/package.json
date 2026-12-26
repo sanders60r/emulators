@@ -1,0 +1,6 @@
+{
+  "name": "me7-patchcheck",
+  "private": true,
+  "description": "Runs the Foundation patcher pages headless for the ME7 emulator patch checker",
+  "dependencies": { "jsdom": "^26.0.0" }
+}

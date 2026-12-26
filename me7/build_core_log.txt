@@ -1,0 +1,6 @@
+Python bitness target: x64
+Visual Studio: C:\Program Files\Microsoft Visual Studio\18\Community
+c167core.c
+   Creating library c167core.lib and object c167core.exp
+Built c167core.dll (x64)
+exit=0 

@@ -1,0 +1,38 @@
+{
+ "program": "P010E500",
+ "bin": "D:\\Foundation\\ECU_File_Archive\\Flash Bins\\ME9\\S17576 - 1X25T07\\2008 V50 T5 B5254T7 - S17576 P010E500 sw 31286244 AA - accel - read_P1_20261128_185530.bin",
+ "fatal_handler": 70144,
+ "patched_markers": [],
+ "status": "ok",
+ "simulated_s": 10.0,
+ "wall_s": 7.5,
+ "mips": 74.6,
+ "tb_ticks": 11869,
+ "ext_irqs": 30219,
+ "monitor": {
+  "right": 170,
+  "wrong": 2,
+  "ec": 0,
+  "table": true,
+  "table_off": 31178,
+  "adj_off": 18270
+ },
+ "dptram_record": 909988,
+ "qspi": {
+  "0": 103,
+  "1": 1380,
+  "3": 3960,
+  "4": 992,
+  "6": 1979,
+  "7": 34
+ },
+ "eeprom": {
+  "reads": 1683,
+  "writes": 0
+ },
+ "resets": [],
+ "pc": 850848,
+ "dumps": [],
+ "keyon_s": 1.0,
+ "unknown_regs": 829
+}

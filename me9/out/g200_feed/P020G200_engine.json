@@ -1,0 +1,276 @@
+{
+ "program": "P020G200",
+ "image": "D:/Foundation/ECU_File_Archive/Flash Bins/ME9/S27438 - 3X25T00/0261209108_xRom v70.bin",
+ "logging_file": "D:\\Foundation\\emulators\me7\\me9\\xport\\P020G200.csv",
+ "cam_table": true,
+ "immo_state_r13": -10142,
+ "profile": [
+  250.0,
+  1200.0,
+  800.0,
+  800.0,
+  800.0,
+  3000.0,
+  3000.0,
+  800.0,
+  800.0
+ ],
+ "seconds": [
+  {
+   "t": 2.0,
+   "rpm_in": 250.0,
+   "pedal": 0.1,
+   "nmot_w": 998,
+   "rl_w": 2670,
+   "tmotlin": 192,
+   "ub": 19,
+   "ps_w": 25654,
+   "zwout": 251,
+   "msdk_w": 152,
+   "mshfm_w": 151,
+   "pvdkds_w": 24616,
+   "ldtvm": 0,
+   "rpm_out": 249.5,
+   "crank_irqs": 242
+  },
+  {
+   "t": 3.0,
+   "rpm_in": 1200.0,
+   "pedal": 0.1,
+   "nmot_w": 4799,
+   "rl_w": 1578,
+   "tmotlin": 192,
+   "ub": 19,
+   "ps_w": 16349,
+   "zwout": 251,
+   "msdk_w": 457,
+   "mshfm_w": 449,
+   "pvdkds_w": 25862,
+   "ldtvm": 0,
+   "rpm_out": 1199.75,
+   "crank_irqs": 1398
+  },
+  {
+   "t": 4.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2096,
+   "tmotlin": 192,
+   "ub": 19,
+   "ps_w": 20708,
+   "zwout": 238,
+   "msdk_w": 377,
+   "mshfm_w": 372,
+   "pvdkds_w": 25880,
+   "ldtvm": 0,
+   "rpm_out": 799.5,
+   "crank_irqs": 2172
+  },
+  {
+   "t": 5.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 1744,
+   "tmotlin": 192,
+   "ub": 19,
+   "ps_w": 17796,
+   "zwout": 244,
+   "msdk_w": 305,
+   "mshfm_w": 314,
+   "pvdkds_w": 25846,
+   "ldtvm": 0,
+   "rpm_out": 799.5,
+   "crank_irqs": 2946
+  },
+  {
+   "t": 6.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 1616,
+   "tmotlin": 192,
+   "ub": 19,
+   "ps_w": 16687,
+   "zwout": 244,
+   "msdk_w": 295,
+   "mshfm_w": 293,
+   "pvdkds_w": 25814,
+   "ldtvm": 0,
+   "rpm_out": 799.5,
+   "crank_irqs": 3718
+  },
+  {
+   "t": 7.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.1,
+   "nmot_w": 11999,
+   "rl_w": 504,
+   "tmotlin": 192,
+   "ub": 19,
+   "ps_w": 6134,
+   "zwout": 13,
+   "msdk_w": 347,
+   "mshfm_w": 346,
+   "pvdkds_w": 25962,
+   "ldtvm": 0,
+   "rpm_out": 2999.75,
+   "crank_irqs": 6617
+  },
+  {
+   "t": 8.0,
+   "rpm_in": 3000.0,
+   "pedal": 0.1,
+   "nmot_w": 11999,
+   "rl_w": 511,
+   "tmotlin": 192,
+   "ub": 19,
+   "ps_w": 6185,
+   "zwout": 13,
+   "msdk_w": 362,
+   "mshfm_w": 349,
+   "pvdkds_w": 26024,
+   "ldtvm": 0,
+   "rpm_out": 2999.75,
+   "crank_irqs": 9517
+  },
+  {
+   "t": 9.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 2133,
+   "tmotlin": 192,
+   "ub": 19,
+   "ps_w": 21020,
+   "zwout": 244,
+   "msdk_w": 391,
+   "mshfm_w": 379,
+   "pvdkds_w": 25848,
+   "ldtvm": 0,
+   "rpm_out": 799.5,
+   "crank_irqs": 10291
+  },
+  {
+   "t": 10.0,
+   "rpm_in": 800.0,
+   "pedal": 0.1,
+   "nmot_w": 3198,
+   "rl_w": 1794,
+   "tmotlin": 192,
+   "ub": 19,
+   "ps_w": 18235,
+   "zwout": 244,
+   "msdk_w": 352,
+   "mshfm_w": 317,
+   "pvdkds_w": 25848,
+   "ldtvm": 0,
+   "rpm_out": 799.5,
+   "crank_irqs": 11065
+  }
+ ],
+ "r13": "0x7FFFF0",
+ "fault_words": [
+  "0x8028F8",
+  "0x802AB0"
+ ],
+ "faults_keyon": {
+  "0x802AAA": "0x3103"
+ },
+ "can_immo_flag_r13": null,
+ "faults_end": {
+  "0x8029B4": "0x3803",
+  "0x802A40": "0x2403",
+  "0x802A4E": "0x2103",
+  "0x802AAA": "0x3103",
+  "0x802AAE": "0x3403"
+ },
+ "can": [
+  "A: sent -; armed for 0x70 x1, 0x83 x1, 0x117 x1, 0x127 x1, 0x150 x1, 0x160 x2, 0x1D1 x1, 0x1FF x1, 0x20A x1, 0x318 x1, 0x335 x1, 0x340 x1, 0x39B x1, 0x3EE x1, 0x496 x1, 0x4A3 x1, 0x7C0 x1, 0x7DF x1, 0x7E0 x1, 0x7FF x1; listening MB0 0x160; dropped {131: 272, 279: 272, 295: 272, 336: 272, 465: 272, 511: 272, 522: 272, 792: 272, 821: 272, 832: 272, 923: 272, 1006: 272, 1174: 272, 1187: 272}",
+  "B: sent 0x30 x299, 0x125 x224, 0x12A x299, 0x143 x224, 0x157 x224, 0x167 x224, 0x315 x150, 0x385 x100, 0x392 x100, 0x3D3 x75, 0x4CA x7; armed for 0x120 x1, 0x369 x1, 0x3F2 x1, 0x7FF x2; listening -; dropped {288: 272, 873: 272, 1010: 272}",
+  "C: sent -; armed for 0x94 x1, 0x105 x1, 0x148 x1, 0x149 x1, 0x2FA x1, 0x400 x2, 0x405 x2, 0x471 x1, 0x631 x1, 0x7DF x2, 0x7E0 x2; listening MB1 0x400, MB2 0x405, MB3 0x7DF, MB4 0x7E0; dropped {148: 272, 261: 272, 328: 272, 329: 272, 762: 272, 1137: 272}"
+ ],
+ "resets": [],
+ "channels": {
+  "zwout": {
+   "address": "0x7FBCEA",
+   "word": false,
+   "writes": 470,
+   "last_writer": "0x117234",
+   "distinct": 22,
+   "values": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    "..."
+   ],
+   "keyon": 0
+  },
+  "msdk_w": {
+   "address": "0x7FAE44",
+   "word": true,
+   "writes": 940,
+   "last_writer": "0x113738",
+   "distinct": 65,
+   "values": [
+    0,
+    142,
+    152,
+    165,
+    283,
+    288,
+    "..."
+   ],
+   "keyon": 0
+  },
+  "mshfm_w": {
+   "address": "0x7FBCFA",
+   "word": true,
+   "writes": 950,
+   "last_writer": "0x113074",
+   "distinct": 62,
+   "values": [
+    0,
+    78,
+    151,
+    207,
+    283,
+    291,
+    "..."
+   ],
+   "keyon": 0
+  },
+  "pvdkds_w": {
+   "address": "0x7FB5D2",
+   "word": true,
+   "writes": 950,
+   "last_writer": "0x1124E0",
+   "distinct": 33,
+   "values": [
+    24616,
+    25468,
+    25632,
+    25714,
+    25796,
+    25812,
+    "..."
+   ],
+   "keyon": 27032
+  },
+  "ldtvm": {
+   "address": "0x7FA9A1",
+   "word": false,
+   "writes": 179,
+   "last_writer": "0x13AE78",
+   "distinct": 1,
+   "values": [
+    0
+   ],
+   "keyon": 0
+  }
+ }
+}

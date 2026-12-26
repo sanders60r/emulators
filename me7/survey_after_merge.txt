@@ -1,0 +1,4 @@
+50GPHJ     1024kB 40MHz idle   900 rpm  4000: rl  85.9 rlsol 105.9  resets -              missing -                              faults(0)   pending -  [2s]
+50GSHJ     1024kB 40MHz idle   900 rpm  4000: rl 116.9 rlsol 134.9  resets -              missing DVE_DIR_W,DVE_DONE_W           faults(0)   pending -  [2s]
+50GMHJ     1024kB 40MHz idle   900 rpm  4000: rl  86.1 rlsol 105.9  resets -              missing -                              faults(0)   pending -  [2s]
+^C

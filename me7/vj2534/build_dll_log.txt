@@ -1,0 +1,4 @@
+me7emu_j2534.c
+   Creating library me7emu_j2534.lib and object me7emu_j2534.exp
+Built me7emu_j2534.dll (32-bit)
+exit=0 

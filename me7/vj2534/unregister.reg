@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+; Removes the ME7 emulator cable entry (register.reg). Double-click to import.
+
+[-HKEY_LOCAL_MACHINE\SOFTWARE\WOW6432Node\PassThruSupport.04.04\ME7 Emulator]

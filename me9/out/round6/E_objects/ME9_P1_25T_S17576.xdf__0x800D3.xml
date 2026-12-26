@@ -1,0 +1,36 @@
+<XDFTABLE uniqueid="0x800D3" flags="0x0">
+    <title>KLPRDKVSOH - Curve for Physical ranking value for offset mixture adaptation, </title><CATEGORYMEM index="0" category="19" />
+    <description>[17 Dec 2026] Moved to the real KLPRDKVS curve (Focus RS curve code match, A2L CURVE): x 0x1D29D4 s16 X*0.0468750000, values 0x1D29DC u16 X (dez). Old: x 0x1D0318 X*0.0468750000, z 0x1D0320 X, which is the 4x4 map KFMDDSLAD (kept/added under that name). [BOSCH A2L via Ford ME9.0C] Curve for Physical ranking value for offset mixture adaptation, value to high. Function BGDKVSPR - 1.20 Berechnung der physical ranking values for die Gemischadaption. [BOSCH LABEL] KLPRDKVSOH. [WINOLS DAMOS] Curve for Physical ranking value for offset mixture adaptation, value to high. Bosch function BGDKVSPR - 1.20 Berechnung der physical ranking values for die Gemischadaption. [from the ME9_V70_S27438 definition, placed on S17576 by structure: the sequence of axis records (counts, widths, spacing) around it matches that definition uniquely, every axis reads big-endian rising here, and the data ends before the next record. No donor image was available, so this is structure-proven, not byte-proven - [...]</description>
+    
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedtypeflags="0x1" mmedaddress="0x1D29D4" mmedelementsizebits="16" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>4</indexcount>
+      <units>%</units>
+      <outputtype>1</outputtype>
+      <decimalpl>4</decimalpl>
+      <datatype>0</datatype>
+      <DALINK index="0" />
+      <embedinfo type="1" />
+      <MATH equation="X*0.0468750000">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedcolcount="1" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <units>-</units>
+      <outputtype>4</outputtype>
+      <decimalpl>0</decimalpl>
+      <datatype>0</datatype>
+      <DALINK index="0" />
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedtypeflags="0x0" mmedaddress="0x1D29DC" mmedelementsizebits="16" mmedrowcount="1" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <units></units>
+      <decimalpl>2</decimalpl>
+      <outputtype>2</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>

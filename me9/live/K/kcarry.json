@@ -1,0 +1,2129 @@
+{
+ "wkr": {
+  "name": "wkr",
+  "desc": "cylinderindividual ignition retarding value knock control",
+  "dtype": "UBYTE",
+  "conv": "zw_ub_qn0p75",
+  "address": 8406345,
+  "n": 5,
+  "bitmask": null,
+  "sites": 2,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x80463D",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "11D878",
+      "g_pc": "12B344",
+      "off": 0,
+      "ins": "addi r11, r13, 0x464d"
+     },
+     {
+      "focus_pc": "11D890",
+      "g_pc": "12B35C",
+      "off": 0,
+      "ins": "addi r12, r13, 0x464d"
+     }
+    ]
+   }
+  ]
+ },
+ "wkrdy": {
+  "name": "wkrdy",
+  "desc": "ignition retard during dyn-function of knock control",
+  "dtype": "UBYTE",
+  "conv": "zw_ub_qn0p75",
+  "address": 8406350,
+  "n": 1,
+  "bitmask": null,
+  "sites": 2,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x804642",
+    "writes": [
+     {
+      "focus_pc": "114E3C",
+      "g_pc": "11ED54",
+      "off": 0,
+      "ins": "stb r3, 0x4652(r13)"
+     },
+     {
+      "focus_pc": "114E50",
+      "g_pc": "11ED68",
+      "off": 0,
+      "ins": "stb r3, 0x4652(r13)"
+     }
+    ],
+    "reads": []
+   }
+  ]
+ },
+ "wkrm": {
+  "name": "wkrm",
+  "desc": "average value of individual ignition retarting by knocking",
+  "dtype": "UBYTE",
+  "conv": "zw_ub_qn0p75",
+  "address": 8406351,
+  "n": 1,
+  "bitmask": null,
+  "sites": 2,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x804643",
+    "writes": [
+     {
+      "focus_pc": "11D824",
+      "g_pc": "12B2F0",
+      "off": 0,
+      "ins": "stb r5, 0x4653(r13)"
+     }
+    ],
+    "reads": []
+   }
+  ]
+ },
+ "wkrma": {
+  "name": "wkrma",
+  "desc": "Average value of ignition retarding by KC, generally(limpe home with safety)",
+  "dtype": "UBYTE",
+  "conv": "zw_ub_qn0p75",
+  "address": 8406352,
+  "n": 1,
+  "bitmask": null,
+  "sites": 8,
+  "unmatched": 3,
+  "votes": [
+   {
+    "g210": "0x804644",
+    "writes": [
+     {
+      "focus_pc": "11D854",
+      "g_pc": "12B320",
+      "off": 0,
+      "ins": "stb r5, 0x4654(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "1663E0",
+      "g_pc": "17A280",
+      "off": 0,
+      "ins": "lbz r12, 0x4654(r13)"
+     },
+     {
+      "focus_pc": "16DDE0",
+      "g_pc": "173810",
+      "off": 0,
+      "ins": "lbz r29, 0x4654(r13)"
+     },
+     {
+      "focus_pc": "16DE24",
+      "g_pc": "173854",
+      "off": 0,
+      "ins": "lbz r29, 0x4654(r13)"
+     },
+     {
+      "focus_pc": "16DE70",
+      "g_pc": "1738A0",
+      "off": 0,
+      "ins": "lbz r29, 0x4654(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "wkrv": {
+  "name": "wkrv",
+  "desc": "cylinderindividual ignition retarding value of knock control",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369448,
+  "n": 8,
+  "bitmask": null,
+  "sites": 8,
+  "unmatched": 4,
+  "votes": [
+   {
+    "g210": "0x7FB249",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "114DC8",
+      "g_pc": "11ECE0",
+      "off": 0,
+      "ins": "addi r7, r13, -0x4da7"
+     },
+     {
+      "focus_pc": "11C9C4",
+      "g_pc": "12A470",
+      "off": 0,
+      "ins": "addi r11, r13, -0x4da7"
+     },
+     {
+      "focus_pc": "11D85C",
+      "g_pc": "12B328",
+      "off": 0,
+      "ins": "addi r11, r13, -0x4da7"
+     },
+     {
+      "focus_pc": "167A40",
+      "g_pc": "17B8E4",
+      "off": 0,
+      "ins": "addi r12, r13, -0x4da7"
+     }
+    ]
+   }
+  ]
+ },
+ "wkrmv": {
+  "name": "wkrmv",
+  "desc": "average value of individual ignition retarting by KC",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369447,
+  "n": 1,
+  "bitmask": null,
+  "sites": 4,
+  "unmatched": 4,
+  "votes": []
+ },
+ "wkrmav": {
+  "name": "wkrmav",
+  "desc": "Average value of ign. retarding by KC, generally (limp-home with safety)",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369446,
+  "n": 1,
+  "bitmask": null,
+  "sites": 4,
+  "unmatched": 3,
+  "votes": [
+   {
+    "g210": "0x7FB247",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "11D828",
+      "g_pc": "12B2F4",
+      "off": 0,
+      "ins": "lbz r12, -0x4da9(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "dwkr": {
+  "name": "dwkr",
+  "desc": "cylinder-specific ignition-timing retardation",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369416,
+  "n": 1,
+  "bitmask": null,
+  "sites": 1,
+  "unmatched": 1,
+  "votes": []
+ },
+ "dwkrz": {
+  "name": "dwkrz",
+  "desc": "cyl.-spec. ignition-timing retardation with retardation for dynamics",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369418,
+  "n": 8,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 2,
+  "votes": [
+   {
+    "g210": "0x7FB22B",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "114DBC",
+      "g_pc": "11ECD4",
+      "off": 0,
+      "ins": "addi r4, r13, -0x4dc5"
+     }
+    ]
+   }
+  ]
+ },
+ "dwkrmsw": {
+  "name": "dwkrmsw",
+  "desc": "current value for mean value limitation of the retarding",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369417,
+  "n": 1,
+  "bitmask": null,
+  "sites": 2,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x7FB22A",
+    "writes": [
+     {
+      "focus_pc": "167B68",
+      "g_pc": "17BA0C",
+      "off": 0,
+      "ins": "stb r28, -0x4dc6(r13)"
+     }
+    ],
+    "reads": []
+   }
+  ]
+ },
+ "wkrk": {
+  "name": "wkrk",
+  "desc": "Ignition retard during knocking event",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369445,
+  "n": 1,
+  "bitmask": null,
+  "sites": 2,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x7FB246",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "11C9FC",
+      "g_pc": "12A4A8",
+      "off": 0,
+      "ins": "lbz r3, -0x4daa(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "wkrdyv": {
+  "name": "wkrdyv",
+  "desc": "ignition retard during dyn-function of knock control",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369375,
+  "n": 1,
+  "bitmask": null,
+  "sites": 7,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x7FB200",
+    "writes": [
+     {
+      "focus_pc": "0A8E38",
+      "g_pc": "0A8FE0",
+      "off": 0,
+      "ins": "stb r6, -0x4df0(r13)"
+     },
+     {
+      "focus_pc": "11CBBC",
+      "g_pc": "12A668",
+      "off": 0,
+      "ins": "stb r7, -0x4df0(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "114E24",
+      "g_pc": "11ED3C",
+      "off": 0,
+      "ins": "lbz r12, -0x4df0(r13)"
+     },
+     {
+      "focus_pc": "11BF00",
+      "g_pc": "1299AC",
+      "off": 0,
+      "ins": "lbz r10, -0x4df0(r13)"
+     },
+     {
+      "focus_pc": "11CB58",
+      "g_pc": "12A604",
+      "off": 0,
+      "ins": "lbz r12, -0x4df0(r13)"
+     },
+     {
+      "focus_pc": "11CBCC",
+      "g_pc": "12A678",
+      "off": 0,
+      "ins": "lbz r12, -0x4df0(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "wkrdya": {
+  "name": "wkrdya",
+  "desc": "Adapted ignition timing for KC dynamic",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8377816,
+  "n": 5,
+  "bitmask": null,
+  "sites": 4,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FC738",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "0A8DEC",
+      "g_pc": "0A8F94",
+      "off": 0,
+      "ins": "addi r11, r13, -0x38b8"
+     },
+     {
+      "focus_pc": "0C90EC",
+      "g_pc": "0CBE4C",
+      "off": 0,
+      "ins": "addi r3, r13, -0x38b8"
+     },
+     {
+      "focus_pc": "11CC10",
+      "g_pc": "12A6BC",
+      "off": 0,
+      "ins": "addi r6, r13, -0x38b8"
+     },
+     {
+      "focus_pc": "11CCFC",
+      "g_pc": "12A7A8",
+      "off": 0,
+      "ins": "addi r6, r13, -0x38b8"
+     }
+    ]
+   }
+  ]
+ },
+ "wkrdyaa": {
+  "name": "wkrdyaa",
+  "desc": "adaptation part of dynamic ignition retard",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369373,
+  "n": 1,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FB1FE",
+    "writes": [
+     {
+      "focus_pc": "0A8DF8",
+      "g_pc": "0A8FA0",
+      "off": 0,
+      "ins": "stb r11, -0x4df2(r13)"
+     },
+     {
+      "focus_pc": "11CBDC",
+      "g_pc": "12A688",
+      "off": 0,
+      "ins": "stb r12, -0x4df2(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "0A8E0C",
+      "g_pc": "0A8FB4",
+      "off": 0,
+      "ins": "lbz r11, -0x4df2(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "wkrdyti": {
+  "name": "wkrdyti",
+  "desc": "tip in part of dynamic ignition retard",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369374,
+  "n": 1,
+  "bitmask": null,
+  "sites": 1,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FB1FF",
+    "writes": [
+     {
+      "focus_pc": "0A8DD8",
+      "g_pc": "0A8F80",
+      "off": 0,
+      "ins": "stb r6, -0x4df1(r13)"
+     }
+    ],
+    "reads": []
+   }
+  ]
+ },
+ "wkra": {
+  "name": "wkra",
+  "desc": "adaption map of wkr, speed- and load-dependent",
+  "dtype": "UBYTE",
+  "conv": "zw_ub_qn0p75",
+  "address": 8406788,
+  "n": 160,
+  "bitmask": null,
+  "sites": 4,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x804B34",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "0C9230",
+      "g_pc": "0CBF90",
+      "off": 0,
+      "ins": "addi r11, r11, 0x4b34"
+     },
+     {
+      "focus_pc": "0C924C",
+      "g_pc": "0CBFAC",
+      "off": 0,
+      "ins": "addi r12, r12, 0x4b34"
+     },
+     {
+      "focus_pc": "11D8C4",
+      "g_pc": "12B390",
+      "off": 0,
+      "ins": "addi r11, r11, 0x4b34"
+     },
+     {
+      "focus_pc": "11D8E4",
+      "g_pc": "12B3B0",
+      "off": 0,
+      "ins": "addi r12, r12, 0x4b34"
+     }
+    ]
+   }
+  ]
+ },
+ "wkrav": {
+  "name": "wkrav",
+  "desc": "adaption map of wkrv, speed- and load-dependent",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8397500,
+  "n": 160,
+  "bitmask": null,
+  "sites": 4,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x801A76",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "0C9210",
+      "g_pc": "0CBF70",
+      "off": 0,
+      "ins": "addi r3, r3, 0x1a76"
+     },
+     {
+      "focus_pc": "114DC4",
+      "g_pc": "11ECDC",
+      "off": 0,
+      "ins": "addi r6, r6, 0x1a76"
+     },
+     {
+      "focus_pc": "11C9DC",
+      "g_pc": "12A488",
+      "off": 0,
+      "ins": "addi r10, r10, 0x1a76"
+     },
+     {
+      "focus_pc": "11D8A0",
+      "g_pc": "12B36C",
+      "off": 0,
+      "ins": "addi r11, r11, 0x1a76"
+     }
+    ]
+   }
+  ]
+ },
+ "wkratst": {
+  "name": "wkratst",
+  "desc": "wkra updated with synchro",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369372,
+  "n": 1,
+  "bitmask": null,
+  "sites": 1,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FB1FD",
+    "writes": [
+     {
+      "focus_pc": "11CAAC",
+      "g_pc": "12A558",
+      "off": 0,
+      "ins": "stb r7, -0x4df3(r13)"
+     }
+    ],
+    "reads": []
+   }
+  ]
+ },
+ "wkr_tst": {
+  "name": "wkr_tst",
+  "desc": "cylinder-individual ignition angle retarding, druming",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369456,
+  "n": 1,
+  "bitmask": null,
+  "sites": 1,
+  "unmatched": 1,
+  "votes": []
+ },
+ "wkrlz": {
+  "name": "wkrlz",
+  "desc": "angle KC leading cylinder",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369399,
+  "n": 1,
+  "bitmask": null,
+  "sites": 1,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FB218",
+    "writes": [
+     {
+      "focus_pc": "167AD8",
+      "g_pc": "17B97C",
+      "off": 0,
+      "ins": "stb r28, -0x4dd8(r13)"
+     }
+    ],
+    "reads": []
+   }
+  ]
+ },
+ "wkrlzofv": {
+  "name": "wkrlzofv",
+  "desc": "Ignition angle offset for guided cylinder",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369400,
+  "n": 8,
+  "bitmask": null,
+  "sites": 2,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FB219",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "167AA4",
+      "g_pc": "17B948",
+      "off": 0,
+      "ins": "addi r12, r13, -0x4dd7"
+     },
+     {
+      "focus_pc": "167AB4",
+      "g_pc": "17B958",
+      "off": 0,
+      "ins": "addi r12, r13, -0x4dd7"
+     }
+    ]
+   }
+  ]
+ },
+ "krdwsw": {
+  "name": "krdwsw",
+  "desc": "momentan characteristic-value for safety retard",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369426,
+  "n": 1,
+  "bitmask": null,
+  "sites": 2,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x7FB233",
+    "writes": [
+     {
+      "focus_pc": "167BD8",
+      "g_pc": "17BA7C",
+      "off": 0,
+      "ins": "stb r30, -0x4dbd(r13)"
+     }
+    ],
+    "reads": []
+   }
+  ]
+ },
+ "krfkw": {
+  "name": "krfkw",
+  "desc": "current value of KRFKN",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369427,
+  "n": 1,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FB234",
+    "writes": [
+     {
+      "focus_pc": "0C91DC",
+      "g_pc": "0CBF3C",
+      "off": 0,
+      "ins": "stb r5, -0x4dbc(r13)"
+     },
+     {
+      "focus_pc": "167C54",
+      "g_pc": "17BAF8",
+      "off": 0,
+      "ins": "stb r5, -0x4dbc(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "167C6C",
+      "g_pc": "17BB10",
+      "off": 0,
+      "ins": "lbz r11, -0x4dbc(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "krfkwz": {
+  "name": "krfkwz",
+  "desc": "current value of KFKRFKN, cylinder individual",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369428,
+  "n": 5,
+  "bitmask": null,
+  "sites": 4,
+  "unmatched": 2,
+  "votes": [
+   {
+    "g210": "0x7FB235",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "0C91CC",
+      "g_pc": "0CBF2C",
+      "off": 0,
+      "ins": "addi r30, r13, -0x4dbb"
+     },
+     {
+      "focus_pc": "167C44",
+      "g_pc": "17BAE8",
+      "off": 0,
+      "ins": "addi r28, r13, -0x4dbb"
+     }
+    ]
+   }
+  ]
+ },
+ "krmxw": {
+  "name": "krmxw",
+  "desc": "current value for retard limitation of the retarding",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8369433,
+  "n": 1,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x7FB23A",
+    "writes": [
+     {
+      "focus_pc": "167BA0",
+      "g_pc": "17BA44",
+      "off": 0,
+      "ins": "stb r28, -0x4db6(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "11CA80",
+      "g_pc": "12A52C",
+      "off": 0,
+      "ins": "lbz r12, -0x4db6(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "krvfswz": {
+  "name": "krvfswz",
+  "desc": "initialization value for quick advancing, cylinder individual",
+  "dtype": "UBYTE",
+  "conv": "dez",
+  "address": 8369434,
+  "n": 5,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 2,
+  "votes": [
+   {
+    "g210": "0x7FB23B",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "167C38",
+      "g_pc": "17BADC",
+      "off": 0,
+      "ins": "addi r27, r13, -0x4db5"
+     }
+    ]
+   }
+  ]
+ },
+ "krvfwz": {
+  "name": "krvfwz",
+  "desc": "initialization value for normal advancing, cylinder individual",
+  "dtype": "UBYTE",
+  "conv": "dez",
+  "address": 8369439,
+  "n": 5,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 2,
+  "votes": [
+   {
+    "g210": "0x7FB240",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "167C40",
+      "g_pc": "17BAE4",
+      "off": 0,
+      "ins": "addi r31, r13, -0x4db0"
+     }
+    ]
+   }
+  ]
+ },
+ "zkrvf": {
+  "name": "zkrvf",
+  "desc": "counter, determines the frequency of the cylinder-individual ignition angle adv.",
+  "dtype": "UBYTE",
+  "conv": "dez",
+  "address": 8369457,
+  "n": 5,
+  "bitmask": null,
+  "sites": 5,
+  "unmatched": 2,
+  "votes": [
+   {
+    "g210": "0x7FB252",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "0C91C8",
+      "g_pc": "0CBF28",
+      "off": 0,
+      "ins": "addi r29, r13, -0x4d9e"
+     },
+     {
+      "focus_pc": "167BF4",
+      "g_pc": "17BA98",
+      "off": 0,
+      "ins": "addi r12, r13, -0x4d9e"
+     },
+     {
+      "focus_pc": "167C04",
+      "g_pc": "17BAA8",
+      "off": 0,
+      "ins": "addi r12, r13, -0x4d9e"
+     }
+    ]
+   }
+  ]
+ },
+ "B_kr": {
+  "name": "B_kr",
+  "desc": "Condition for knock control active",
+  "dtype": "UBYTE",
+  "conv": "B_TRUE",
+  "address": 8366818,
+  "n": 1,
+  "bitmask": 1,
+  "sites": 12,
+  "unmatched": 3,
+  "votes": [
+   {
+    "g210": "0x7FA5C4",
+    "writes": [
+     {
+      "focus_pc": "0A880C",
+      "g_pc": "0A89B4",
+      "off": 0,
+      "ins": "stb r12, -0x5a2c(r13)"
+     },
+     {
+      "focus_pc": "0A8C8C",
+      "g_pc": "0A8E34",
+      "off": 0,
+      "ins": "stb r9, -0x5a2c(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "11C024",
+      "g_pc": "129AD0",
+      "off": 0,
+      "ins": "lbz r12, -0x5a2c(r13)"
+     },
+     {
+      "focus_pc": "11C280",
+      "g_pc": "129D2C",
+      "off": 0,
+      "ins": "lbz r12, -0x5a2c(r13)"
+     },
+     {
+      "focus_pc": "11C9B4",
+      "g_pc": "12A460",
+      "off": 0,
+      "ins": "lbz r12, -0x5a2c(r13)"
+     },
+     {
+      "focus_pc": "11CEF4",
+      "g_pc": "12A9A0",
+      "off": 0,
+      "ins": "lbz r11, -0x5a2c(r13)"
+     },
+     {
+      "focus_pc": "16669C",
+      "g_pc": "17A540",
+      "off": 0,
+      "ins": "lbz r12, -0x5a2c(r13)"
+     },
+     {
+      "focus_pc": "166C48",
+      "g_pc": "17AAEC",
+      "off": 0,
+      "ins": "lbz r12, -0x5a2c(r13)"
+     },
+     {
+      "focus_pc": "16777C",
+      "g_pc": "17B620",
+      "off": 0,
+      "ins": "lbz r10, -0x5a2c(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "B_kra": {
+  "name": "B_kra",
+  "desc": "condition for active KC-adaptation",
+  "dtype": "UBYTE",
+  "conv": "B_TRUE",
+  "address": 8366819,
+  "n": 1,
+  "bitmask": 1,
+  "sites": 3,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FA5C5",
+    "writes": [
+     {
+      "focus_pc": "0A8CD4",
+      "g_pc": "0A8E7C",
+      "off": 0,
+      "ins": "stb r31, -0x5a2b(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "0A8C90",
+      "g_pc": "0A8E38",
+      "off": 0,
+      "ins": "lbz r12, -0x5a2b(r13)"
+     },
+     {
+      "focus_pc": "11BFD0",
+      "g_pc": "129A7C",
+      "off": 0,
+      "ins": "lbz r12, -0x5a2b(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "B_krdws": {
+  "name": "B_krdws",
+  "desc": "Knock control safety ignition retarding",
+  "dtype": "UBYTE",
+  "conv": "B_TRUE",
+  "address": 8366821,
+  "n": 1,
+  "bitmask": 1,
+  "sites": 11,
+  "unmatched": 5,
+  "votes": [
+   {
+    "g210": "0x7FA5C7",
+    "writes": [
+     {
+      "focus_pc": "1666AC",
+      "g_pc": "17A550",
+      "off": 0,
+      "ins": "stb r6, -0x5a29(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "0A8B7C",
+      "g_pc": "0A8D24",
+      "off": 0,
+      "ins": "lbz r12, -0x5a29(r13)"
+     },
+     {
+      "focus_pc": "0A8CD8",
+      "g_pc": "0A8E80",
+      "off": 0,
+      "ins": "lbz r12, -0x5a29(r13)"
+     },
+     {
+      "focus_pc": "11C018",
+      "g_pc": "129AC4",
+      "off": 0,
+      "ins": "lbz r12, -0x5a29(r13)"
+     },
+     {
+      "focus_pc": "11C9A8",
+      "g_pc": "12A454",
+      "off": 0,
+      "ins": "lbz r12, -0x5a29(r13)"
+     },
+     {
+      "focus_pc": "1663EC",
+      "g_pc": "17A28C",
+      "off": 0,
+      "ins": "lbz r12, -0x5a29(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "B_kl": {
+  "name": "B_kl",
+  "desc": "condition for knocking",
+  "dtype": "UBYTE",
+  "conv": "B_TRUE",
+  "address": 8366860,
+  "n": 1,
+  "bitmask": 1,
+  "sites": 7,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x7FA5EE",
+    "writes": [
+     {
+      "focus_pc": "11CD80",
+      "g_pc": "12A82C",
+      "off": 0,
+      "ins": "stb r26, -0x5a02(r13)"
+     },
+     {
+      "focus_pc": "11D0CC",
+      "g_pc": "12AB78",
+      "off": 0,
+      "ins": "stb r12, -0x5a02(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "11C088",
+      "g_pc": "129B34",
+      "off": 0,
+      "ins": "lbz r12, -0x5a02(r13)"
+     },
+     {
+      "focus_pc": "11C9F0",
+      "g_pc": "12A49C",
+      "off": 0,
+      "ins": "lbz r12, -0x5a02(r13)"
+     },
+     {
+      "focus_pc": "11CB04",
+      "g_pc": "12A5B0",
+      "off": 0,
+      "ins": "lbz r12, -0x5a02(r13)"
+     },
+     {
+      "focus_pc": "11D258",
+      "g_pc": "12AD04",
+      "off": 0,
+      "ins": "lbz r12, -0x5a02(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "B_tmkr": {
+  "name": "B_tmkr",
+  "desc": "Condition temperature (tmot) for knock control achieved",
+  "dtype": "UBYTE",
+  "conv": "B_TRUE",
+  "address": 8366833,
+  "n": 1,
+  "bitmask": 1,
+  "sites": 6,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FA5D3",
+    "writes": [
+     {
+      "focus_pc": "166620",
+      "g_pc": "17A4C4",
+      "off": 0,
+      "ins": "stb r31, -0x5a1d(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "0A87E4",
+      "g_pc": "0A898C",
+      "off": 0,
+      "ins": "lbz r11, -0x5a1d(r13)"
+     },
+     {
+      "focus_pc": "0A8D80",
+      "g_pc": "0A8F28",
+      "off": 0,
+      "ins": "lbz r12, -0x5a1d(r13)"
+     },
+     {
+      "focus_pc": "0FCB28",
+      "g_pc": "105ED8",
+      "off": 0,
+      "ins": "lbz r3, -0x5a1d(r13)"
+     },
+     {
+      "focus_pc": "11C380",
+      "g_pc": "129E2C",
+      "off": 0,
+      "ins": "lbz r12, -0x5a1d(r13)"
+     },
+     {
+      "focus_pc": "166C00",
+      "g_pc": "17AAA4",
+      "off": 0,
+      "ins": "lbz r12, -0x5a1d(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "B_krldy": {
+  "name": "B_krldy",
+  "desc": "Condition load dynamics for knock detection active",
+  "dtype": "UBYTE",
+  "conv": "B_TRUE",
+  "address": 8366824,
+  "n": 1,
+  "bitmask": 1,
+  "sites": 14,
+  "unmatched": 4,
+  "votes": [
+   {
+    "g210": "0x7FA5CA",
+    "writes": [
+     {
+      "focus_pc": "0A8B54",
+      "g_pc": "0A8CFC",
+      "off": 0,
+      "ins": "stb r5, -0x5a26(r13)"
+     },
+     {
+      "focus_pc": "11BF50",
+      "g_pc": "1299FC",
+      "off": 0,
+      "ins": "stb r12, -0x5a26(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "0A8AA0",
+      "g_pc": "0A8C48",
+      "off": 0,
+      "ins": "lbz r12, -0x5a26(r13)"
+     },
+     {
+      "focus_pc": "0A8E6C",
+      "g_pc": "0A9014",
+      "off": 0,
+      "ins": "lbz r12, -0x5a26(r13)"
+     },
+     {
+      "focus_pc": "0A8EA8",
+      "g_pc": "0A9050",
+      "off": 0,
+      "ins": "lbz r12, -0x5a26(r13)"
+     },
+     {
+      "focus_pc": "11BF24",
+      "g_pc": "1299D0",
+      "off": 0,
+      "ins": "lbz r12, -0x5a26(r13)"
+     },
+     {
+      "focus_pc": "11C368",
+      "g_pc": "129E14",
+      "off": 0,
+      "ins": "lbz r12, -0x5a26(r13)"
+     },
+     {
+      "focus_pc": "11D04C",
+      "g_pc": "12AAF8",
+      "off": 0,
+      "ins": "lbz r12, -0x5a26(r13)"
+     },
+     {
+      "focus_pc": "11D24C",
+      "g_pc": "12ACF8",
+      "off": 0,
+      "ins": "lbz r12, -0x5a26(r13)"
+     },
+     {
+      "focus_pc": "11D4D4",
+      "g_pc": "12AF80",
+      "off": 0,
+      "ins": "lbz r12, -0x5a26(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "B_krldya": {
+  "name": "B_krldya",
+  "desc": "Condition load dynamics retard and dynamics adaptation active",
+  "dtype": "UBYTE",
+  "conv": "B_TRUE",
+  "address": 8366825,
+  "n": 1,
+  "bitmask": 1,
+  "sites": 8,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FA5CB",
+    "writes": [
+     {
+      "focus_pc": "0A8BC0",
+      "g_pc": "0A8D68",
+      "off": 0,
+      "ins": "stb r12, -0x5a25(r13)"
+     },
+     {
+      "focus_pc": "11BF1C",
+      "g_pc": "1299C8",
+      "off": 0,
+      "ins": "stb r4, -0x5a25(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "0A8B9C",
+      "g_pc": "0A8D44",
+      "off": 0,
+      "ins": "lbz r12, -0x5a25(r13)"
+     },
+     {
+      "focus_pc": "0A8BC4",
+      "g_pc": "0A8D6C",
+      "off": 0,
+      "ins": "lbz r12, -0x5a25(r13)"
+     },
+     {
+      "focus_pc": "11BFDC",
+      "g_pc": "129A88",
+      "off": 0,
+      "ins": "lbz r12, -0x5a25(r13)"
+     },
+     {
+      "focus_pc": "11C06C",
+      "g_pc": "129B18",
+      "off": 0,
+      "ins": "lbz r12, -0x5a25(r13)"
+     },
+     {
+      "focus_pc": "11CB10",
+      "g_pc": "12A5BC",
+      "off": 0,
+      "ins": "lbz r12, -0x5a25(r13)"
+     },
+     {
+      "focus_pc": "11CBE0",
+      "g_pc": "12A68C",
+      "off": 0,
+      "ins": "lbz r12, -0x5a25(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "B_krvf": {
+  "name": "B_krvf",
+  "desc": "condition for adjustment of kc-ignition timing to a less retarded value",
+  "dtype": "UBYTE",
+  "conv": "B_TRUE",
+  "address": 8366875,
+  "n": 1,
+  "bitmask": 1,
+  "sites": 4,
+  "unmatched": 3,
+  "votes": [
+   {
+    "g210": "0x7FA5FD",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "11CA4C",
+      "g_pc": "12A4F8",
+      "off": 0,
+      "ins": "lbz r12, -0x59f3(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "B_kfzk": {
+  "name": "B_kfzk",
+  "desc": "Condition map knock protection",
+  "dtype": "UBYTE",
+  "conv": "B_TRUE",
+  "address": 8366811,
+  "n": 1,
+  "bitmask": 1,
+  "sites": 2,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FA5BD",
+    "writes": [
+     {
+      "focus_pc": "166424",
+      "g_pc": "17A2C4",
+      "off": 0,
+      "ins": "stb r12, -0x5a33(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "166434",
+      "g_pc": "17A2D4",
+      "off": 0,
+      "ins": "lbz r12, -0x5a33(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "B_wkral": {
+  "name": "B_wkral",
+  "desc": "condition to read wkr from knock control adaption map",
+  "dtype": "UBYTE",
+  "conv": "B_TRUE",
+  "address": 8366834,
+  "n": 1,
+  "bitmask": 1,
+  "sites": 4,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FA5D4",
+    "writes": [
+     {
+      "focus_pc": "0A8D74",
+      "g_pc": "0A8F1C",
+      "off": 0,
+      "ins": "stb r12, -0x5a1c(r13)"
+     },
+     {
+      "focus_pc": "114E14",
+      "g_pc": "11ED2C",
+      "off": 0,
+      "ins": "stb r12, -0x5a1c(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "114DA4",
+      "g_pc": "11ECBC",
+      "off": 0,
+      "ins": "lbz r12, -0x5a1c(r13)"
+     },
+     {
+      "focus_pc": "11C0A4",
+      "g_pc": "129B50",
+      "off": 0,
+      "ins": "lbz r12, -0x5a1c(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "B_nmxkr": {
+  "name": "B_nmxkr",
+  "desc": "Condition engine speed limitation at safety ignition retard by knock control",
+  "dtype": "UBYTE",
+  "conv": "B_TRUE",
+  "address": 8406448,
+  "n": 1,
+  "bitmask": 2,
+  "sites": 7,
+  "unmatched": 6,
+  "votes": [
+   {
+    "g210": "0x804861",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "16D56C",
+      "g_pc": "183438",
+      "off": 0,
+      "ins": "lbz r12, 0x4871(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "dzwzk": {
+  "name": "dzwzk",
+  "desc": "Delta ignition angle during permant knocking",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8406305,
+  "n": 1,
+  "bitmask": null,
+  "sites": 1,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x804615",
+    "writes": [
+     {
+      "focus_pc": "166464",
+      "g_pc": "17A304",
+      "off": 0,
+      "ins": "stb r3, 0x4625(r13)"
+     }
+    ],
+    "reads": []
+   }
+  ]
+ },
+ "dzwkg": {
+  "name": "dzwkg",
+  "desc": "delta ignition angle knock limit shift",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8406303,
+  "n": 1,
+  "bitmask": null,
+  "sites": 2,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x804613",
+    "writes": [
+     {
+      "focus_pc": "1401B0",
+      "g_pc": "1518E0",
+      "off": 0,
+      "ins": "stb r3, 0x4623(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "0A7BA0",
+      "g_pc": "0A7D48",
+      "off": 0,
+      "ins": "lbz r11, 0x4623(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "dzwlamfaw": {
+  "name": "dzwlamfaw",
+  "desc": "delta ignition angle by knock detection or warmup for enriched mixture",
+  "dtype": "UBYTE",
+  "conv": "zw_ub_qn0p75",
+  "address": 8405576,
+  "n": 1,
+  "bitmask": null,
+  "sites": 1,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x803D12",
+    "writes": [
+     {
+      "focus_pc": "16DEA0",
+      "g_pc": "1738D0",
+      "off": 0,
+      "ins": "stb r31, 0x3d22(r13)"
+     }
+    ],
+    "reads": []
+   }
+  ]
+ },
+ "zwbas": {
+  "name": "zwbas",
+  "desc": "earliest possible ignition angle (knock-limitation)",
+  "dtype": "SBYTE",
+  "conv": "zw_sb_q0p75",
+  "address": 8371276,
+  "n": 1,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 2,
+  "votes": [
+   {
+    "g210": "0x7FB932",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "0FF4A0",
+      "g_pc": "1088A8",
+      "off": 0,
+      "ins": "lbz r12, -0x46be(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "zzylkr": {
+  "name": "zzylkr",
+  "desc": "cylinder counter of knock control",
+  "dtype": "UBYTE",
+  "conv": "dez",
+  "address": 8369369,
+  "n": 1,
+  "bitmask": null,
+  "sites": 29,
+  "unmatched": 4,
+  "votes": [
+   {
+    "g210": "0x7FB1FA",
+    "writes": [
+     {
+      "focus_pc": "11C118",
+      "g_pc": "129BC4",
+      "off": 0,
+      "ins": "stb r30, -0x4df6(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "11BFB0",
+      "g_pc": "129A5C",
+      "off": 0,
+      "ins": "lbz r11, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11C1F4",
+      "g_pc": "129CA0",
+      "off": 0,
+      "ins": "lbz r31, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11C5EC",
+      "g_pc": "12A098",
+      "off": 0,
+      "ins": "lbz r4, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11C9C0",
+      "g_pc": "12A46C",
+      "off": 0,
+      "ins": "lbz r4, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11CB20",
+      "g_pc": "12A5CC",
+      "off": 0,
+      "ins": "lbz r10, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11CD94",
+      "g_pc": "12A840",
+      "off": 0,
+      "ins": "lbz r27, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11CDC4",
+      "g_pc": "12A870",
+      "off": 0,
+      "ins": "lbz r11, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11CDD4",
+      "g_pc": "12A880",
+      "off": 0,
+      "ins": "lbz r10, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11CDF0",
+      "g_pc": "12A89C",
+      "off": 0,
+      "ins": "lbz r12, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11CE00",
+      "g_pc": "12A8AC",
+      "off": 0,
+      "ins": "lbz r12, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11CE20",
+      "g_pc": "12A8CC",
+      "off": 0,
+      "ins": "lbz r11, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11CE7C",
+      "g_pc": "12A928",
+      "off": 0,
+      "ins": "lbz r30, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11CF78",
+      "g_pc": "12AA24",
+      "off": 0,
+      "ins": "lbz r29, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11D1A0",
+      "g_pc": "12AC4C",
+      "off": 0,
+      "ins": "lbz r12, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11D1BC",
+      "g_pc": "12AC68",
+      "off": 0,
+      "ins": "lbz r11, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11D220",
+      "g_pc": "12ACCC",
+      "off": 0,
+      "ins": "lbz r11, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11D264",
+      "g_pc": "12AD10",
+      "off": 0,
+      "ins": "lbz r12, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11D2BC",
+      "g_pc": "12AD68",
+      "off": 0,
+      "ins": "lbz r11, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11D2F8",
+      "g_pc": "12ADA4",
+      "off": 0,
+      "ins": "lbz r11, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11D32C",
+      "g_pc": "12ADD8",
+      "off": 0,
+      "ins": "lbz r11, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11D370",
+      "g_pc": "12AE1C",
+      "off": 0,
+      "ins": "lbz r11, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11D3B8",
+      "g_pc": "12AE64",
+      "off": 0,
+      "ins": "lbz r29, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11D504",
+      "g_pc": "12AFB0",
+      "off": 0,
+      "ins": "lbz r10, -0x4df6(r13)"
+     },
+     {
+      "focus_pc": "11D858",
+      "g_pc": "12B324",
+      "off": 0,
+      "ins": "lbz r5, -0x4df6(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "ke": {
+  "name": "ke",
+  "desc": "knock detection threshold from characteristic map",
+  "dtype": "UBYTE",
+  "conv": "fak_ub_b16",
+  "address": 8369378,
+  "n": 5,
+  "bitmask": null,
+  "sites": 7,
+  "unmatched": 3,
+  "votes": [
+   {
+    "g210": "0x7FB203",
+    "writes": [
+     {
+      "focus_pc": "167698",
+      "g_pc": "17B53C",
+      "off": 0,
+      "ins": "stb r3, -0x4ded(r13)"
+     },
+     {
+      "focus_pc": "167704",
+      "g_pc": "17B5A8",
+      "off": 4,
+      "ins": "stb r3, -0x4de9(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "11CF90",
+      "g_pc": "12AA3C",
+      "off": 0,
+      "ins": "addi r11, r13, -0x4ded"
+     },
+     {
+      "focus_pc": "11CFD0",
+      "g_pc": "12AA7C",
+      "off": 0,
+      "ins": "addi r11, r13, -0x4ded"
+     }
+    ]
+   }
+  ]
+ },
+ "kek": {
+  "name": "kek",
+  "desc": "knock detection threshold corrected",
+  "dtype": "UBYTE",
+  "conv": "fak_ub_b16",
+  "address": 8369383,
+  "n": 5,
+  "bitmask": null,
+  "sites": 2,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FB208",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "11CB24",
+      "g_pc": "12A5D0",
+      "off": 0,
+      "ins": "addi r11, r13, -0x4de8"
+     },
+     {
+      "focus_pc": "11D098",
+      "g_pc": "12AB44",
+      "off": 0,
+      "ins": "addi r12, r13, -0x4de8"
+     }
+    ]
+   }
+  ]
+ },
+ "virkr": {
+  "name": "virkr",
+  "desc": "Ratio: integrator / reference level knock control",
+  "dtype": "UBYTE",
+  "conv": "fak_ub_b16",
+  "address": 8369390,
+  "n": 1,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x7FB20F",
+    "writes": [
+     {
+      "focus_pc": "11CF70",
+      "g_pc": "12AA1C",
+      "off": 0,
+      "ins": "stb r31, -0x4de1(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "11CB38",
+      "g_pc": "12A5E4",
+      "off": 0,
+      "ins": "lbz r9, -0x4de1(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "ikr_w": {
+  "name": "ikr_w",
+  "desc": "integrator value with offset correction",
+  "dtype": "UWORD",
+  "conv": "spg_uw_q0p000076",
+  "address": 8369988,
+  "n": 5,
+  "bitmask": null,
+  "sites": 5,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FB3F2",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "0C9130",
+      "g_pc": "0CBE90",
+      "off": 0,
+      "ins": "addi r5, r13, -0x4bfe"
+     },
+     {
+      "focus_pc": "11CE80",
+      "g_pc": "12A92C",
+      "off": 0,
+      "ins": "addi r10, r13, -0x4bfe"
+     },
+     {
+      "focus_pc": "11D0A8",
+      "g_pc": "12AB54",
+      "off": 0,
+      "ins": "addi r12, r13, -0x4bfe"
+     },
+     {
+      "focus_pc": "11D140",
+      "g_pc": "12ABEC",
+      "off": 0,
+      "ins": "addi r10, r13, -0x4bfe"
+     },
+     {
+      "focus_pc": "11D1A4",
+      "g_pc": "12AC50",
+      "off": 0,
+      "ins": "addi r11, r13, -0x4bfe"
+     }
+    ]
+   }
+  ]
+ },
+ "rkr_w": {
+  "name": "rkr_w",
+  "desc": "reference level knock control, 16bit",
+  "dtype": "UWORD",
+  "conv": "spg_uw_q0p000076",
+  "address": 8370022,
+  "n": 5,
+  "bitmask": null,
+  "sites": 10,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FB414",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "0A8E88",
+      "g_pc": "0A9030",
+      "off": 0,
+      "ins": "addi r3, r13, -0x4bdc"
+     },
+     {
+      "focus_pc": "0C9138",
+      "g_pc": "0CBE98",
+      "off": 0,
+      "ins": "addi r7, r13, -0x4bdc"
+     },
+     {
+      "focus_pc": "11CF30",
+      "g_pc": "12A9DC",
+      "off": 0,
+      "ins": "addi r12, r13, -0x4bdc"
+     },
+     {
+      "focus_pc": "11D0F4",
+      "g_pc": "12ABA0",
+      "off": 0,
+      "ins": "addi r10, r13, -0x4bdc"
+     },
+     {
+      "focus_pc": "11D1C0",
+      "g_pc": "12AC6C",
+      "off": 0,
+      "ins": "addi r10, r13, -0x4bdc"
+     },
+     {
+      "focus_pc": "11D270",
+      "g_pc": "12AD1C",
+      "off": 0,
+      "ins": "addi r10, r13, -0x4bdc"
+     },
+     {
+      "focus_pc": "11D2C0",
+      "g_pc": "12AD6C",
+      "off": 0,
+      "ins": "addi r12, r13, -0x4bdc"
+     },
+     {
+      "focus_pc": "11D334",
+      "g_pc": "12ADE0",
+      "off": 0,
+      "ins": "addi r12, r13, -0x4bdc"
+     },
+     {
+      "focus_pc": "11D460",
+      "g_pc": "12AF0C",
+      "off": 0,
+      "ins": "addi r9, r13, -0x4bdc"
+     },
+     {
+      "focus_pc": "166BB8",
+      "g_pc": "17AA5C",
+      "off": 0,
+      "ins": "addi r8, r13, -0x4bdc"
+     }
+    ]
+   }
+  ]
+ },
+ "rkrn_w": {
+  "name": "rkrn_w",
+  "desc": "normalized reference level of knock control",
+  "dtype": "UWORD",
+  "conv": "spg_q0p00061",
+  "address": 8404914,
+  "n": 5,
+  "bitmask": null,
+  "sites": 7,
+  "unmatched": 4,
+  "votes": [
+   {
+    "g210": "0x803F50",
+    "writes": [],
+    "reads": [
+     {
+      "focus_pc": "0FD5E8",
+      "g_pc": "10698C",
+      "off": 4,
+      "ins": "lhz r3, 0x3f64(r13)"
+     },
+     {
+      "focus_pc": "166BBC",
+      "g_pc": "17AA60",
+      "off": 0,
+      "ins": "addi r6, r13, 0x3f60"
+     },
+     {
+      "focus_pc": "166EA4",
+      "g_pc": "17AD48",
+      "off": 0,
+      "ins": "addi r11, r13, 0x3f60"
+     }
+    ]
+   }
+  ]
+ },
+ "lkr_w": {
+  "name": "lkr_w",
+  "desc": "current value of the load threshold knock control",
+  "dtype": "UWORD",
+  "conv": "rel_uw_q0p0234",
+  "address": 8369874,
+  "n": 1,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x7FB380",
+    "writes": [
+     {
+      "focus_pc": "0C8D14",
+      "g_pc": "0CBA74",
+      "off": 0,
+      "ins": "sth r4, -0x4c70(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "0A8C5C",
+      "g_pc": "0A8E04",
+      "off": 0,
+      "ins": "lhz r12, -0x4c70(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "kral1_w": {
+  "name": "kral1_w",
+  "desc": "current value load adaptation range 1",
+  "dtype": "UWORD",
+  "conv": "rel_uw_q0p0234",
+  "address": 8369868,
+  "n": 1,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x7FB37A",
+    "writes": [
+     {
+      "focus_pc": "0C8D24",
+      "g_pc": "0CBA84",
+      "off": 0,
+      "ins": "sth r4, -0x4c76(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "0A89EC",
+      "g_pc": "0A8B94",
+      "off": 0,
+      "ins": "lhz r31, -0x4c76(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "kral2_w": {
+  "name": "kral2_w",
+  "desc": "current value load adaptation range 2",
+  "dtype": "UWORD",
+  "conv": "rel_uw_q0p0234",
+  "address": 8369870,
+  "n": 1,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x7FB37C",
+    "writes": [
+     {
+      "focus_pc": "0C8D34",
+      "g_pc": "0CBA94",
+      "off": 0,
+      "ins": "sth r4, -0x4c74(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "0A8974",
+      "g_pc": "0A8B1C",
+      "off": 0,
+      "ins": "lhz r31, -0x4c74(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "kral3_w": {
+  "name": "kral3_w",
+  "desc": "current value load adaptation range 3",
+  "dtype": "UWORD",
+  "conv": "rel_uw_q0p0234",
+  "address": 8369872,
+  "n": 1,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 0,
+  "votes": [
+   {
+    "g210": "0x7FB37E",
+    "writes": [
+     {
+      "focus_pc": "0C8D44",
+      "g_pc": "0CBAA4",
+      "off": 0,
+      "ins": "sth r4, -0x4c72(r13)"
+     },
+     {
+      "focus_pc": "166524",
+      "g_pc": "17A3C8",
+      "off": 0,
+      "ins": "sth r3, -0x4c72(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "0A88F4",
+      "g_pc": "0A8A9C",
+      "off": 0,
+      "ins": "lhz r31, -0x4c72(r13)"
+     }
+    ]
+   }
+  ]
+ },
+ "lamfawkr_w": {
+  "name": "lamfawkr_w",
+  "desc": "required lambda, driver request at ignition retard",
+  "dtype": "UWORD",
+  "conv": "fak_uw_b16",
+  "address": 8405578,
+  "n": 1,
+  "bitmask": null,
+  "sites": 3,
+  "unmatched": 1,
+  "votes": [
+   {
+    "g210": "0x803D14",
+    "writes": [
+     {
+      "focus_pc": "16DFE0",
+      "g_pc": "173A10",
+      "off": 0,
+      "ins": "sth r31, 0x3d24(r13)"
+     }
+    ],
+    "reads": [
+     {
+      "focus_pc": "16E164",
+      "g_pc": "173B94",
+      "off": 0,
+      "ins": "lhz r30, 0x3d24(r13)"
+     }
+    ]
+   }
+  ]
+ }
+}

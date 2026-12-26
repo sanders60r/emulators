@@ -1,0 +1,38 @@
+{
+ "program": "PS50F100",
+ "bin": "D:/Foundation/ECU_File_Archive/Flash Bins/ME9/_Make not confirmed/S34255 - I525PFO3/Ford_Focus_RS_2.5_305_PS_0261209476_501201.bin",
+ "fatal_handler": 69872,
+ "patched_markers": [],
+ "status": "ok",
+ "simulated_s": 10.0,
+ "wall_s": 7.4,
+ "mips": 75.3,
+ "tb_ticks": 11891,
+ "ext_irqs": 30278,
+ "monitor": {
+  "right": 170,
+  "wrong": 2,
+  "ec": 0,
+  "table": true,
+  "table_off": 29178,
+  "adj_off": 17683
+ },
+ "dptram_record": 910888,
+ "qspi": {
+  "0": 115,
+  "1": 1380,
+  "3": 3968,
+  "4": 994,
+  "6": 1983,
+  "7": 34
+ },
+ "eeprom": {
+  "reads": 1881,
+  "writes": 0
+ },
+ "resets": [],
+ "pc": 853788,
+ "dumps": [],
+ "keyon_s": 1.0,
+ "unknown_regs": 836
+}

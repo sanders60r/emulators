@@ -1,0 +1,47 @@
+--- fastcore/c167core.c	2026-11-30 23:01:45.156344394 -0500
++++ fastcore/c167core.c	2026-11-30 23:01:50.260765257 -0500
+@@ -135,6 +135,12 @@
+    programming or this path does not run on the car. g_seg0_plain = 1 keeps segment-0 reads as array data (what the Python
+    model does) until that is settled. Off by default. */
+ static int g_seg0_plain = 0;
++/* C167 internal ROM (ME7.5 360101: SYSCON.ROMEN = 1 on the car, the CPU runs 0x0000-0x7FFF from it, not from the
++   flash's boot sector; read from a car with Antler's Read CPU ROM, 30 Nov 2026). Loaded with cpu_set_irom; while
++   loaded, reset sets ROMEN (as the EA pin does on the car) and segment-0 reads below 0x8000 come from it when
++   ROMEN = 1 and ROMS1 = 0. */
++static uint8_t g_irom[0x8000]; static int g_irom_on = 0;
++#define IROM(c, a) (g_irom_on && (a) < 0x8000 && (r16i((c), 0xFF12) & 0x1400) == 0x0400)
+ #define XR6(c, a) ((a) >= g_xlo && (a) < g_xhi && ((c)->iram[0xF025] & 0x08) && ((c)->iram[0xFF12] & 0x04))   /* XPERCON.XPER11 and SYSCON.XPEN (UM 9.?) */
+ 
+ /* ------------------------------------------------------------ memory */
+@@ -193,6 +199,7 @@
+             return c->iram[a];
+         }
+         if (XR6(c, a)) return c->iram[a];
++        if (IROM(c, a)) return g_irom[a];
+         { uint16_t idv; if (!g_seg0_plain && fl_id(c, a, &idv)) return (a & 1) ? idv >> 8 : idv & 0xFF; }
+         return c->flash[a];
+     }
+@@ -219,6 +226,7 @@
+             return c->iram[a] | (c->iram[a + 1] << 8);
+         }
+         if (XR6(c, a)) return c->iram[a] | (c->iram[a + 1] << 8);
++        if (IROM(c, a)) return g_irom[a] | (g_irom[a + 1] << 8);
+         { uint16_t idv; if (!g_seg0_plain && fl_id(c, a, &idv)) return idv; }
+         return c->flash[a] | (c->flash[a + 1] << 8);
+     }
+@@ -1184,6 +1192,7 @@
+     w16i(c, CSPR, 0); w16i(c, CPR, 0xFC00); w16i(c, SPR, 0xFC00);
+     w16i(c, STKOV, 0xFA00); w16i(c, STKUN, 0xFC00);
+     w16i(c, ONES, 0xFFFF);
++    if (g_irom_on) w16i(c, 0xFF12, r16i(c, 0xFF12) | 0x0400);   /* EA high: ROMEN */
+ }
+ static void soft_reset(Cpu *c) {
+     memset(c->iram + 0xF000, 0, 0x200);
+@@ -1206,6 +1215,7 @@
+ EXPORT uint32_t cpu_flog_n(void) { return g_fln; }
+ EXPORT int cpu_fl_mode(Cpu *c) { return c->fl_mode; }
+ EXPORT void cpu_set_seg0_plain(int on) { g_seg0_plain = on; }
++EXPORT void cpu_set_irom(Cpu *c, const uint8_t *rom, int on) { if (rom) memcpy(g_irom, rom, 0x8000); g_irom_on = on; if (c && on) w16i(c, 0xFF12, r16i(c, 0xFF12) | 0x0400); }
+ EXPORT void cpu_set_xram(uint32_t lo, uint32_t hi) { g_xlo = lo; g_xhi = hi > 0xE000 ? 0xE000 : hi; }   /* C167CS: 0xC000, 0xE000 (8 KB window, 6 KB RAM); live only while XPERCON.XPER11 and SYSCON.XPEN are set */
+ EXPORT void cpu_set_dev(uint32_t base, uint32_t size) { g_db = base; g_ds = size > 0x1000 ? 0x1000 : size; }
+ EXPORT uint8_t *cpu_dev(void) { return g_dev; }

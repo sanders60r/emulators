@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+; Not needed: the private Antler build lists the ME7 Emulator cable by itself and loads
+; vj2534\me7emu_j2534.dll directly. The public build never shows it. This file adds
+; nothing. If an older version of it was imported, run unregister.reg.

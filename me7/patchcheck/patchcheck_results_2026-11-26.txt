@@ -1,0 +1,106 @@
+Patch checker results - 26 Nov 2026 (emulator at 3 states per instruction)
+==========================================================================
+Each patcher was run headless on every stock bin in the ECU_File_Archive catalog (57
+softwares). Patched and stock bins were booted with the same stimulus. Columns:
+  hooks    patched sites that jump into new code / of those, sites the stock run reached
+  dead     reached sites whose new code never ran (should be 0)
+  resets   stock / patched
+  differs  logged channels that differ from stock by more than 1 % of range (and > 2 raw)
+
+Speed Density: 1 softwares patched, 56 refused by the patcher
+  50GPHJ       373 B  hooks  1/1   dead 0  resets  0/0   differs: ps_w, pssol_w, mshfm_w, rl_w, rlsol_w, miopt_w, mifa_w, te_w, tevfakge_w, zwout, zwist, zwopt, zwsol, tabgbts_w, dwkrz_0, dwkrz_1, dwkrz_3, psollnd_w, tapcm_w, msdk_w, mizsolv_w, misolv_w, zwbas, tabgm_w, twistm_w, twilam_w
+
+Launch Control & Anti-Lag: 23 softwares patched, 34 refused by the patcher
+  10MMHJ       440 B  hooks  8/5   dead 0  resets  0/0   differs: -
+  20FEMH       428 B  hooks  8/5   dead 0  resets  0/0   differs: -
+  20FWHJ       429 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  20KPSC       428 B  hooks  8/5   dead 0  resets  0/0   differs: -
+  20KSHJ       428 B  hooks  8/5   dead 0  resets  0/0   differs: -
+  20KTHJ       428 B  hooks  8/5   dead 0  resets  0/0   differs: -
+  20NCHJ       428 B  hooks  8/5   dead 0  resets  0/0   differs: -
+  20NGHJ       428 B  hooks  8/5   dead 0  resets  0/0   differs: -
+  20NHHJ       428 B  hooks  8/5   dead 0  resets  0/0   differs: -
+  20NKHJ       428 B  hooks  8/5   dead 0  resets  0/0   differs: -
+  40GPHJ       428 B  hooks  8/6   dead 0  resets  0/0   differs: -
+  40LKMA       428 B  hooks  8/6   dead 0  resets  0/0   differs: -
+  40LLHJ       428 B  hooks  8/6   dead 0  resets  0/0   differs: -
+  40LNHJ       428 B  hooks  8/6   dead 0  resets  0/0   differs: -
+  40LPHJ       428 B  hooks  8/6   dead 0  resets  0/0   differs: -
+  40LRHJ       428 B  hooks  8/6   dead 0  resets  0/0   differs: -
+  50GMHJ       428 B  hooks  8/6   dead 0  resets  0/0   differs: -
+  50GPHJ       450 B  hooks  8/6   dead 0  resets  0/0   differs: -
+  50GSHJ       428 B  hooks  8/6   dead 0  resets  0/0   differs: -
+  50QGHJ       428 B  hooks  8/6   dead 0  resets  0/0   differs: -
+  50WRHJ-Z6    428 B  hooks  8/5   dead 0  resets  0/0   differs: -
+  60LPHJ       428 B  hooks  8/6   dead 0  resets  0/0   differs: -
+  60LRHJ       428 B  hooks  8/6   dead 0  resets  0/0   differs: -
+
+MapSwitch MULTI: 54 softwares patched, 3 refused by the patcher
+  00ENFP       596 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  00EPFP       596 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  00EVHJ       596 B  hooks  7/7   dead 0  resets  3/12  differs: -
+  0XEKMH       596 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  10ENFP       603 B  hooks  7/7   dead 0  resets 18/10  differs: -
+  10EPFP       603 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  10EQHJ       603 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  10ERHJ       603 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  10EVHJ       603 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  10J0MG       588 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  10L0MH       588 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  10N0MH       603 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  10R1HJ       603 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  1XEBMH       588 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  1XEIMH       603 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  1XEKMH       603 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  20FEMH      1595 B  hooks  9/9   dead 0  resets  0/0   differs: -
+  20FKTH       596 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  20FMFP       596 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  20FQMA       596 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  20FVHJ       596 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  20FWHJ       596 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  20KPSC      1595 B  hooks  9/9   dead 0  resets  0/0   differs: -
+  20KSHJ      1595 B  hooks  9/9   dead 0  resets  0/0   differs: -
+  20KTHJ      1595 B  hooks  9/9   dead 0  resets  0/0   differs: -
+  20L0MH       588 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  20NCHJ      1595 B  hooks  9/9   dead 0  resets  0/0   differs: -
+  20NDMA      1595 B  hooks  9/9   dead 0  resets  0/0   differs: -
+  20NGHJ      1595 B  hooks  9/9   dead 0  resets  0/0   differs: -
+  20NHHJ      1595 B  hooks  9/9   dead 0  resets  0/0   differs: -
+  20NKHJ      1595 B  hooks  9/9   dead 0  resets  0/0   differs: -
+  20R1HJ       603 B  hooks  7/7   dead 0  resets  0/0   differs: -
+  30EUHJ       512 B  hooks  6/6   dead 0  resets  0/0   differs: -
+  30NESC       790 B  hooks  5/5   dead 0  resets  0/0   differs: -
+  40GMHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  40GPHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  40GSHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  40LISC      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  40LKMA      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  40LLHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  40LNHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  40LPHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  40LRHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  50GMHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  50GPHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  50GRHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  50GSHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  50QFHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  50QGHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  50WRHJ-Z6   1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  60GPHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  60GSHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  60LPHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+  60LRHJ      1238 B  hooks 10/9   dead 0  resets  0/0   differs: -
+
+Flex Fuel: 1 softwares patched, 56 refused by the patcher
+  50GPHJ      1948 B  hooks  7/6   dead 0  resets  0/0   differs: te_w, tevfakge_w
+
+Rear O2 Delete: 8 softwares patched, 49 refused by the patcher
+  40GMHJ        41 B  hooks  0/0   dead 0  resets  0/0   differs: -
+  40GPHJ        45 B  hooks  0/0   dead 0  resets  0/0   differs: perffilt_w
+  40GSHJ        41 B  hooks  0/0   dead 0  resets  0/0   differs: perffilt_w
+  50GMHJ        45 B  hooks  0/0   dead 0  resets  0/0   differs: perffilt_w
+  50GPHJ        45 B  hooks  0/0   dead 0  resets  0/0   differs: perffilt_w
+  50GSHJ        45 B  hooks  0/0   dead 0  resets  0/0   differs: perffilt_w
+  50QFHJ        44 B  hooks  0/0   dead 0  resets  0/0   differs: -
+  50WRHJ-Z6     41 B  hooks  0/0   dead 0  resets  0/0   differs: -
+

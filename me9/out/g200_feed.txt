@@ -1,0 +1,123 @@
+{'t': 2.0, 'rpm_in': 250.0, 'pedal': 0.1, 'nmot_w': 998, 'rl_w': 2670, 'tmotlin': 192, 'ub': 19, 'ps_w': 25654, 'zwout': 251, 'msdk_w': 152, 'mshfm_w': 151, 'pvdkds_w': 24616, 'ldtvm': 0, 'plsol_w': 25858, 'wped_w': 0, 'rpm_out': 249.5, 'crank_irqs': 242}
+{'t': 3.0, 'rpm_in': 1200.0, 'pedal': 0.1, 'nmot_w': 4799, 'rl_w': 1578, 'tmotlin': 192, 'ub': 19, 'ps_w': 16349, 'zwout': 251, 'msdk_w': 457, 'mshfm_w': 449, 'pvdkds_w': 25862, 'ldtvm': 0, 'plsol_w': 25836, 'wped_w': 0, 'rpm_out': 1199.75, 'crank_irqs': 1398}
+{'t': 4.0, 'rpm_in': 800.0, 'pedal': 0.1, 'nmot_w': 3198, 'rl_w': 2096, 'tmotlin': 192, 'ub': 19, 'ps_w': 20708, 'zwout': 238, 'msdk_w': 377, 'mshfm_w': 372, 'pvdkds_w': 25880, 'ldtvm': 0, 'plsol_w': 25839, 'wped_w': 0, 'rpm_out': 799.5, 'crank_irqs': 2172}
+{'t': 5.0, 'rpm_in': 800.0, 'pedal': 0.1, 'nmot_w': 3198, 'rl_w': 1744, 'tmotlin': 192, 'ub': 19, 'ps_w': 17796, 'zwout': 244, 'msdk_w': 305, 'mshfm_w': 314, 'pvdkds_w': 25846, 'ldtvm': 0, 'plsol_w': 25844, 'wped_w': 0, 'rpm_out': 799.5, 'crank_irqs': 2946}
+{'t': 6.0, 'rpm_in': 2000.0, 'pedal': 0.3, 'nmot_w': 7998, 'rl_w': 505, 'tmotlin': 192, 'ub': 40, 'ps_w': 6507, 'zwout': 12, 'msdk_w': 239, 'mshfm_w': 230, 'pvdkds_w': 25880, 'ldtvm': 0, 'plsol_w': 25851, 'wped_w': 0, 'rpm_out': 1999.5, 'crank_irqs': 4877}
+{'t': 7.0, 'rpm_in': 3000.0, 'pedal': 0.45, 'nmot_w': 11999, 'rl_w': 508, 'tmotlin': 192, 'ub': 55, 'ps_w': 6162, 'zwout': 13, 'msdk_w': 344, 'mshfm_w': 349, 'pvdkds_w': 25962, 'ldtvm': 0, 'plsol_w': 25842, 'wped_w': 0, 'rpm_out': 2999.75, 'crank_irqs': 7777}
+{'t': 8.0, 'rpm_in': 3000.0, 'pedal': 0.6, 'nmot_w': 11999, 'rl_w': 514, 'tmotlin': 192, 'ub': 71, 'ps_w': 6200, 'zwout': 13, 'msdk_w': 355, 'mshfm_w': 352, 'pvdkds_w': 25962, 'ldtvm': 0, 'plsol_w': 25842, 'wped_w': 0, 'rpm_out': 2999.75, 'crank_irqs': 10677}
+{'t': 9.0, 'rpm_in': 4000.0, 'pedal': 0.6, 'nmot_w': 15998, 'rl_w': 615, 'tmotlin': 192, 'ub': 71, 'ps_w': 6704, 'zwout': 13, 'msdk_w': 545, 'mshfm_w': 568, 'pvdkds_w': 26126, 'ldtvm': 0, 'plsol_w': 25825, 'wped_w': 0, 'rpm_out': 3999.5, 'crank_irqs': 14545}
+{'t': 10.0, 'rpm_in': 3000.0, 'pedal': 0.6, 'nmot_w': 11999, 'rl_w': 512, 'tmotlin': 192, 'ub': 71, 'ps_w': 6187, 'zwout': 13, 'msdk_w': 363, 'mshfm_w': 349, 'pvdkds_w': 25962, 'ldtvm': 0, 'plsol_w': 25842, 'wped_w': 0, 'rpm_out': 2999.75, 'crank_irqs': 17445}
+{'t': 11.0, 'rpm_in': 800.0, 'pedal': 0.6, 'nmot_w': 3198, 'rl_w': 2097, 'tmotlin': 192, 'ub': 71, 'ps_w': 20716, 'zwout': 244, 'msdk_w': 342, 'mshfm_w': 372, 'pvdkds_w': 25840, 'ldtvm': 0, 'plsol_w': 25839, 'wped_w': 0, 'rpm_out': 799.5, 'crank_irqs': 18217}
+{'t': 12.0, 'rpm_in': 800.0, 'pedal': 0.6, 'nmot_w': 3198, 'rl_w': 1742, 'tmotlin': 192, 'ub': 71, 'ps_w': 17784, 'zwout': 244, 'msdk_w': 297, 'mshfm_w': 301, 'pvdkds_w': 25880, 'ldtvm': 0, 'plsol_w': 25844, 'wped_w': 0, 'rpm_out': 799.5, 'crank_irqs': 18991}
+faults key-on {'0x802AAA': '0x3103'}
+faults end {'0x8029B4': '0x3803', '0x802A40': '0x2403', '0x802A4E': '0x2103', '0x802A9E': '0x2103', '0x802AA4': '0x3203', '0x802AAA': '0x3103', '0x802AAE': '0x3403'}
+resets []
+{
+ "zwout": {
+  "address": "0x7FBCEA",
+  "word": false,
+  "writes": 811,
+  "last_writer": "0x117234",
+  "distinct": 23,
+  "values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   "..."
+  ],
+  "keyon": 0
+ },
+ "msdk_w": {
+  "address": "0x7FAE44",
+  "word": true,
+  "writes": 1622,
+  "last_writer": "0x113738",
+  "distinct": 79,
+  "values": [
+   0,
+   142,
+   152,
+   165,
+   210,
+   219,
+   "..."
+  ],
+  "keyon": 0
+ },
+ "mshfm_w": {
+  "address": "0x7FBCFA",
+  "word": true,
+  "writes": 1632,
+  "last_writer": "0x113074",
+  "distinct": 73,
+  "values": [
+   0,
+   78,
+   151,
+   207,
+   226,
+   229,
+   "..."
+  ],
+  "keyon": 0
+ },
+ "pvdkds_w": {
+  "address": "0x7FB5D2",
+  "word": true,
+  "writes": 1632,
+  "last_writer": "0x1124E0",
+  "distinct": 36,
+  "values": [
+   24616,
+   25468,
+   25632,
+   25714,
+   25796,
+   25804,
+   "..."
+  ],
+  "keyon": 27032
+ },
+ "ldtvm": {
+  "address": "0x7FA9A1",
+  "word": false,
+  "writes": 219,
+  "last_writer": "0x13AE78",
+  "distinct": 1,
+  "values": [
+   0
+  ],
+  "keyon": 0
+ },
+ "plsol_w": {
+  "address": "0x8034E6",
+  "word": true,
+  "writes": 2188,
+  "last_writer": "0xAF570",
+  "distinct": 31,
+  "values": [
+   25823,
+   25824,
+   25825,
+   25826,
+   25829,
+   25832,
+   "..."
+  ],
+  "keyon": 35116
+ },
+ "wped_w": {
+  "address": "0x7FB382",
+  "word": true,
+  "writes": 2188,
+  "last_writer": "0xABE68",
+  "distinct": 1,
+  "values": [
+   0
+  ],
+  "keyon": 0
+ }
+}

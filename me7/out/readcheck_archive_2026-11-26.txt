@@ -1,0 +1,895 @@
+factory.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50GMHJ, dataset 23GMJVD0, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6472 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 041571
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+2005 V70R Stock Readout.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50GSHJ, dataset 22GSI, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6489 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 042574
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+50GPHJ-M66-R-US-Factory.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50GPHJ, dataset 23GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6483 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 031997
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+stock06rM66-wrhj.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 23WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6477 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 125421
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+WinOLS (Volvo V70R (Original) - 359462).bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 70WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 176030
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+stockvolvo.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50QKHJ, dataset CDQKG, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6464 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 074540
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+2.5tawd.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 86WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      no stock file of this software to compare with
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6478 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 123306
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+ndanielson 2006 xc90 2.5t stock read.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 86WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      no stock file of this software to compare with
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6482 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 126527
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+robt5 stock.bin: WARN
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 52WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  WARN checksums 3 of 64 block checksums (table 0x1F800) wrong: 0x18000-0x1BFFF 0x20000-0x23FFF 0x24000-0x27FFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  INFO code      no stock file of this software to compare with
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6477 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 311631
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+superstock.bin: WARN
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 52WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  WARN checksums 1 of 64 block checksums (table 0x1F800) wrong: 0x20000-0x23FFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  INFO code      no stock file of this software to compare with
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6477 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 311631
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+29F800 Ori.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  60GPHJ, dataset 04GPRVD0, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 013018
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal (2 resets after crank)
+
+ianm_mw-ECU_Flash_Readout.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 86WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      no stock file of this software to compare with
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6484 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 254394
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+SAMS STOCKASFOUND05.30.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 82WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6491 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 005355
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+Aryc_Hunt_2008_S60_T5.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 52WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      no stock file of this software to compare with
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6488 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 001753
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+2004_S60R_stock.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50QGHJ, dataset CBQGTVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 128732
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+20KPSC  P2X 0135 B5234HT Auto.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20KTHJ, dataset K3KTCVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 50 correct
+  OK   code      no change in code the stock software runs
+  INFO added     2 stretches written into flash that is empty in stock (filler FF / 44 / 00) - new code or relocated maps (108 bytes): 0x14B06-0x14B43 0x1FE9C-0x1FEC9
+  INFO data      63 places in data the software reads (maps etc., 2265 bytes); 30 places not used in key-on/crank (1173 bytes): 0x11EBC-0x11EC3 0x11ED4-0x11EDA 0x12078-0x1207F 0x12090-0x12096 0x1210C-0x121FB 0x12752-0x127EE 0x14A94-0x14AB3 0x14D2E-0x14D44 ...
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 072704
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+stock flash.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20FWHJ, dataset 52FWIVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 38 correct
+  OK   code      no change in code the stock software runs
+  INFO data      135 places in data the software reads (maps etc., 12676 bytes); 19 places not used in key-on/crank (468 bytes): 0x11942-0x1194B 0x145D8-0x145D9 0x148DE-0x148E5 0x18456-0x1845A 0x18476-0x1849D 0x19386-0x19386 0x193BC-0x193F2 0x1963D-0x1965F ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6283 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 134279
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+29f800bb ori.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20NHHJ, dataset A0NHBVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xC0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 50 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 150470
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+B5234T3_P2_stock_t5 — копия.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20KTHJ, dataset K0KTCVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xC0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 50 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6515 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 072742
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+VOLVO_V70_2.0Torig.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20FVHJ, dataset L1FVOVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 084891
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+volvo_s80_me7_0_1998_HW0261204559_SW1037359462_SWUPG20R1HJ_a2l_TUN.bin: WARN
+  OK   size      524288 bytes
+  OK   identity  20R1HJ, dataset 21R1OVD0, 512 KB
+  OK   blank     no blank or stuck stretches
+  WARN checksums 4 of 32 block checksums (table 0x1F800) wrong: 0x0C000-0x0DFFF 0x10800-0x13FFF 0x14000-0x17F67 0x18000-0x1BFFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 068547
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+stockread.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50GSHJ, dataset 23GSI, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 67 correct
+  OK   code      no change in code the stock software runs
+  INFO data      62 places in data the software reads (maps etc., 2749 bytes); 18 places not used in key-on/crank (2294 bytes): 0x129CE-0x129D2 0x13759-0x13764 0x142A3-0x14360 0x1467B-0x146C8 0x153B0-0x1543F 0x15512-0x15661 0x165BA-0x165CA 0x16D32-0x16D3F ...
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 059169
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+B6294T.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  60LRHJ, dataset TTLRIHJC, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 045150
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+C70_T5_2000_orig.BIN: FAIL
+  OK   size      1048576 bytes
+  OK   identity  1XEBMH, dataset F1EBI, 1 MB
+  FAIL blank     long 00 runs where there should be data: 0x90000-0xFFFF0 - the upper part is padding: a partial read (512 KB read saved as 1 MB?)
+  FAIL checksums monitoring checksum wrong (the running software checks it; 50GPHJ resets at 0x3685E): 0x17800-0x17A37 (table 0x17A28)
+  WARN checksums 6 of 36 block checksums (table 0x1F800) wrong: 0x0C000-0x0DFFF 0x10800-0x13FFF 0x14000-0x17F67 0x18000-0x1BFFF 0x1C000-0x1FFFF 0x20000-0x23FFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (8192 bytes not FF), ignored by the ECU; 0x6005-0x6007 = ffffff
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+stock read out.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 82WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6482 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 006258
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+2006_XC70_orig.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 82WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6477 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 130460
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+andrew_00r_hilton.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  10ERHJ, dataset 10ER0000, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6289 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 010274
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+50QHHJ_Stock.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50QHHJ, dataset CBQHCVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6485 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 017828
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+kevinstock.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20NKHJ, dataset F3NKH, 1 MB
+  OK   blank     no blank or stuck stretches; 0xC0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 50 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6502 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 121727
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+23WRA-MAN-AWD-US.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 23WRA, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 67 correct
+  INFO code      not compared: 159 KB of running code differ from the stock read stock06rM66-wrhj.bin - a different code build of 50WRHJ
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 212230
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+Volvo S60R V70R 2006 TF80SC_Stock.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 72WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 165029
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+MasonStock02XC70.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20KSHJ, dataset GCKSPVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xC0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 50 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6483 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 049631
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+B6284T_272hp_2000_2wd_aut_Bosch272.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  00ENFP, dataset T0ENA, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 076728
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+15-16psi.bin: WARN
+  OK   size      1048576 bytes
+  OK   identity  50GPHJ, dataset 23GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  WARN checksums 5 of 64 block checksums (table 0x1F800) wrong: 0x10B00-0x13FFF 0x18000-0x1BFFF 0x20000-0x23FFF 0x24000-0x27FFF 0x2C000-0x2FFFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  OK   code      no change in code the stock software runs
+  INFO data      35 places in data the software reads (maps etc., 1544 bytes); 36 places not used in key-on/crank (246 bytes): 0x156F6-0x156F7 0x1570C-0x1570D 0x15722-0x15723 0x15738-0x15739 0x1577A-0x1577B 0x15790-0x15791 0x157A6-0x157A7 0x157BC-0x157BD ...
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 094923
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+05S2.bin: WARN
+  OK   size      1048576 bytes
+  OK   identity  50GPHJ, dataset 23GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  WARN checksums 1 of 64 block checksums (table 0x1F800) wrong: 0x18000-0x1BFFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  OK   code      no change in code the stock software runs
+  INFO data      42 places in data the software reads (maps etc., 2456 bytes); 39 places not used in key-on/crank (618 bytes): 0x156F4-0x156F7 0x1570A-0x1570D 0x15720-0x15723 0x15736-0x15739 0x15778-0x1577B 0x1578E-0x15791 0x157A4-0x157A7 0x157BA-0x157BD ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6474 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 205418
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+05RStage4.bin: WARN
+  OK   size      1048576 bytes
+  OK   identity  50GPHJ, dataset 23GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  WARN checksums 2 of 64 block checksums (table 0x1F800) wrong: 0x14000-0x17F67 0x20000-0x23FFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  WARN code      10 places in code the stock software runs (32 bytes): 0xAC580-0xAC581 0xAC73A-0xAC73B 0xAD540-0xAD541 0xCFCC6-0xCFCC7 (fhom_w division) 0xCFE0E-0xCFE0F (fho_w division) 0xCFED6-0xCFED7 (fho_w division) 0xCFFC0-0xCFFD0 0xD0084-0xD0084 0xD0166-0xD0166 0xD0214-0xD0214
+  INFO added     5 stretches written into flash that is empty in stock (filler FF / 44 / 00) - new code or relocated maps (110118 bytes): 0xE4150-0xE41FF 0xE4400-0xE7FFF (KFDLDIMXG) 0xE8A60-0xEFFFE (KFZWMN, PIN) 0xF0200-0xF07FF (Functions Lean Burn Hack) 0xF0A00-0xFFFD6
+  INFO data      76 places in data the software reads (maps etc., 4646 bytes); 49 places not used in key-on/crank (1936 bytes): 0x13DE9-0x13DEF 0x156F6-0x156F7 0x1570C-0x1570D 0x15722-0x15723 0x15738-0x15739 0x1577A-0x1577B 0x15790-0x15791 0x157A6-0x157A7 ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6477 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 081433
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+00EVHJ Ori.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  00EVHJ, dataset 00EV0000, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 010313
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+50WRHJ_2008T5EU.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50WRHJ, dataset 51WRA, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      no stock file of this software to compare with
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6478 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 313472
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+stock1.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20NCHJ, dataset K1NCKVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xC0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 50 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6507 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 030880
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+Flash.bin: WARN
+  OK   size      1048576 bytes
+  WARN identity  20N0MH, dataset 21N0CJI0, 1 MB (lower 512 KB mirrored); upper 512 KB is a copy of the lower half - a 512 KB chip read as 1 MB, or a bad read
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 68 correct
+  INFO code      no stock file of this software to compare with
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6288 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 102075
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+29F800 Donor.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  60GSHJ, dataset 0TGSIHJ0, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 004038
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+20fwhj stock.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20FWHJ, dataset 81FWOVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 008404
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+nathan S60 stock.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20KSHJ, dataset K3KSFVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 50 correct
+  OK   code      no change in code the stock software runs
+  INFO added     1 stretches written into flash that is empty in stock (filler FF / 44 / 00) - new code or relocated maps (62 bytes): 0x14AFE-0x14B3B
+  INFO data      180 places in data the software reads (maps etc., 17285 bytes); 23 places not used in key-on/crank (1172 bytes): 0x11C1E-0x11CC7 0x1294B-0x12959 0x14A8C-0x14AAB 0x186FE-0x18702 0x18724-0x18745 0x18779-0x1877F 0x1995D-0x1997F 0x1B8B8-0x1B8D8 ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6509 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 040732
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+stockread.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20KPSC, dataset K2KPE, 1 MB
+  OK   blank     no blank or stuck stretches; 0xC0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 50 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 079053
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+S60T5_stock.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20FMFP, dataset 51FMA, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 055173
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+bekah  20l0mhde.a2l.bin: OK
+  OK   size      524288 bytes
+  OK   identity  20L0MH, dataset 41L0XJI0, 512 KB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 34 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 015239
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+hunterxc70.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  40LPHJ, dataset EALPBVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6517 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 149905
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+B5244T_193hp_2000_AWD_Bosch272.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  1XEKMH, dataset EBEKBJK0, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 020857
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+05+ M66 S1.bin: WARN
+  OK   size      1048576 bytes
+  OK   identity  50GPHJ, dataset 23GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  WARN checksums 4 of 64 block checksums (table 0x1F800) wrong: 0x10B00-0x13FFF 0x14000-0x17F67 0x18000-0x1BFFF 0x20000-0x23FFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  OK   code      no change in code the stock software runs
+  INFO data      39 places in data the software reads (maps etc., 1722 bytes); 36 places not used in key-on/crank (246 bytes): 0x156F6-0x156F7 0x1570C-0x1570D 0x15722-0x15723 0x15738-0x15739 0x1577A-0x1577B 0x15790-0x15791 0x157A6-0x157A7 0x157BC-0x157BD ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6472 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 031866
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+05+M66-S2maxCC.bin: WARN
+  OK   size      1048576 bytes
+  OK   identity  50GPHJ, dataset 23GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  WARN checksums 7 of 64 block checksums (table 0x1F800) wrong: 0x10B00-0x13FFF 0x18000-0x1BFFF 0x24000-0x27FFF 0x28000-0x2BFFF 0x94000-0x97FFF 0xE8000-0xEBFFF 0xF0000-0xF3FFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  WARN code      8 places in code the stock software runs (39 bytes): 0x50A16-0x50A19 (ZWOUT) 0x50AB4-0x50AB7 (ZWOUT) 0x50C3E-0x50C47 (Antilag Main Call Insert) 0x52006-0x52009 (52006 Call) 0x7A48C-0x7A48F 0x85CA6-0x85CAD (LeanBurnHackCall, LeanBurnHackNOP) 0x85D6C-0x85D6C (LeanBurnJumpUC) 0xA0A20-0xA0A23 (Misfire Detection Hack)
+  INFO added     2 stretches written into flash that is empty in stock (filler FF / 44 / 00) - new code or relocated maps (51096 bytes): 0x17770-0x17783 (LC_SPEED_THRESHOLD, LC_NLS_TEMPERATURE_THRESHOLD, CEL_SHIFT_RPM) 0xE4150-0xF08D3 (KFZWMN, PIN, KFDLDIMXG)
+  INFO data      42 places in data the software reads (maps etc., 3464 bytes); 62 places not used in key-on/crank (65168 bytes): 0x156F2-0x156F7 0x15708-0x1570D 0x1571E-0x15723 0x15734-0x15739 0x15776-0x1577B 0x1578C-0x15791 0x157A2-0x157A7 0x157B8-0x157BD ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6474 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 061994
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+moose file read.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50QFHJ, dataset E2QFQVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6506 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 040149
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+B6284T AUT 2WD Bosch 829.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  00EPFP, dataset T2EPA, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 009644
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+20NGHJ-02+2.3T5-MAN-US.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20NGHJ, dataset F3NGHVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xC0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 50 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6475 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 047365
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+VOLVO XC90 ECU FLASH 29F800(2).bin: OK
+  OK   size      1048576 bytes
+  OK   identity  60LPHJ, dataset TRLPDVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 032202
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+B5234T3_240hp_2000_Aut_4wd_Bosch_272.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  1XEIMH, dataset JAEIR, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 005034
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+B6284TAut.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  0XEKMH, dataset T0EKALB0, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 058396
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+scottStockdecrypt.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  40LRHJ, dataset ECLRH, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6484 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 096346
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+5120-v1.12.bin: WARN
+  OK   size      1048576 bytes
+  OK   identity  50GPHJ, dataset 21GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  WARN checksums 9 of 64 block checksums (table 0x1F800) wrong: 0x10B00-0x13FFF 0x14000-0x17F67 0x18000-0x1BFFF 0x20000-0x23FFF 0x24000-0x27FFF 0x2C000-0x2FFFF 0xAC000-0xAFFFF 0xCC000-0xCFFFF ... - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  WARN code      10 places in code the stock software runs (32 bytes): 0xAC580-0xAC581 0xAC73A-0xAC73B 0xAD540-0xAD541 0xCFCC6-0xCFCC7 (fhom_w division) 0xCFE0E-0xCFE0F (fho_w division) 0xCFED6-0xCFED7 (fho_w division) 0xCFFC0-0xCFFD0 0xD0084-0xD0084 0xD0166-0xD0166 0xD0214-0xD0214
+  INFO data      74 places in data the software reads (maps etc., 1956 bytes); 12 places not used in key-on/crank (208 bytes): 0x16604-0x16604 0x187E1-0x187E1 0x18800-0x18831 0x1AE18-0x1AE18 0x1BE1C-0x1BE1F 0x1F848-0x1F8BD 0x24134-0x2413D 0x24310-0x24310 ...
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 029621
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+Volvo_S60 R_Man_2005+_Stage_1.bin: WARN
+  OK   size      1048576 bytes
+  OK   identity  50GPHJ, dataset 21GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  WARN checksums 8 of 64 block checksums (table 0x1F800) wrong: 0x10B00-0x13FFF 0x14000-0x17F67 0x18000-0x1BFFF 0x1C000-0x1FFFF 0x20000-0x23FFF 0x24000-0x27FFF 0x28000-0x2BFFF 0x2C000-0x2FFFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  OK   code      no change in code the stock software runs
+  INFO data      77 places in data the software reads (maps etc., 2310 bytes); 59 places not used in key-on/crank (1212 bytes): 0x13470-0x13470 0x13530-0x13530 0x135F0-0x135F0 0x156F6-0x156F7 0x1570C-0x1570D 0x15722-0x15723 0x15738-0x15739 0x1577A-0x1577B ...
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 029621
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+StockBin.bin: OK
+  OK   size      524288 bytes
+  OK   identity  10R1HJ, dataset 10R10000, 512 KB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 34 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6290 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 047792
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+2003T5M.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20NDMA, dataset K3NDPVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xC0000-0xFFFB0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 50 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6526 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 030711
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+Bosch ME7 2.3T 250 HP.Bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20FKTH, dataset 51FKF, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 080691
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+S60 T5 2001 Stock ECU.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20FWHJ, dataset 51FWRVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 38 correct
+  OK   code      no change in code the stock software runs
+  INFO data      125 places in data the software reads (maps etc., 12089 bytes); 12 places not used in key-on/crank (372 bytes): 0x145D8-0x145D9 0x18456-0x1845A 0x18476-0x1849D 0x19386-0x19386 0x193BC-0x193F2 0x1B1B2-0x1B1B2 0x1D318-0x1D347 0x1D380-0x1D381 ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6297 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 118015
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+stock file.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  40LRHJ, dataset ECLRH, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 51 correct
+  OK   code      no change in code the stock software runs
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6489 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 128357
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+S60R-2005-YV1RH527652464181.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50GRHJ, dataset 22GRDVD0, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6468 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 070630
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+KelvinV70T5 ori.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  40LLHJ, dataset E1LLSVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6505 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 163422
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+05M66STOCK.bin: FAIL
+  OK   size      1048576 bytes
+  OK   identity  50GPHJ, dataset 21GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  FAIL checksums monitoring checksum wrong (the running software checks it; 50GPHJ resets at 0x3685E): 0x17800-0x17CAB (table 0x17C9C)
+  WARN checksums 7 of 64 block checksums (table 0x1F800) wrong: 0x10B00-0x13FFF 0x14000-0x17F67 0x18000-0x1BFFF 0x1C000-0x1FFFF 0x20000-0x23FFF 0x24000-0x27FFF 0x2C000-0x2FFFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  OK   code      no change in code the stock software runs
+  INFO data      74 places in data the software reads (maps etc., 1999 bytes); 24 places not used in key-on/crank (783 bytes): 0x142A6-0x1435F 0x14677-0x14704 0x14731-0x1473C 0x15EF6-0x15EFC 0x16604-0x16604 0x1834A-0x18351 0x184C3-0x184C3 0x187E1-0x187E1 ...
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 041066
+  FAIL boot      1 resets in key-on (at 0x3685E)
+
+S60R_AWD_STAGE_2_v3.bin: WARN
+  OK   size      1048576 bytes
+  OK   identity  50GPHJ, dataset 21GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 67 correct
+  WARN code      4 places in code the stock software runs (98 bytes): 0x518BE-0x518E7 (KFZW, KFZW2) 0x51956-0x5197F (KFZW3, KFZW4) 0xD9C14-0xD9C1A (KFLDRX) 0xDA8FA-0xDA900 (KDLRL, KFLDRL)
+  INFO added     2 stretches written into flash that is empty in stock (filler FF / 44 / 00) - new code or relocated maps (2923 bytes): 0xE8000-0xE8A5F (KFZW, KFZW2, KFZW3) 0xEFFFF-0xF0109 (CWAKA)
+  INFO data      69 places in data the software reads (maps etc., 1700 bytes); 49 places not used in key-on/crank (792 bytes): 0x156F6-0x156F7 0x1570C-0x1570D 0x15722-0x15723 0x15738-0x15739 0x1577A-0x1577B 0x15790-0x15791 0x157A6-0x157A7 0x157BC-0x157BD ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6469 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 247597
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+HiltonStage1-Man50GPHJ.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  50GPHJ, dataset 21GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 67 correct
+  OK   code      no change in code the stock software runs
+  INFO data      70 places in data the software reads (maps etc., 2167 bytes); 50 places not used in key-on/crank (1130 bytes): 0x13470-0x13470 0x13530-0x13530 0x135F0-0x135F0 0x156F6-0x156F7 0x1570C-0x1570D 0x15722-0x15723 0x15738-0x15739 0x1577A-0x1577B ...
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 029621
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+B5254T_193hp_Bosch559.bin: OK
+  OK   size      524288 bytes
+  OK   identity  10N0MH, dataset 15N0LSS0, 512 KB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 34 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 080548
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+Volvo_C70_2.4_LPT_2004_Turbo-Benzin___142KWKW_Bosch_0261204559__359462_BF74.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  10EPFP, dataset E0EPA, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 117499
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+10R1HJ B5234T8 1999 Auto AWD V70R US.bin: OK
+  OK   size      524288 bytes
+  OK   identity  10R1HJ, dataset 10R10000, 512 KB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 34 correct
+  OK   code      no change in code the stock software runs
+  INFO data      82 places in data the software reads (maps etc., 6389 bytes); 15 places not used in key-on/crank (334 bytes): 0x13678-0x1367F 0x141AC-0x141D6 0x14C66-0x14C66 0x15542-0x15567 0x155BA-0x155BC 0x15A1A-0x15A1B 0x18230-0x1824E 0x1957C-0x1957D ...
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 112934
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+29F800BB.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  30NESC, dataset S0NEEVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xC0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 50 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 016678
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+2.5t 2003 stock.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  40LISC, dataset HCLIBVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6513 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 023625
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+04-C70-2.4-Man_complete.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  10MQHJ, dataset Y2MQLHJC, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFB0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6477 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 011968
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+10j0mgde B5254LT 1999 Man FWD V702.5T EU.bin: OK
+  OK   size      524288 bytes
+  OK   identity  10J0MG, dataset 15J0EAA0, 512 KB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 34 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 026797
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+B5234T3_250hp_2wd_man_2001_bosch828.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  20FQMA, dataset 51FQM, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 055173
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+Volvo V70_23_T5ori.bin: OK
+  OK   size      524288 bytes
+  OK   identity  10L0MH, dataset C5L0HSS0, 512 KB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 34 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 060897
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+00R5120Man.bin: WARN
+  OK   size      1048576 bytes
+  OK   identity  10ERHJ, dataset 10ER0000, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 38 correct
+  WARN code      8 places in code the stock software runs (16 bytes): 0x47F30-0x47F31 0x67C4C-0x67C4D 0x6831A-0x6831B 0x68A96-0x68A97 0x75764-0x75765 0x7596E-0x7596F 0x75D7A-0x75D7B 0x75E08-0x75E09
+  INFO added     1 stretches written into flash that is empty in stock (filler FF / 44 / 00) - new code or relocated maps (16 bytes): 0xFFFB0-0xFFFBF
+  INFO data      30 places in data the software reads (maps etc., 2576 bytes); 6 places not used in key-on/crank (114 bytes): 0x1D1C6-0x1D1C7 0x1F838-0x1F87E 0x1F918-0x1F91D 0x1F998-0x1F9AD 0x1F9D8-0x1F9DD 0xFFFF0-0xFFFF6
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6298 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 052916
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+V70T5_10ERHJ.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  10ERHJ, dataset 10ER0000, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 38 correct
+  OK   code      no change in code the stock software runs
+  INFO data      13 places in data the software reads (maps etc., 106 bytes); 3 places not used in key-on/crank (79 bytes): 0x1D1C6-0x1D1C7 0x1F838-0x1F87D 0xFFFF0-0xFFFF6
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6293 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 011629
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+Factory Readout.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  40LNHJ, dataset ECLNGVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6491 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 135407
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+B5254T2_AWD_Aut_Bosch666_210hp.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  40LKMA, dataset HRLKJVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 032222
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+B5234T3_240hp_2000_Aut_2wd_Bosch_272.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  10ENFP, dataset E0ENC, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 013323
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+flash.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  10MMHJ, dataset Y0MMQVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0xD0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 51 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6453 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 008805
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+X327OGB 2000 Turbo.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  10ENFP, dataset M1ENB, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 38 correct
+  OK   code      no change in code the stock software runs
+  INFO data      129 places in data the software reads (maps etc., 9223 bytes); 26 places not used in key-on/crank (945 bytes): 0x1138F-0x1139D 0x11611-0x116A3 0x13AE2-0x13AE3 0x13B5F-0x13B5F 0x13EB0-0x13EB1 0x1522E-0x1528C 0x152E8-0x152F7 0x183AB-0x183E2 ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6294 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 100468
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+Jules Coutellier FR - Volvo C70 ME7 B5244T - 465cc E85 B.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  10EQHJ, dataset Y1EQH, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 125406
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+read_P2_250_20261124_132854.bin: OK
+  OK   size      524288 bytes
+  OK   identity  10J0MG, dataset C5J0EAA0, 512 KB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 34 correct
+  OK   code      no change in code the stock software runs
+  INFO data      67 places in data the software reads (maps etc., 5758 bytes); 12 places not used in key-on/crank (267 bytes): 0x13642-0x13649 0x18916-0x18916 0x19BA4-0x19BA4 0x1B3A8-0x1B3B6 0x1BC5E-0x1BC5E 0x1BC6F-0x1BC6F 0x1BC83-0x1BC85 0x1BC9B-0x1BCA2 ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6296 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 034927
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+1MBread.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  10ERHJ, dataset 10ER0000, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 38 correct
+  OK   code      no change in code the stock software runs
+  INFO data      127 places in data the software reads (maps etc., 12095 bytes); 9 places not used in key-on/crank (437 bytes): 0x13ED5-0x13EED 0x192AC-0x192B2 0x19616-0x196AD 0x1BE40-0x1BE49 0x1D1DA-0x1D203 0x1D2A2-0x1D31A 0x1F42E-0x1F42F 0x1F838-0x1F87E ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6278 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 044267
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+readout.bin: FAIL
+  OK   size      1048576 bytes
+  OK   identity  10ERHJ, dataset 10ER0000, 1 MB
+  FAIL blank     long 00 runs where there should be data: 0x80000-0x100000 - the upper part is padding: a partial read (512 KB read saved as 1 MB?)
+  WARN checksums 4 of 36 block checksums (table 0x1F800) wrong: 0x80000-0x83FFF 0x84000-0x87FFF 0x88000-0x8BFFF 0x8C000-0x8FFFF - checked by the flash tool / boot, not by the running software; correct the checksums before flashing
+  OK   code      no change in code the stock software runs
+  INFO data      128 places in data the software reads (maps etc., 536383 bytes); 8 places not used in key-on/crank (430 bytes): 0x13ED5-0x13EED 0x192AC-0x192B2 0x19616-0x196AD 0x1BE40-0x1BE49 0x1D1DA-0x1D203 0x1D2A2-0x1D31A 0x1F42E-0x1F42F 0x1F838-0x1F87E
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6277 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 044267
+  WARN boot      boots; rpm reads 0 for a 2000 rpm crank signal
+
+apr19 stock ecu flash.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  40GMHJ, dataset 80GMJVD0, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 101320
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+2002_C70.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  10EVHJ, dataset ZDEVIVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6280 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 126994
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+s80 2.9 NA flash.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  30EUHJ, dataset S1EUPVD0, 1 MB
+  OK   blank     no blank or stuck stretches; 0x90000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 38 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 007317
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+stock tretiak flash 20 femh.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  2XFEMH, dataset H1FEA, 1 MB
+  OK   blank     no blank or stuck stretches; 0xC0000-0xFFFF0 is unprogrammed (FF beyond the last checksummed block, normal)
+  OK   checksums all 50 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 006136
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+jakeTstockbin.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  10EVHJ, dataset ZDEVOVD0, 1 MB
+  OK   blank     no blank or stuck stretches (compared with stock)
+  OK   checksums all 38 correct
+  OK   code      no change in code the stock software runs
+  INFO data      48 places in data the software reads (maps etc., 3181 bytes); 46 places not used in key-on/crank (512 bytes): 0x11784-0x11785 0x1179A-0x1179B 0x117B0-0x117B1 0x117C6-0x117C7 0x117DC-0x117DD 0x1181E-0x1181F 0x11834-0x11835 0x1184A-0x1184B ...
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6294 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 047994
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+adrianStock.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  40GPHJ, dataset L1GPPVD0, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: blank; 0x6005-0x6007 = 086718
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+
+YV1SW595261533848_STOCK_SW.bin: OK
+  OK   size      1048576 bytes
+  OK   identity  40GSHJ, dataset 81GSU, 1 MB
+  OK   blank     no blank or stuck stretches
+  OK   checksums all 67 correct
+  INFO code      this is the stock file
+  INFO per-car   0xE000-0xFFFF: RAM image from the reader (6481 bytes not FF), ignored by the ECU; 0x6005-0x6007 = 119884
+  OK   boot      boots with no reset; computes 2000 rpm from a 2000 rpm crank signal
+

@@ -1,0 +1,36 @@
+<XDFTABLE uniqueid="0x790F1" flags="0x0">
+    <title>KLPRDKVSOH - Curve for Physical ranking value for offset mixture adaptation, </title><CATEGORYMEM index="0" category="19" />
+    <description>[17 Dec 2026] Moved to the real KLPRDKVS curve (Focus RS curve code match, A2L CURVE): x 0x1D250A s16 X*0.0468750000, values 0x1D2512 u16 X (dez). Old: x 0x1CFE10 X*0.0468750000, z 0x1CFE18 X, which is the 4x4 map KFMDDSLAD (kept/added under that name). [added 14 Nov 2026 from the P1_25T_S17576 definition] axis records (count + breakpoints) found byte-identical in this bin; data directly behind the axis. Same address from 2 donor definitions.</description>
+    
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedtypeflags="0x1" mmedaddress="0x1D250A" mmedelementsizebits="16" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>4</indexcount>
+      <units>%</units>
+      <outputtype>1</outputtype>
+      <decimalpl>4</decimalpl>
+      <datatype>0</datatype>
+      <DALINK index="0" />
+      <embedinfo type="1" />
+      <MATH equation="X*0.0468750000">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedelementsizebits="8" mmedcolcount="1" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>1</indexcount>
+      <units>-</units>
+      <outputtype>4</outputtype>
+      <decimalpl>0</decimalpl>
+      <datatype>0</datatype>
+      <DALINK index="0" />
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedtypeflags="0x0" mmedaddress="0x1D2512" mmedelementsizebits="16" mmedrowcount="1" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <units></units>
+      <decimalpl>2</decimalpl>
+      <outputtype>2</outputtype>
+      <MATH equation="X">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>

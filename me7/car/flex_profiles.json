@@ -1,0 +1,999 @@
+{
+ "H10": {
+  "FUEL_HOOK": 568094,
+  "FUEL_STOCK": "d7400800f2f97637",
+  "KRKTE": 145270,
+  "FUEL_RET": 568102,
+  "IGN_HOOK": 335512,
+  "IGN_STOCK": "f7fc0f94",
+  "ZWSUM": 37903,
+  "KFZW1": 78382,
+  "KFZW_AX": 20534,
+  "ZW_IN1": 39444,
+  "ZW_IN2": 39464,
+  "R_MAPS8": 5720,
+  "START_HOOK": 547862,
+  "START_STOCK": "da04cc18",
+  "R_CURVE": 6348,
+  "FKSTT_N": 25558,
+  "FKSTT_X": 25559,
+  "FKSTT": 25572,
+  "TMST": 3164591,
+  "BOOST_HOOK": 903730,
+  "BOOST_STOCK": "da042421",
+  "R_MAP16": 8484,
+  "KFLDRX_HDR": 179806,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "TMOTLIN": 3164586,
+  "NMOT_W": 62480,
+  "RL_W": 62584,
+  "FRM_W": 3155998,
+  "FSTT_W": 3167074,
+  "FSTT_REF": 3187290,
+  "B_LR": [
+   64820,
+   4
+  ],
+  "WORK": 3150272,
+  "LAYOUT": {
+   "CFG": 95760,
+   "DKFZW": 95808,
+   "CRANK": 96000,
+   "CFG2": 96032,
+   "CURVE": 96048
+  },
+  "CODE_FILL": 68,
+  "name": "50WRHJ H10 (23WRA/72WRA build A, 82WRA XC90R)",
+  "NOLRA": 105106,
+  "id": "H10",
+  "B_TANK": [
+   3151565,
+   0
+  ],
+  "SIG": [
+   [
+    568094,
+    "0efe0088f2f80cfe10889d02e6f8ffffd7400800f2f976371b98f2fc0efe00cc"
+   ],
+   [
+    335512,
+    "7f0019c003fc10945d03e7fc7f0019c0f7fc0f94986098809890db00f3f83035"
+   ],
+   [
+    547862,
+    "e6fdd763e6fee463d740c100c2ffaf09da04cc188840e6fc9c3ad740c100c2fd"
+   ],
+   [
+    903730,
+    "e6fc5e3ee6fd0a00f2fe10f4f2ff42a9da042421d740c100f6f42619c2f9b798"
+   ]
+  ],
+  "BOOST_IN1": 62480,
+  "BOOST_IN2": 43330,
+  "BOOST_STORE": 903734,
+  "BOOST_STORE_STOCK": "d740c100f6f42619",
+  "EE_PAGE": 3159438,
+  "EE_MIRROR": 3158974
+ },
+ "H9Z": {
+  "FUEL_HOOK": 567832,
+  "FUEL_STOCK": "d7400800f2f9e438",
+  "KRKTE": 145636,
+  "FUEL_RET": 567840,
+  "IGN_HOOK": 335178,
+  "IGN_STOCK": "f7fc0e94",
+  "ZWSUM": 37902,
+  "KFZW1": 78382,
+  "KFZW_AX": 20534,
+  "ZW_IN1": 39440,
+  "ZW_IN2": 39460,
+  "R_MAPS8": 5358,
+  "START_HOOK": 545764,
+  "START_STOCK": "da046217",
+  "R_CURVE": 5986,
+  "FKSTT_N": 25558,
+  "FKSTT_X": 25559,
+  "FKSTT": 25572,
+  "TMST": 3164590,
+  "BOOST_HOOK": 918008,
+  "BOOST_STOCK": "da04ba1f",
+  "R_MAP16": 8122,
+  "KFLDRX_HDR": 179784,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "TMOTLIN": 3164585,
+  "NMOT_W": 62480,
+  "RL_W": 62586,
+  "FRM_W": 3155994,
+  "FSTT_W": 3167086,
+  "FSTT_REF": 3187312,
+  "B_LR": [
+   64820,
+   4
+  ],
+  "WORK": 3150272,
+  "LAYOUT": {
+   "DKFZW": 95784,
+   "CFG": 95976,
+   "CRANK": 96014,
+   "CURVE": 96038,
+   "CFG2": 96056
+  },
+  "CODE_FILL": 68,
+  "name": "50WRHJ H9Z (70WRA, 23WRA/72WRA build B)",
+  "NOLRA": 105104,
+  "id": "H9Z",
+  "B_TANK": [
+   3151560,
+   0
+  ],
+  "SIG": [
+   [
+    567832,
+    "0efe0088f2f80cfe10889d02e6f8ffffd7400800f2f9e4381b98f2fc0efe00cc"
+   ],
+   [
+    335178,
+    "7f0019c003fc0f945d03e7fc7f0019c0f7fc0e94986098809890db00f3f83035"
+   ],
+   [
+    545764,
+    "e6fdd763e6fee463d740c100c2ffae09da0462178840e6fc9c3ad740c100c2fd"
+   ],
+   [
+    918008,
+    "e6fc483ee6fd0a00f2fe10f4f2ff3ea9da04ba1fd740c100f6f4d218c2f9b598"
+   ]
+  ],
+  "BOOST_IN1": 62480,
+  "BOOST_IN2": 43326,
+  "BOOST_STORE": 918012,
+  "BOOST_STORE_STOCK": "d740c100f6f4d218",
+  "EE_PAGE": 3159438,
+  "EE_MIRROR": 3158974
+ },
+ "Z8Z": {
+  "FUEL_HOOK": 577774,
+  "FUEL_STOCK": "d7400800f2f93436",
+  "KRKTE": 144948,
+  "FUEL_RET": 577782,
+  "IGN_HOOK": 339632,
+  "IGN_STOCK": "f7fc0794",
+  "ZWSUM": 37895,
+  "KFZW1": 78386,
+  "KFZW_AX": 20512,
+  "ZW_IN1": 39432,
+  "ZW_IN2": 39452,
+  "R_MAPS8": 5832,
+  "START_HOOK": 556884,
+  "START_STOCK": "da043c19",
+  "R_CURVE": 6460,
+  "FKSTT_N": 25544,
+  "FKSTT_X": 25545,
+  "FKSTT": 25558,
+  "TMST": 3164596,
+  "BOOST_HOOK": 915326,
+  "BOOST_STOCK": "da049421",
+  "R_MAP16": 8596,
+  "KFLDRX_HDR": 162934,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "TMOTLIN": 3164591,
+  "NMOT_W": 62476,
+  "RL_W": 62580,
+  "FRM_W": 3156010,
+  "FSTT_W": 3167012,
+  "FSTT_REF": 3187316,
+  "B_LR": [
+   64820,
+   15
+  ],
+  "WORK": 3150272,
+  "LAYOUT": {
+   "DKFZW": 95900,
+   "CFG": 96148,
+   "CRANK": 96186,
+   "CURVE": 96210,
+   "CFG2": 96228
+  },
+  "CODE_FILL": 68,
+  "name": "50WRHJ Z8Z (53WRA, 82WRA build A, 52WRA)",
+  "NOLRA": 105144,
+  "id": "Z8Z",
+  "B_TANK": [
+   3151565,
+   0
+  ],
+  "SIG": [
+   [
+    577774,
+    "0efe0088f2f80cfe10889d02e6f8ffffd7400800f2f934361b98f2fc0efe00cc"
+   ],
+   [
+    339632,
+    "7f0019c003fc08945d03e7fc7f0019c0f7fc0794986098809890db00f3f83435"
+   ],
+   [
+    556884,
+    "e6fdc963e6fed663d740c100c2ffb409da043c198840e6fca13ad740c100c2fd"
+   ],
+   [
+    915326,
+    "e6fc763ce6fd0900f2fe0cf4f2ffb899da049421d740c100f6f43e19c2f9b998"
+   ]
+  ],
+  "BOOST_IN1": 62476,
+  "BOOST_IN2": 39352,
+  "BOOST_STORE": 915330,
+  "BOOST_STORE_STOCK": "d740c100f6f43e19",
+  "EE_PAGE": 3159442,
+  "EE_MIRROR": 3158978
+ },
+ "Z6": {
+  "FUEL_HOOK": 572578,
+  "FUEL_STOCK": "d7400800f2f9d036",
+  "KRKTE": 145104,
+  "FUEL_RET": 572586,
+  "IGN_HOOK": 339078,
+  "IGN_STOCK": "f7fc0594",
+  "ZWSUM": 37893,
+  "KFZW1": 78386,
+  "KFZW_AX": 20506,
+  "ZW_IN1": 39414,
+  "ZW_IN2": 39434,
+  "R_MAPS8": 5238,
+  "START_HOOK": 523992,
+  "START_STOCK": "da04ea16",
+  "R_CURVE": 5866,
+  "FKSTT_N": 25538,
+  "FKSTT_X": 25539,
+  "FKSTT": 25552,
+  "TMST": 3164592,
+  "BOOST_HOOK": 924236,
+  "BOOST_STOCK": "da04421f",
+  "R_MAP16": 8002,
+  "KFLDRX_HDR": 162992,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "TMOTLIN": 3164587,
+  "NMOT_W": 62480,
+  "RL_W": 62586,
+  "FRM_W": 3155956,
+  "FSTT_W": 3167004,
+  "FSTT_REF": 3187334,
+  "B_LR": [
+   64818,
+   6
+  ],
+  "WORK": 3150272,
+  "LAYOUT": {
+   "DKFZW": 95886,
+   "CFG": 96148,
+   "CRANK": 96186,
+   "CURVE": 96078,
+   "CFG2": 96210
+  },
+  "CODE_FILL": 68,
+  "name": "50WRHJ Z6 (51WRA, 82WRA build B)",
+  "NOLRA": 105131,
+  "id": "Z6",
+  "B_TANK": [
+   3151551,
+   0
+  ],
+  "SIG": [
+   [
+    572578,
+    "0efe0088f2f80cfe10889d02e6f8ffffd7400800f2f9d0361b98f2fc0efe00cc"
+   ],
+   [
+    339078,
+    "7f0019c003fc06945d03e7fc7f0019c0f7fc0594986098809890db00f3f83435"
+   ],
+   [
+    523992,
+    "e6fdc363e6fed063d740c100c2ffb009da04ea168840e6fca03ad740c100c2fd"
+   ],
+   [
+    924236,
+    "e6fcb03ce6fd0900f2fe10f4f2ff1aa9da04421fd740c100f6f4d418c2f9ad98"
+   ]
+  ],
+  "BOOST_IN1": 62480,
+  "BOOST_IN2": 43290,
+  "BOOST_STORE": 924240,
+  "BOOST_STORE_STOCK": "d740c100f6f4d418",
+  "EE_PAGE": 3159440,
+  "EE_MIRROR": 3158976
+ },
+ "H8": {
+  "FUEL_HOOK": 567340,
+  "FUEL_STOCK": "d7400800f2f9c838",
+  "KRKTE": 145608,
+  "FUEL_RET": 567348,
+  "IGN_HOOK": 334686,
+  "IGN_STOCK": "f7fc0a94",
+  "ZWSUM": 37898,
+  "KFZW1": 78382,
+  "KFZW_AX": 20534,
+  "ZW_IN1": 39432,
+  "ZW_IN2": 39452,
+  "R_MAPS8": 4868,
+  "START_HOOK": 545158,
+  "START_STOCK": "da047815",
+  "R_CURVE": 5496,
+  "FKSTT_N": 25558,
+  "FKSTT_X": 25559,
+  "FKSTT": 25572,
+  "TMST": 3164590,
+  "BOOST_HOOK": 916568,
+  "BOOST_STOCK": "da04d01d",
+  "R_MAP16": 7632,
+  "KFLDRX_HDR": 179784,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "TMOTLIN": 3164585,
+  "NMOT_W": 62480,
+  "RL_W": 62586,
+  "FRM_W": 3155986,
+  "FSTT_W": 3167084,
+  "FSTT_REF": 3187314,
+  "B_LR": [
+   64820,
+   4
+  ],
+  "WORK": 3150272,
+  "LAYOUT": {
+   "DKFZW": 95784,
+   "CFG": 95976,
+   "CRANK": 96014,
+   "CURVE": 96038,
+   "CFG2": 96056
+  },
+  "CODE_FILL": 68,
+  "name": "50WRHJ H8 (72WRA/82WRA)",
+  "NOLRA": 105100,
+  "id": "H8",
+  "B_TANK": [
+   3151557,
+   0
+  ],
+  "SIG": [
+   [
+    567340,
+    "0efe0088f2f80cfe10889d02e6f8ffffd7400800f2f9c8381b98f2fc0efe00cc"
+   ],
+   [
+    334686,
+    "7f0019c003fc0b945d03e7fc7f0019c0f7fc0a94986098809890db00f3f83035"
+   ],
+   [
+    545158,
+    "e6fdd763e6fee463d740c100c2ffae09da0478158840e6fc9c3ad740c100c2fd"
+   ],
+   [
+    916568,
+    "e6fc483ee6fd0a00f2fe10f4f2ff34a9da04d01dd740c100f6f4c418c2f9ad98"
+   ]
+  ],
+  "BOOST_IN1": 62480,
+  "BOOST_IN2": 43316,
+  "BOOST_STORE": 916572,
+  "BOOST_STORE_STOCK": "d740c100f6f4c418",
+  "EE_PAGE": 3159438,
+  "EE_MIRROR": 3158974
+ },
+ "Z5": {
+  "FUEL_HOOK": 572538,
+  "FUEL_STOCK": "d7400800f2f98236",
+  "KRKTE": 145026,
+  "FUEL_RET": 572546,
+  "IGN_HOOK": 339078,
+  "IGN_STOCK": "f7fc0594",
+  "ZWSUM": 37893,
+  "KFZW1": 78386,
+  "KFZW_AX": 20504,
+  "ZW_IN1": 39404,
+  "ZW_IN2": 39424,
+  "R_MAPS8": 5238,
+  "START_HOOK": 523952,
+  "START_STOCK": "da04ea16",
+  "R_CURVE": 5866,
+  "FKSTT_N": 25536,
+  "FKSTT_X": 25537,
+  "FKSTT": 25550,
+  "TMST": 3164591,
+  "BOOST_HOOK": 924236,
+  "BOOST_STOCK": "da04421f",
+  "R_MAP16": 8002,
+  "KFLDRX_HDR": 162896,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "TMOTLIN": 3164586,
+  "NMOT_W": 62480,
+  "RL_W": 62586,
+  "FRM_W": 3155946,
+  "FSTT_W": 3167004,
+  "FSTT_REF": 3187332,
+  "B_LR": [
+   64818,
+   7
+  ],
+  "WORK": 3150272,
+  "LAYOUT": {
+   "DKFZW": 95884,
+   "CFG": 96148,
+   "CRANK": 96186,
+   "CURVE": 96076,
+   "CFG2": 96210
+  },
+  "CODE_FILL": 68,
+  "name": "50WRHJ Z5 (82WRA)",
+  "NOLRA": null,
+  "id": "Z5",
+  "B_TANK": [
+   3151551,
+   0
+  ],
+  "SIG": [
+   [
+    572538,
+    "0efe0088f2f80cfe10889d02e6f8ffffd7400800f2f982361b98f2fc0efe00cc"
+   ],
+   [
+    339078,
+    "7f0019c003fc06945d03e7fc7f0019c0f7fc0594986098809890db00f3f83435"
+   ],
+   [
+    523952,
+    "e6fdc163e6fece63d740c100c2ffaf09da04ea168840e6fca03ad740c100c2fd"
+   ],
+   [
+    924236,
+    "e6fc503ce6fd0900f2fe10f4f2ff10a9da04421fd740c100f6f4d418c2f9ad98"
+   ]
+  ],
+  "BOOST_IN1": 62480,
+  "BOOST_IN2": 43280,
+  "BOOST_STORE": 924240,
+  "BOOST_STORE_STOCK": "d740c100f6f4d418",
+  "EE_PAGE": 3159438,
+  "EE_MIRROR": 3158974
+ },
+ "GPHJ": {
+  "FUEL_HOOK": 563756,
+  "FUEL_STOCK": "d7400800f2f9f237",
+  "KRKTE": 145394,
+  "FUEL_RET": 563764,
+  "IGN_HOOK": 334568,
+  "IGN_STOCK": "f7fc2e93",
+  "ZWSUM": 37678,
+  "KFZW1": 78769,
+  "KFZW_AX": 20522,
+  "ZW_IN1": 39350,
+  "ZW_IN2": 39370,
+  "R_MAPS8": 4596,
+  "START_HOOK": 542514,
+  "START_STOCK": "da046814",
+  "R_CURVE": 5224,
+  "FKSTT_N": 25294,
+  "FKSTT_X": 25295,
+  "FKSTT": 25308,
+  "TMST": 3164537,
+  "BOOST_HOOK": 891940,
+  "BOOST_STOCK": "da04c01c",
+  "R_MAP16": 7360,
+  "KFLDRX_HDR": 163506,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "TMOTLIN": 3164532,
+  "NMOT_W": 62480,
+  "RL_W": 62586,
+  "FRM_W": 3155990,
+  "FSTT_W": 3166784,
+  "FSTT_REF": 3187116,
+  "B_LR": [
+   64820,
+   4
+  ],
+  "WORK": 3150272,
+  "LAYOUT": {
+   "DKFZW": 97476,
+   "CFG": 96172,
+   "CRANK": 96072,
+   "CURVE": 96210,
+   "CFG2": 96228
+  },
+  "CODE_FILL": 68,
+  "name": "50GPHJ",
+  "NOLRA": 105097,
+  "id": "GPHJ",
+  "B_TANK": [
+   3151328,
+   0
+  ],
+  "SIG": [
+   [
+    563756,
+    "0efe0088f2f80cfe10889d02e6f8ffffd7400800f2f9f2371b98f2fc0efe00cc"
+   ],
+   [
+    334568,
+    "7f0019c003fc2f935d03e7fc7f0019c0f7fc2e93986098809890db00f3f8b336"
+   ],
+   [
+    542514,
+    "e6fdcf62e6fedc62d740c100c2ff7909da0468148840e6fc9f3ad740c100c2fd"
+   ],
+   [
+    891940,
+    "e6fcb23ee6fd0900f2fe10f4f2ff4ca9da04c01cd740c100f6f45017c2f95398"
+   ]
+  ],
+  "BOOST_IN1": 62480,
+  "BOOST_IN2": 43340,
+  "BOOST_STORE": 891944,
+  "BOOST_STORE_STOCK": "d740c100f6f45017",
+  "EE_PAGE": 3159436,
+  "EE_MIRROR": 3158972
+ },
+ "GSHJ": {
+  "FUEL_HOOK": 565536,
+  "FUEL_STOCK": "d7400800f2f9ea36",
+  "KRKTE": 145130,
+  "FUEL_RET": 565544,
+  "IGN_HOOK": 335912,
+  "IGN_STOCK": "f7fc3393",
+  "ZWSUM": 37683,
+  "KFZW1": 78769,
+  "KFZW_AX": 20522,
+  "ZW_IN1": 39360,
+  "ZW_IN2": 39380,
+  "R_MAPS8": 5950,
+  "START_HOOK": 524010,
+  "START_STOCK": "da04b219",
+  "R_CURVE": 6578,
+  "FKSTT_N": 25294,
+  "FKSTT_X": 25295,
+  "FKSTT": 25308,
+  "TMST": 3164538,
+  "BOOST_HOOK": 879476,
+  "BOOST_STOCK": "da040a22",
+  "R_MAP16": 8714,
+  "KFLDRX_HDR": 163316,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "TMOTLIN": 3164533,
+  "NMOT_W": 62480,
+  "RL_W": 62584,
+  "FRM_W": 3156000,
+  "FSTT_W": 3166776,
+  "FSTT_REF": 3187098,
+  "B_LR": [
+   64820,
+   4
+  ],
+  "WORK": 3150272,
+  "LAYOUT": {
+   "DKFZW": 97476,
+   "CFG": 96044,
+   "CRANK": 96148,
+   "CURVE": 96172,
+   "CFG2": 96190
+  },
+  "CODE_FILL": 68,
+  "name": "50GSHJ",
+  "NOLRA": 105100,
+  "id": "GSHJ",
+  "B_TANK": [
+   3151336,
+   0
+  ],
+  "SIG": [
+   [
+    565536,
+    "0efe0088f2f80cfe10889d02e6f8ffffd7400800f2f9ea361b98f2fc0efe00cc"
+   ],
+   [
+    335912,
+    "7f0019c003fc34935d03e7fc7f0019c0f7fc3393986098809890db00f3f8b336"
+   ],
+   [
+    524010,
+    "e6fdcf62e6fedc62d740c100c2ff7a09da04b2198840e6fc9f3ad740c100c2fd"
+   ],
+   [
+    879476,
+    "e6fcf43de6fd0900f2fe10f4f2ff58a9da040a22d740c100f6f4aa17c2f95e98"
+   ]
+  ],
+  "BOOST_IN1": 62480,
+  "BOOST_IN2": 43352,
+  "BOOST_STORE": 879480,
+  "BOOST_STORE_STOCK": "d740c100f6f4aa17",
+  "EE_PAGE": 3159436,
+  "EE_MIRROR": 3158972
+ },
+ "QKHJ": {
+  "VARIANT": "Q",
+  "id": "QKHJ",
+  "name": "50QKHJ (2003-04 S60R / V70R, 2.5T)",
+  "FUEL_HOOK": 537594,
+  "FUEL_STOCK": "f2f46a63",
+  "KRKTE": 90986,
+  "FUEL_RET": 537598,
+  "IGN_HOOK": 329402,
+  "IGN_STOCK": "f6f2a68f",
+  "ZWSUM_W": 36774,
+  "ZW_SAT": "e6f2ff7f1820",
+  "KFZW1": 71113,
+  "KFZW_AX": 16294,
+  "ZW_IN1": 36130,
+  "ZW_IN2": 36140,
+  "R_MAPS8": 7980,
+  "START_HOOK": 514692,
+  "START_STOCK": "da04a021",
+  "R_CURVE": 8608,
+  "FKSTT_N": 24750,
+  "FKSTT_X": 24751,
+  "FKSTT": 24764,
+  "TMST": 3164414,
+  "BOOST_HOOK": 763866,
+  "BOOST_STOCK": "da04f829",
+  "R_MAP16": 10744,
+  "KFLDRX_HDR": 166934,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "TMOTLIN": 3147781,
+  "NMOT_W": 63660,
+  "RL_W": 63766,
+  "FRM_W": 3151060,
+  "FSTT_W": 3165518,
+  "FSTT_REF": 3161756,
+  "B_TANK": null,
+  "B_LR": [
+   64816,
+   5
+  ],
+  "WORK": 3154560,
+  "LAYOUT": {
+   "DKFZW": 97960,
+   "CFG": 97468,
+   "CRANK": 97506,
+   "CURVE": 97788,
+   "CFG2": 97806
+  },
+  "CODE_FILL": 255,
+  "NOLRA": 105849,
+  "SIG": [
+   [
+    537594,
+    "0efe0066f2f60cfe10669d02e6f6fffff2f46a631b46f2f50efe0055f2f50cfe"
+   ],
+   [
+    329402,
+    "bc1500241035002a5d03e6f2ff7f1820f6f2a68fe6fc4917e6fda63ff2fe228d"
+   ],
+   [
+    514692,
+    "e6fdaf60e6febc60d740c100c2fffe08da04a0218840e6fc0e1dd740c100c2fd"
+   ],
+   [
+    763866,
+    "e6fc160ce6fd0a00f2feacf8f2ff6c97da04f829d740c100f6f4c20fc2f93f89"
+   ]
+  ],
+  "BOOST_IN1": 63660,
+  "BOOST_IN2": 38764,
+  "BOOST_STORE": 763870,
+  "BOOST_STORE_STOCK": "d740c100f6f4c20f",
+  "EE_PAGE": 3159054,
+  "EE_MIRROR": 3158590
+ },
+ "QHHJ": {
+  "VARIANT": "Q",
+  "id": "QHHJ",
+  "name": "50QHHJ (2003-04 S60R / V70R)",
+  "FUEL_HOOK": 537040,
+  "FUEL_STOCK": "f2f42261",
+  "KRKTE": 90402,
+  "FUEL_RET": 537044,
+  "IGN_HOOK": 327070,
+  "IGN_STOCK": "f6f28e8f",
+  "ZWSUM_W": 36750,
+  "ZW_SAT": "e6f2ff7f1820",
+  "KFZW1": 70601,
+  "KFZW_AX": 16522,
+  "ZW_IN1": 36106,
+  "ZW_IN2": 36116,
+  "R_MAPS8": 7262,
+  "START_HOOK": 513720,
+  "START_STOCK": "da04d21e",
+  "R_CURVE": 7890,
+  "FKSTT_N": 24164,
+  "FKSTT_X": 24165,
+  "FKSTT": 24178,
+  "TMST": 3164401,
+  "BOOST_HOOK": 760834,
+  "BOOST_STOCK": "da042a27",
+  "R_MAP16": 10026,
+  "KFLDRX_HDR": 166338,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "TMOTLIN": 3147767,
+  "NMOT_W": 63660,
+  "RL_W": 63766,
+  "FRM_W": 3151040,
+  "FSTT_W": 3165500,
+  "FSTT_REF": 3161756,
+  "B_TANK": null,
+  "B_LR": [
+   64816,
+   5
+  ],
+  "WORK": 3154560,
+  "LAYOUT": {
+   "DKFZW": 95878,
+   "CFG": 96148,
+   "CRANK": 96070,
+   "CURVE": 96186,
+   "CFG2": 96204
+  },
+  "CODE_FILL": 255,
+  "NOLRA": 105850,
+  "SIG": [
+   [
+    537040,
+    "0efe0066f2f60cfe10669d02e6f6fffff2f422611b46f2f50efe0055f2f50cfe"
+   ],
+   [
+    327070,
+    "bc1500241035002a5d03e6f2ff7f1820f6f28e8fe6fc4915e6fd8a40f2fe0a8d"
+   ],
+   [
+    513720,
+    "e6fd655ee6fe725ed740c100c2fff108da04d21e8840e6fc0e1bd740c100c2fd"
+   ],
+   [
+    760834,
+    "e6fcc209e6fd0a00f2feacf8f2ff3497da042a27d740c100f6f4360fc2f92889"
+   ]
+  ],
+  "BOOST_IN1": 63660,
+  "BOOST_IN2": 38708,
+  "BOOST_STORE": 760838,
+  "BOOST_STORE_STOCK": "d740c100f6f4360f",
+  "EE_PAGE": 3159068,
+  "EE_MIRROR": 3158604
+ },
+ "GMHJ": {
+  "FUEL_HOOK": 563292,
+  "FUEL_STOCK": "d7400800f2f9f837",
+  "KRKTE": 145400,
+  "FUEL_RET": 563300,
+  "IGN_HOOK": 334160,
+  "IGN_STOCK": "f7fc2a93",
+  "ZWSUM": 37674,
+  "START_HOOK": 523670,
+  "START_STOCK": "da046814",
+  "R_CURVE": 5224,
+  "FKSTT_N": 24870,
+  "FKSTT_X": 24871,
+  "FKSTT": 24884,
+  "TMST": 3164537,
+  "BOOST_HOOK": 891398,
+  "BOOST_STOCK": "da04c01c",
+  "R_MAP16": 7360,
+  "KFLDRX_HDR": 163512,
+  "R_MAPS8": 4596,
+  "KFZW1": 78385,
+  "KFZW_AX": 20138,
+  "ZW_IN1": 39346,
+  "ZW_IN2": 39366,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "B_LR": [
+   64820,
+   3
+  ],
+  "FRM_W": 3155986,
+  "NMOT_W": 62480,
+  "RL_W": 62586,
+  "TMOTLIN": 3164532,
+  "FSTT_W": 3166784,
+  "B_TANK": [
+   3151324,
+   0
+  ],
+  "FSTT_REF": 3187116,
+  "CODE_FILL": 68,
+  "LAYOUT": {
+   "CFG": 95760,
+   "DKFZW": 95808,
+   "CRANK": 96000,
+   "CFG2": 96032,
+   "CURVE": 96048
+  },
+  "WORK": 3150272,
+  "name": "50GMHJ",
+  "id": "GMHJ",
+  "NOLRA": 105097,
+  "SIG": [
+   [
+    563292,
+    "0efe0088f2f80cfe10889d02e6f8ffffd7400800f2f9f8371b98f2fc0efe00cc"
+   ],
+   [
+    334160,
+    "7f0019c003fc2b935d03e7fc7f0019c0f7fc2a93986098809890db00e6fc0e2f"
+   ],
+   [
+    523670,
+    "e6fd2761e6fe3461d740c100c2ff7909da0468148840e6fc1f39d740c100c2fd"
+   ],
+   [
+    891398,
+    "e6fcb83ee6fd0900f2fe10f4f2ff48a9da04c01cd740c100f6f45017c2f94f98"
+   ]
+  ],
+  "BOOST_IN1": 62480,
+  "BOOST_IN2": 43336,
+  "BOOST_STORE": 891402,
+  "BOOST_STORE_STOCK": "d740c100f6f45017",
+  "EE_MIRROR": 3158972,
+  "EE_PAGE": 3159436
+ },
+ "QGHJ": {
+  "VARIANT": "Q",
+  "id": "QGHJ",
+  "name": "50QGHJ (2003-04 S60R / V70R)",
+  "FUEL_HOOK": 536518,
+  "FUEL_STOCK": "f2f41a61",
+  "KRKTE": 90394,
+  "FUEL_RET": 536522,
+  "IGN_HOOK": 326962,
+  "IGN_STOCK": "f6f28c8f",
+  "ZWSUM_W": 36748,
+  "ZW_SAT": "e6f2ff7f1820",
+  "KFZW1": 70600,
+  "KFZW_AX": 16522,
+  "ZW_IN1": 36104,
+  "ZW_IN2": 36114,
+  "R_MAPS8": 7160,
+  "R_CURVE": 7788,
+  "FKSTT_N": 24156,
+  "FKSTT_X": 24157,
+  "FKSTT": 24170,
+  "TMST": 3164402,
+  "R_MAP16": 9924,
+  "NMOT_W": 63660,
+  "BOOST_IN1": 63660,
+  "BOOST_IN2": 38702,
+  "START_HOOK": 513246,
+  "START_STOCK": "da046c1e",
+  "BOOST_HOOK": 760340,
+  "BOOST_STOCK": "da04c426",
+  "KFLDRX_HDR": 166228,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "BOOST_STORE": 760344,
+  "BOOST_STORE_STOCK": "d740c100f6f4360f",
+  "TMOTLIN": 3147765,
+  "RL_W": 63766,
+  "FRM_W": 3151034,
+  "FSTT_W": 3165500,
+  "B_LR": [
+   64816,
+   9
+  ],
+  "B_TANK": null,
+  "NOLRA": 105847,
+  "WORK": 3154560,
+  "FSTT_REF": 3161756,
+  "CODE_FILL": 255,
+  "LAYOUT": {
+   "DKFZW": 95870,
+   "CFG": 96148,
+   "CRANK": 96062,
+   "CURVE": 96186,
+   "CFG2": 96204
+  },
+  "SIG": [
+   [
+    536518,
+    "0efe0066f2f60cfe10669d02e6f6fffff2f41a611b46f2f50efe0055f2f50cfe"
+   ],
+   [
+    326962,
+    "bc1500241035002a5d03e6f2ff7f1820f6f28c8fe6fc4815e6fd8a40f2fe088d"
+   ],
+   [
+    513246,
+    "e6fd5d5ee6fe6a5ed740c100c2fff208da046c1e8840e6fc0d1bd740c100c2fd"
+   ],
+   [
+    760340,
+    "e6fc5409e6fd0a00f2feacf8f2ff2e97da04c426d740c100f6f4360fc2f92689"
+   ]
+  ],
+  "EE_MIRROR": 3158604,
+  "EE_PAGE": 3159068
+ },
+ "QFHJ": {
+  "VARIANT": "Q",
+  "id": "QFHJ",
+  "name": "50QFHJ (2003-04 2.5T)",
+  "FUEL_HOOK": 536152,
+  "FUEL_STOCK": "f2f41261",
+  "KRKTE": 90386,
+  "FUEL_RET": 536156,
+  "IGN_HOOK": 326962,
+  "IGN_STOCK": "f6f28c8f",
+  "ZWSUM_W": 36748,
+  "ZW_SAT": "e6f2ff7f1820",
+  "KFZW1": 70600,
+  "KFZW_AX": 16522,
+  "ZW_IN1": 36104,
+  "ZW_IN2": 36114,
+  "R_MAPS8": 7160,
+  "R_CURVE": 7788,
+  "FKSTT_N": 24148,
+  "FKSTT_X": 24149,
+  "FKSTT": 24162,
+  "TMST": 3164402,
+  "R_MAP16": 9924,
+  "NMOT_W": 63660,
+  "BOOST_IN1": 63660,
+  "BOOST_IN2": 38696,
+  "START_HOOK": 512884,
+  "START_STOCK": "da046c1e",
+  "BOOST_HOOK": 759964,
+  "BOOST_STOCK": "da04c426",
+  "KFLDRX_HDR": 166114,
+  "KFLDRX_NX": 16,
+  "KFLDRX_NY": 6,
+  "BOOST_STORE": 759968,
+  "BOOST_STORE_STOCK": "d740c100f6f4380f",
+  "TMOTLIN": 3147765,
+  "RL_W": 63766,
+  "FRM_W": 3151034,
+  "FSTT_W": 3165502,
+  "B_LR": [
+   64816,
+   9
+  ],
+  "B_TANK": null,
+  "NOLRA": 105739,
+  "WORK": 3154560,
+  "FSTT_REF": 3161756,
+  "CODE_FILL": 255,
+  "LAYOUT": {
+   "DKFZW": 95860,
+   "CFG": 96052,
+   "CRANK": 96148,
+   "CURVE": 96172,
+   "CFG2": 96190
+  },
+  "SIG": [
+   [
+    536152,
+    "0efe0066f2f60cfe10669d02e6f6fffff2f412611b46f2f50efe0055f2f50cfe"
+   ],
+   [
+    326962,
+    "bc1500241035002a5d03e6f2ff7f1820f6f28c8fe6fc4815e6fd8a40f2fe088d"
+   ],
+   [
+    512884,
+    "e6fd555ee6fe625ed740c100c2fff208da046c1e8840e6fc0d1bd740c100c2fd"
+   ],
+   [
+    759964,
+    "e6fce208e6fd0a00f2feacf8f2ff2897da04c426d740c100f6f4380fc2f92689"
+   ]
+  ],
+  "EE_MIRROR": 3158604,
+  "EE_PAGE": 3159068
+ }
+}

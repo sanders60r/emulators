@@ -1,0 +1,12 @@
+Replay of synthetic_pull_50GPHJ.csv on 50GPHJ stock (164 rows)
+
+channel         n   mean d  mean|d|     corr  largest difference
+rl            164    -0.57     1.22    0.998  t=0.2 s rpm 1808: emu 26.37 log 10.62
+rlsol         164    -0.76     1.28    0.985  t=1.9 s rpm 1777: emu 78.16 log 144.90
+plsol         164   -12.96    14.58    0.969  t=1.9 s rpm 1777: emu 1288.28 log 2158.00
+ldtvm         164    -0.70     0.83    0.977  t=2.0 s rpm 1780: emu 43.36 log 94.92
+zwout         164     0.03     0.33    0.975  t=0.0 s rpm 1809: emu 15.75 log 35.25
+lamsbg        164     0.00     0.00    0.990  t=6.6 s rpm 3133: emu 1.00 log 0.90
+te            164    -0.05     0.12    0.998  t=6.6 s rpm 3133: emu 14.87 log 16.76
+wdkba         164    -0.75     0.83    0.970  t=1.9 s rpm 1777: emu 31.13 log 96.70
+rlmax         164    -0.11     0.20    0.997  t=0.0 s rpm 1809: emu 139.73 log 146.80

@@ -1,0 +1,39 @@
+<XDFTABLE uniqueid="0xA1730" flags="0x0">
+    <title>KFMDDSLAD - Map torque reserve at tester demand of active SAI-diagnosis</title><CATEGORYMEM index="0" category="9" />
+    <description>[17 Dec 2026] New: KFMDDSLAD 4x4 map (Focus RS A2L MAP x mifakh_w y nmot_w, values rel_uw_b100 %); record 0x1D0314 u16 nx=4 ny=4, x 0x1D0318, y 0x1D0320, 16*u16 values 0x1D0328 column-major; read by the ECU lookup at site 15CB70 (code and bench proof in round6 E.csv). Previously this record was mislabelled KLPRDKVSOH in this XDF.</description>
+    <XDFAXIS id="x" uniqueid="0x0">
+      <EMBEDDEDDATA mmedtypeflags="0x0" mmedaddress="0x1D0318" mmedelementsizebits="16" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>4</indexcount>
+      <units>%</units>
+      <outputtype>1</outputtype>
+      <decimalpl>4</decimalpl>
+      <datatype>0</datatype>
+      <DALINK index="0" />
+      <embedinfo type="1" />
+      <MATH equation="X*0.0015258789">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="y" uniqueid="0x0">
+      <EMBEDDEDDATA mmedtypeflags="0x0" mmedaddress="0x1D0320" mmedelementsizebits="16" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <indexcount>4</indexcount>
+      <units>1/min</units>
+      <outputtype>1</outputtype>
+      <decimalpl>3</decimalpl>
+      <datatype>0</datatype>
+      <DALINK index="0" />
+      <embedinfo type="1" />
+      <MATH equation="X*0.2500000000">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+    <XDFAXIS id="z">
+      <EMBEDDEDDATA mmedtypeflags="0x4" mmedaddress="0x1D0328" mmedelementsizebits="16" mmedrowcount="4" mmedcolcount="4" mmedmajorstridebits="0" mmedminorstridebits="0" />
+      <units>%</units>
+      <decimalpl>4</decimalpl>
+      <outputtype>1</outputtype>
+      <MATH equation="X*0.0015258789">
+        <VAR id="X" />
+      </MATH>
+    </XDFAXIS>
+  </XDFTABLE>
