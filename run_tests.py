@@ -63,6 +63,8 @@ TESTS = [
          cmd=["tests/test_engine_idle.py"], cwd="vag", kind="selfskip", timeout=300),
     dict(tier="bench", platform="vag", desc="ME7.5 fleet: >=10 variants reach idle on shared wiring",
          cmd=["tests/test_fleet_idle.py"], cwd="vag", kind="selfskip", timeout=900),
+    dict(tier="bench", platform="vag", desc="Flash program/erase byte-exact (AMD 29F800B FSM)",
+         cmd=["tests/test_flash_write.py"], cwd="vag", kind="selfskip", timeout=180),
     dict(tier="bench", platform="me7", desc="Reference boot + WOT pull + fault scan (50GPHJ)",
          cmd=["car/porttest.py", "50GPHJ"], cwd="me7", kind="porttest", timeout=300),
 ]
