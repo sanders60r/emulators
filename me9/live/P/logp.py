@@ -5,7 +5,7 @@
 (d) lditv_w range (ldimx_w itself is not logged)."""
 import csv, sys, collections
 import numpy as np
-LOG = sys.argv[1] if len(sys.argv) > 1 else r'C:\Users\alex\AppData\Local\Temp\claude\s\426794061514\scratchpad\liveS27442.csv'
+LOG = sys.argv[1] if len(sys.argv) > 1 else 'liveS27442.csv'
 
 
 def load(p=LOG):

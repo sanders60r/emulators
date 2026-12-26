@@ -23,7 +23,7 @@ import scaling, carry, xport, vcar, a2lconv
 import upndm_klpnd
 
 SRC = r'D:\Foundation\emulators\me9\out\channel_scaling_2026-12-17.csv'
-BENCH = os.environ.get('BENCH_TE', os.path.join(r'C:\Users\alex\AppData\Local\Temp\claude\s\426794061514\scratchpad', 'bench_te.json'))
+BENCH = os.environ.get('BENCH_TE', 'bench_te.json')
 md = capstone.Cs(capstone.CS_ARCH_PPC, capstone.CS_MODE_32 | capstone.CS_MODE_BIG_ENDIAN)
 FILE_PROG = {f: p for p, (_, fs) in scaling.FOLDERS.items() for f in fs}
 
